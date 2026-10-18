@@ -3,74 +3,111 @@
 
 ## Project Overview & Goal
 
-Purpose: STSkit provides Python plugins for the Stellwerksim traffic controller simulation game. The primary application is STSdispo.
-Core Modules: Focus areas include graph handling, timetable generation, track allocation, and connection matrix visualization.
+STSkit provides the STSdispo app, an auxiliary front-end (plugin) for the [Stellwerksim](https://www.stellwerksim.de) railroad traffic controller simulation game.
+STSdispo produces a number of live visualizations of the simulation state, including
+graphical and textual timetables, track allocation, arriving/departing trains, connection matrix, shunting table.
+In addition, STSdispo features its own delay prediction algorithm which the user can tweak by setting dependencies between trains.
+
+## Project Setup and Management
+
+- Python version: 3.12.
+- GUI Framework: `pyside6`
+- Dependency management: `uv` and `pyproject.toml`. 
+  Never use `pip` or a `requirements.txt` file.
+- Add a dependency with `uv add <package>`. 
+  Never use `uv pip` for dependencies.
+- Run the app with `uv run stsdispo.py`.
+- Branch from `main` as `dev-<name>` and use Conventional Commits.
+- Stage changes for review. 
+  Don't commit to `master` or push without being asked.
+- Testing: nosetests
+- Documentation: `zensical` and `zensical.toml`
+- Source code documentation: [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings parsed by `mkdocstrings`.
+- Linting: Ruff with rules set in pyproject.toml
+- Compiling: `uv run python -m nuitka stsdispo.py` builds a standalone executable for distribution.
 
 
-## Tech Stack
-- Language: Python 3.12
-- Environment Management: Virtual environment managed by astral/uv
-- Installation: no installation needed
-- Framework: pyside6
-- Testing: Unittest
-- Documentation: Zensical
-- Source code documentation: mkdocstrings
+## Coding Conventions
+
+- Type-hint public functions and methods, including their return types.
+- Use `pathlib` for path management. Don't use `os.path`.
+- Prefer f-strings over `str.format()` or `%` formatting.
+- Follow EAFP: handle exceptions rather than checking conditions up front.
+- Write Google-style docstrings for every public function and method.
+- Embrace idiomatic Python like comprehensions, generators, and decorators.
+- Ask before creating new packages or new files.
+- Language: The user interface (and community) is German. 
+    German terms are also used in the model and code to keep the concepts consistent.
+    General terms can also be in English for conciseness and in accordance with common software engineering practices.
+    New docstrings should be written in English.
 
 ## Project Structure
-- /stskit - Source code
-    - /stskit/config - example configurations for various signal boxes
-    - /stskit/dispo - central data store, analysis and dispatch
-    - /stskit/model - data model, see below
-    - /stskit/plots - visualization of graph data
-    - /stskit/plugin - xml parsing network interface
-    - /stskit/qt - Qt UI files and compiled Python code
-    - /stskit/widgets - Qt application window classes
-- /tests - Test files
-- /docs - Documentation
 
-## Code Style
-- Naming: common Python naming, a mix of German and English words
-- Linting: Ruff with rules set in pyproject.toml
-- Inline documentation: Python docstrings in [Google format](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for mkdocstrings. 
+- ./stskit - Source code
+    - ./stskit/config - example configurations for various signal boxes
+    - ./stskit/dispo - central data store, analysis and dispatch
+    - ./stskit/model - data model, see [#Architecture]
+    - ./stskit/mplsyle - color scheme of matplotlib plots
+    - ./stskit/plots - visualization of graph data
+    - ./stskit/plugin - client interface to the Stellwerksim API
+    - ./stskit/qt - Qt UI files and compiled Python code
+    - ./stskit/schema - schema for configuration files
+    - ./stskit/utils - generic utilities
+    - ./stskit/widgets - Qt application window classes
+- ./tests - Test files
+- ./docs - Documentation
+
 
 ## Architecture
+
 - Pattern: The project follows loosely a Model-View-Controller architecture.
-    - Model: networkx graph data structures under stskit/model
-    - View: Qt widgets under stskit/widgets with graphic elements from stskit/plots
-    - Controller: changes to the graph data have two sources:
+    - Model: Networkx graph data structures under stskit/model representing the state of the railroad network.
+    - View: Qt widgets under stskit/widgets with graphic elements from stskit/plots displaying the model in specific ways.
+    - Controller: Changes to the graph data have two sources:
         - Live data from the Stellwerksim interface via XML and modules in stskit/plugin.
-        - User input is routed via dispo/betrieb
+        - User input from the views is reported to dispo/betrieb, which in turn notifies the views.
 - Key decisions:
-    - networkx graphs have been chosen as internal database because:
-       - the railroad network and schedule data has a graph structure,
-       - there are dependencies like connections, couplings, etc. between trains,
-       - we want to propagate delays along train journeys using a simple algorithm,
-       - the user should be able to add dependencies 'Dispositionsbefehle' and modifie graph data.
-    - the interface to the Stellwerksim game application uses asynchronous communication using the trio library.
-       - this allows us to separate the network interface from the rest of the application.
-       - though, it has some quirks combining it with the Qt application framework.
+    - Networkx graphs are used as the internal database because:
+        - The railroad network and schedule data have a graph structure.
+        - There are dependencies like connections, couplings, etc. between trains.
+        - We want to propagate delays along train journeys using a simple algorithm.
+        - The user should be able to add dependencies 'Dispositionsbefehle' and modify graph data.
+    - The interface to the Stellwerksim game application uses asynchronous communication using the trio library.
+        - This allows us to separate the network interface from the rest of the application.
+        - Though, it has some quirks combining it with the Qt application framework.
+    - Configuration
+        - Most of the configuration data is read from the Stellwerksim API.
+        - However, some manual configuration via the `einstellungen.py` module is required and stored in json configuration files.
+            The `config` directory contains some example configurations.
 
-## Testing
-- Framework: Unittest
-- Coverage requirement: no requirements, test coverage is very low
+## Quality Gates
 
-## Common Commands
-- Run: `uv run stsdispo.py`
-- Build: `uv sync`
-- Test: `uv run nosetests`
-- Lint: `uvx ruff check`
+A task is done only when all of these pass:
 
-## Gotchas
-- The nomenclature and documentation is a mix of German and English. The users are German speaking. Moreover, there are railroad terms that I cannot translate to German.
+- `uv run ruff format` leaves the code unchanged.
+- `uv run ruff check` reports no errors.
+- `uv run ty` reports no errors.
+- `uv run nosetests` reports no errors.
 
-## Workflow Quirks & Conventions
 
-Truth Source: Favor executable code/configuration files over prose documentation; when conflicts exist, trust the executable source.
-Command Order: No specific build/test command order was found in the initial read, but the general pattern is lint -> typecheck -> test.
-API Interaction: The plugin client interface is exposed via a Python object structure following the Stellwerksim plugin specification (a constant external reference point).
+## Constraints
 
-## Areas to Investigate Further (If needed)
+- Ask before adding any external dependency.
+- Declare a task done only after the gates pass and docstrings are updated.
 
-To fully populate sections on testing/linting, I recommend:
-Reading requirements.txt and requirements-dev.txt to see package dependencies.
-Searching the directory structure for setup.py, pyproject.toml, or related build scripts to find the recommended test runner command.
+
+## Ignore
+
+Treat everything in `.gitignore` as off-limits to read or edit. On top of that, never open:
+
+- Secrets and `.env` files
+- Large data files unrelated to the current task
+- Vendored or generated code
+
+## CI/CD
+
+In the `.github` directory, two CI/CD workflows are defined.
+Do not trigger these workflows unless asked explicitly!
+
+- `docs.yml` produces documentation on `github.io` upon push to the master branch.
+- `release.yml` builds executable files and publishes them to the Releases page when a release tag is pushed.
