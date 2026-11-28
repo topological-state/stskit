@@ -23,7 +23,7 @@ jobs:
           enable-cache: true
 
       - name: Install Dependencies
-        run: uv sync --locked --dev
+        run: uv sync --dev
 
       - name: Build Executable with Nuitka
         run: uv run python -m nuitka stsdispo.py
