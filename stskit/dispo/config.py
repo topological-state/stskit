@@ -1,10 +1,10 @@
 from collections import UserDict
+from collections.abc import Mapping
 import json
 from jsonschema import validate, ValidationError
 import logging
 from pathlib import Path
 import sys
-from typing import Any, Dict, List, Optional, Set, Tuple
 
 from stskit.model.bahnhofgraph import BahnhofGraph, BahnhofElement
 from stskit.utils.export import json_object_hook
@@ -21,22 +21,33 @@ class Config(UserDict):
     insbesondere einen Import aus Version 2.
     """
 
-    def __init__(self, dict=None, /, **kwargs):
-        super().__init__(dict=dict, **kwargs)
-        self.loaded_from: Optional[Path] = None
+    def __init__(self, _dict=None, /, **kwargs):
+        super().__init__(dict=_dict, **kwargs)
+        self.loaded_from: Path | None = None
         self._bahnhofelemente = {}
-        self.schema_path: Optional[Path] = None
-        self.schema: Optional[Dict] = None
+        self.schema_path: Path | None = None
+        self.schema: dict | None = None
 
-    def load(self, path: Path, aid: int = None):
+    def load(self, path: Path, aid: int | None = None) -> None:
         """
-        Konfigurationsdatei laden.
+        Load a configuration file.
 
-        Die Methode kann Konfigurationsdateien in den Versionen 2 und 3 laden.
+        The method can load configuration files according to schema versions 2 and 3.
+        It first probes the schema version and delegates the loading to the `load_v2` or `load_v3` method.
 
-        :param path: Pfad der Konfigurationsdatei.
-        :return: None
-        :raise: OSError, JSONDecodeError(ValueError)
+        The method can check that the Anlagen-ID matches the expected value.
+        If the IDs do not match, an error is logged and the method returns without changing the data.
+
+        Args:
+            path: File path of the configuration file.
+            aid: Anlagen-ID to check for.
+
+        Returns:
+            None
+
+        Raises:
+            OSError: If the file cannot be opened.
+            JSONDecodeError(ValueError): If the file content is not valid JSON.
         """
 
         with open(path, 'r', encoding='utf-8') as fp:
@@ -57,10 +68,30 @@ class Config(UserDict):
         else:
             logger.error(f"Inkompatible Konfigurationsdatei {path}, wird ignoriert.")
 
-    def save(self, path: Path):
+    def save(self, path: Path) -> None:
+        """
+        Save the configuration to a JSON file.
+
+        Only schema version 3 is supported.
+
+        Args:
+            path: File path.
+
+        Returns:
+            None
+        """
         self.save_v3(path)
 
-    def load_v2(self, path: Path):
+    def load_v2(self, path: Path) -> None:
+        """
+        Load a configuration file in version 2 format.
+
+        Args:
+            path: JSON file path.
+
+        Returns:
+            None
+        """
         with open(path, 'r', encoding='utf-8') as fp:
             d = json.load(fp, object_hook=json_object_hook)
 
@@ -68,16 +99,26 @@ class Config(UserDict):
         self.loaded_from = path
         logger.info("Konfiguration geladen. Version 2.")
 
-    def load_v3(self, path: Path):
-        if not self.schema_path:
-            self.schema_path = Path(__file__).parent.parent / 'schema' / 'config.schema3.json'
-        with open(self.schema_path, 'r', encoding='utf-8') as fp:
-            self.schema = json.load(fp)
+    def load_v3(self, path: Path) -> None:
+        """
+        Load a configuration file in version 3 format.
+
+        Args:
+            path: JSON file path.
+
+        Returns:
+            None
+        """
+
+        schema_path = self.schema_path or Path(__file__).parent.parent / 'schema' / 'config.schema3.json'
+        with open(schema_path, 'r', encoding='utf-8') as fp:
+            self.schema = schema = json.load(fp)
+            self.schema_path = schema_path
         with open(path, 'r', encoding='utf-8') as fp:
             data = json.load(fp)
 
         try:
-            validate(data, schema=self.schema)
+            validate(data, schema=schema)
         except ValidationError as e:
             logger.error(e)
             print(f"Fehlerhafte Konfigurationsdatei {path}: {e}", file=sys.stderr)
@@ -92,7 +133,7 @@ class Config(UserDict):
                         f"Name {self.get('_name')}, "
                         f"Region {self.get('_region')}")
 
-    def sort_config(self, data):
+    def sort_config[T](self, data: T) -> T:
         """
         Recursively sort configuration data alphabetically.
         
@@ -123,7 +164,7 @@ class Config(UserDict):
             # For simple values (string, int, bool, None), return as is
             return data
 
-    def save_v3(self, path: Path):
+    def save_v3(self, path: Path) -> None:
         """
         Save configuration data in JSON format (schema version 3).
 
@@ -148,12 +189,15 @@ class Config(UserDict):
         with open(path, "w", encoding='utf-8') as fp:
             json.dump(sorted_data, fp, indent=2, ensure_ascii=False)
 
-    def import_v2(self, d: Dict):
+    def import_v2(self, d: Mapping) -> None:
         """
-        Konfigurationsdaten im Format der Version 2 laden.
+        Load configuration data from schema version 2.
 
-        :param d:
-        :return:
+        Args:
+            d: Dictionary with configuration data according to schema 2.
+
+        Returns:
+            None
         """
 
         def _find_sektor(gleis: str, sektoren_gleise: Dict) -> Optional[str]:
