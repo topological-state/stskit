@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 5
 requires-python = ">=3.12"
 
 [[package]]
@@ -1024,7 +1024,7 @@ wheels = [
 
 [[package]]
 name = "stskit"
-version = "2.2.0"
+version = "2.4.0"
 source = { virtual = "." }
 dependencies = [
     { name = "icecream" },
