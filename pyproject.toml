@@ -1,6 +1,6 @@
 [project]
 name = "stskit"
-version = "2.2.0"
+version = "2.4.0"
 description = "stskit - graphical timetables plugin for Stellwerksim"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -19,12 +19,13 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "mkdocstrings[python]>=1.0.0",
-    "nuitka>=4.0",
+    "mkdocstrings[python]>=1.0.8",
+    "nuitka>=4.4",
     "pynose>=1.5.5",
     "ruff>=0.14.10",
     "ty>=0.0.15",
-    "zensical>=0.0.51",
+    "zensical>=0.1.4",
+    "zstandard>=0.25.0",
 ]
 
 [tool.uv]
