@@ -92,14 +92,61 @@ class Config(UserDict):
                         f"Name {self.get('_name')}, "
                         f"Region {self.get('_region')}")
 
+    def sort_config(self, data):
+        """
+        Recursively sort configuration data alphabetically.
+        
+        Dictionaries are sorted by key. Lists are sorted only if they contain
+        dictionaries with a 'name' key.
+
+        Args:
+            data: Configuration data to sort
+
+        Returns:
+            Sorted configuration data
+        """
+        if isinstance(data, dict):
+            # Sort dictionary by keys
+            sorted_dict = {}
+            for key in sorted(data.keys()):
+                sorted_dict[key] = self.sort_config(data[key])
+            return sorted_dict
+        elif isinstance(data, list):
+            # Check if all items in the list are dictionaries with a 'name' key
+            if data and isinstance(data[0], dict) and 'name' in data[0]:
+                # Sort list of dictionaries by name
+                return sorted([self.sort_config(item) for item in data], key=lambda x: x.get('name', ''))
+            else:
+                # For other lists, sort recursively but don't sort by name
+                return [self.sort_config(item) for item in data]
+        else:
+            # For simple values (string, int, bool, None), return as is
+            return data
+
     def save_v3(self, path: Path):
+        """
+        Save configuration data in JSON format (schema version 3).
+
+        The function essentially produces a JSON dump of the configuration data,
+        which complies with schema version 3 if the configuration data are structured according to the schema.
+
+        The configuration data is sorted before saving to ensure consistent ordering.
+        The function does not perform any validation.
+
+        Args:
+            path: Destination path.
+
+        Returns:
+            None
+        """
         self.data['_version'] = 3
         data = dict(self.data)
         if 'dict' in data:
             logger.debug("'dict' Element in Konfiguration.")
             del data['dict']
+        sorted_data = self.sort_config(data)
         with open(path, "w", encoding='utf-8') as fp:
-            json.dump(data, fp, indent=2, ensure_ascii=False)
+            json.dump(sorted_data, fp, indent=2, ensure_ascii=False)
 
     def import_v2(self, d: Dict):
         """
