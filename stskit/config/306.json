@@ -1,589 +1,594 @@
 {
+  "_aid": 306,
+  "_build": 5851,
+  "_name": "Kastrup",
+  "_region": "Danmark Øst",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
-      "name": "Klv",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Peberholm",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Tårnby",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ørestad",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Kalvebod",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Kastrup",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bbf",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "11",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Kastrup",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "11",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "12",
-      "typ": "Gl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "12",
-      "gleise": 1
-    },
-    {
-      "name": "2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "2",
-      "gleise": 1
-    },
-    {
-      "name": "1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "1",
-      "gleise": 1
-    },
-    {
-      "name": "32",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "32",
-      "gleise": 1
-    },
-    {
-      "name": "31",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "31",
-      "gleise": 1
-    },
-    {
-      "name": "34",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "34",
-      "gleise": 1
-    },
-    {
-      "name": "35",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "35",
-      "gleise": 1
-    },
-    {
-      "name": "33",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "33",
-      "gleise": 1
-    },
-    {
-      "name": "37",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "37",
-      "gleise": 1
-    },
-    {
-      "name": "36",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "36",
-      "gleise": 1
-    },
-    {
-      "name": "Klv 11",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Klv"
-    },
-    {
-      "name": "Klv 11",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Klv 11",
-      "gleise": 1
-    },
-    {
-      "name": "Klv 12",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Klv 11",
-      "gleise": 1
-    },
-    {
-      "name": "Klv 11",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Klv 11",
-      "gleise": 1
-    },
-    {
-      "name": "Klv 12",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Klv 12",
-      "gleise": 1
-    },
-    {
-      "name": "Kalvebod",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Kalvebod",
-      "gleise": 1
-    },
-    {
-      "name": "Peberholm",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peberholm"
-    },
-    {
-      "name": "Peberholm",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peberholm",
-      "gleise": 1
-    },
-    {
-      "name": "Peberholm",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peberholm",
-      "gleise": 1
-    },
-    {
-      "name": "Tårnby",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tårnby"
-    },
-    {
-      "name": "Tårnby",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tårnby",
-      "gleise": 1
-    },
-    {
-      "name": "Tårnby",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tårnby",
-      "gleise": 1
-    },
-    {
-      "name": "Ørestad",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ørestad"
-    },
-    {
-      "name": "Ørestad",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ørestad",
-      "gleise": 1
-    },
-    {
-      "name": "Ørestad",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ørestad",
-      "gleise": 1
-    },
-    {
-      "name": "København H",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Valby",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Abstell",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Depot 2",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Depot 1",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Hyllie",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "København H",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "København H",
-      "gleise": 2
-    },
-    {
-      "name": "Valby",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Valby",
-      "gleise": 2
-    },
-    {
-      "name": "Abstell",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Abstell",
-      "gleise": 1
-    },
-    {
-      "name": "Depot 2",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Depot 2",
-      "gleise": 1
-    },
-    {
-      "name": "Depot 1",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Depot 1",
-      "gleise": 1
-    },
-    {
-      "name": "Hyllie",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hyllie",
-      "gleise": 2
-    },
-    {
+      "gleise": 1,
       "name": "11",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "1",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "12",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "1",
-      "gleise": 1
+      "stamm": "12",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "1",
-      "gleise": 1
+      "stamm": "2",
+      "typ": "Gl"
     },
     {
-      "name": "1",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "1",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "31",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "31",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "32",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "31",
-      "gleise": 1
+      "stamm": "32",
+      "typ": "Gl"
     },
     {
-      "name": "31",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "32",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "31",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "34",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "31",
-      "gleise": 1
-    },
-    {
-      "name": "35",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "31",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "33",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "33",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "33",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "31",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "34",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "31",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "35",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "35",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "35",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "31",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "36",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "36",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "37",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "37",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "37",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "36",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "36",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "Abstell",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "36",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abstell",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abstell",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bbf",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Depot 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Depot 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Depot 1",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Depot 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Depot 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Depot 2",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hyllie",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Hyllie",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hyllie",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
       "name": "Kalvebod",
-      "typ": "Bft",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Kalvebod"
+      "typ": "Bf"
     },
     {
-      "name": "Kalvebod",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Kalvebod",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Kalvebod",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "1",
-      "typ": "Bft",
       "auto": false,
+      "flags": "",
+      "name": "Kalvebod",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Kastrup"
+      "stamm": "Kalvebod",
+      "typ": "Bft"
     },
     {
-      "name": "31",
-      "typ": "Bft",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Kalvebod",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Bbf"
+      "stamm": "Kalvebod",
+      "typ": "Bs"
     },
     {
-      "name": "36",
-      "typ": "Bft",
       "auto": false,
+      "flags": "",
+      "name": "Kastrup",
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
       "flags": "",
-      "stamm": "Bbf"
+      "name": "Klv",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Klv 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Klv",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Klv 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Klv 11",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Klv 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Klv 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Klv 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Klv 11",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Klv 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Klv 12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "København H",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "København H",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "København H",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Peberholm",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Peberholm",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peberholm",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peberholm",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peberholm",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peberholm",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peberholm",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tårnby",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tårnby",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tårnby",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tårnby",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tårnby",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tårnby",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tårnby",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Valby",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Valby",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Valby",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ørestad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ørestad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ørestad",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ørestad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ørestad",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ørestad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ørestad",
+      "typ": "Gl"
     }
   ],
   "strecken": [
     {
-      "name": "København H-Hyllie",
-      "haupt": true,
-      "ordnung": 1,
       "auto": false,
+      "haupt": true,
+      "name": "København H-Hyllie",
+      "ordnung": 1,
       "stationen": [
         "Anst København H",
         "Bf Kalvebod",
@@ -595,10 +600,10 @@
       ]
     },
     {
-      "name": "Valby-Hyllie",
-      "haupt": false,
-      "ordnung": 2,
       "auto": false,
+      "haupt": false,
+      "name": "Valby-Hyllie",
+      "ordnung": 2,
       "stationen": [
         "Anst Valby",
         "Bf Klv",
@@ -623,10 +628,5 @@
       "station2": "Bf Kastrup"
     }
   ],
-  "zugschema": "schweden",
-  "_aid": 306,
-  "_build": 5851,
-  "_name": "Kastrup",
-  "_region": "Danmark Øst",
-  "_version": 3
+  "zugschema": "schweden"
 }

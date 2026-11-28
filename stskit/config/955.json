@@ -1,0 +1,1508 @@
+{
+  "_aid": 955,
+  "_build": 5851,
+  "_name": "Helsingborg",
+  "_region": "Sverige",
+  "_version": 3,
+  "default": true,
+  "elemente": [
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Alstom",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Alstom",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Alstom",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Barkåkra",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Barkåkra",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Barkåkra",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Barkåkra",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Barkåkra",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Barkåkra",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Barkåkra",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bjuv",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bjuv",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bjuv",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Elektrokoppar",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Elektrokoppar",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Elektrokoppar",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "För",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "För 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "För 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "För 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Gbg",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Gbg",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Gbg",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Halmstad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Halmstad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Halmstad",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hasslarp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hasslarp 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hasslarp",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hasslarp 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hasslarp",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Havn",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Havn",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Havn",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hb 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 14",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 14",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 15",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 16-19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 1a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 1b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 2a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 2b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hb 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 3a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 3b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 4a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 4b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hb 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hb 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hb 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hbgb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hbgb 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 15",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hbgb 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 16",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 16",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hbgb 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 17",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 17",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 24",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 25",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 24",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 24",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hbgb 25",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 25",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 25",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 25",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 25",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hbgb 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbgb 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbgb 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Industri",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Industri",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Industri",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ka",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ka 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ka 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ka 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ka 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ka 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ka 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ka 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ka",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ka 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ka 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ka 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ka 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ka 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ka 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Kävlinge",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Kävlinge",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Kävlinge",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Mia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Mia 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mia",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mia 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mia 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mia 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mia 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mia 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mia 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mia 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mia 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mia 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mia 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mia 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mia 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Teckomatorp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Teckomatorp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Teckomatorp",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Veg",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Veg 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Veg 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Veg 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Veg 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Veg 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Veg",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Veg 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Veg 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Veg 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Veg 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Verkstad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verkstad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verkstad",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Viarp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Viarp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Viarp",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Viarp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Viarp",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Viarp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Viarp",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ä",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ä 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ä 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ä 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ätk",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ätk 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ätk 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ätk 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ätk 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ätk 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ätk",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ätk 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ätk 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ätk 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ätk 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Åstorp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Åstorp",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Åstorp",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Öda",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Öda 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Öda",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Öda 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Öda 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Öda 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Öda 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Öda 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Öda 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Öda 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Öda 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Öda 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Öda 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Öda 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Öda 2",
+      "typ": "Gl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "Bjuv-Halmstad",
+      "ordnung": 1,
+      "stationen": [
+        "Anst Bjuv",
+        "Bf Ätk",
+        "Bf Hbgb",
+        "Bf Hb",
+        "Bf Mia",
+        "Bf Öda",
+        "Bf Ka",
+        "Bf Veg",
+        "Bf Ä",
+        "Bf Barkåkra",
+        "Bf För",
+        "Anst Halmstad"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "Kävlinge-Halmstad",
+      "ordnung": 2,
+      "stationen": [
+        "Anst Kävlinge",
+        "Bf Hbgb",
+        "Bf Hb",
+        "Bf Mia",
+        "Bf Öda",
+        "Bf Ka",
+        "Bf Veg",
+        "Bf Ä",
+        "Bf Barkåkra",
+        "Bf För",
+        "Anst Halmstad"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "Teckomatorp-Halmstad",
+      "ordnung": 3,
+      "stationen": [
+        "Anst Teckomatorp",
+        "Bf Hbgb",
+        "Bf Hb",
+        "Bf Mia",
+        "Bf Öda",
+        "Bf Ka",
+        "Bf Veg",
+        "Bf Ä",
+        "Bf Barkåkra",
+        "Bf För",
+        "Anst Halmstad"
+      ]
+    }
+  ],
+  "streckenmarkierung": [
+    {
+      "flags": "G",
+      "station1": "Bf Hbgb",
+      "station2": "Anst Teckomatorp"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Hbgb",
+      "station2": "Bf Ätk"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Hb",
+      "station2": "Bf Mia"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Ätk",
+      "station2": "Anst Bjuv"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Ka",
+      "station2": "Bf Öda"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Ka",
+      "station2": "Bf Veg"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Öda",
+      "station2": "Bf Mia"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Ä",
+      "station2": "Bf Veg"
+    }
+  ],
+  "zugschema": "schweden"
+}

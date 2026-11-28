@@ -1,1833 +1,1839 @@
 {
+  "_aid": 146,
+  "_build": 5851,
+  "_name": "Tarvisio Boscov.",
+  "_region": "Triveneto",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
+      "auto": false,
+      "flags": "",
       "name": "Artegna",
-      "typ": "Bf",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Bf"
     },
     {
-      "name": "ex Bagni S.Caterina",
-      "typ": "Bf",
       "auto": false,
+      "flags": "",
+      "name": "Artegna",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "stamm": "Artegna",
+      "typ": "Bft"
     },
     {
-      "name": "Tricesimo",
-      "typ": "Bf",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Artegna",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "stamm": "Artegna",
+      "typ": "Bs"
     },
     {
-      "name": "Venzone",
-      "typ": "Bf",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Artegna",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "stamm": "Artegna",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
       "name": "Carnia",
-      "typ": "Bf",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Bf"
     },
     {
-      "name": "GEMONA",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "GEMONA FM",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "PM VAT",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Pontebba",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "TARVISIO",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Tarcento",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ugovizza",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "cantiere B",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "cantiere C",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "cantiere D",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "cantiere E",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "cantiere F",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Artegna",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Artegna"
-    },
-    {
-      "name": "Artegna",
-      "typ": "Bs",
-      "auto": false,
+      "name": "Carnia",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Artegna",
-      "gleise": 1
+      "stamm": "Carnia",
+      "typ": "Bft"
     },
     {
-      "name": "Artegna",
-      "typ": "Gl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Artegna",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere B dispari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere B dispari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere B pari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere B pari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere C dispari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere C dispari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere C pari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere C pari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere D dispari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere D dispari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere D pari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere D pari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere E dispari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere E dispari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere E pari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere E pari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere F pari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere F pari",
-      "gleise": 1
-    },
-    {
-      "name": "cantiere F dispari",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere F dispari",
-      "gleise": 1
-    },
-    {
-      "name": "Carnia II",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Carnia II",
-      "gleise": 1
-    },
-    {
-      "name": "Carnia IV",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Carnia IV",
-      "gleise": 1
-    },
-    {
-      "name": "Carnia III",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Carnia III",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Carnia I",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Carnia I",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "ex Bagni S.Caterina",
-      "typ": "Bft",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "ex Bagni S.Caterina"
-    },
-    {
-      "name": "ex Bagni S.Caterina",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ex Bagni S.Caterina",
-      "gleise": 1
-    },
-    {
-      "name": "ex Bagni S.Caterina",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ex Bagni S.Caterina",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA I",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA I",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA III",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA III",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA II",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA II",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA IV",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA IV",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA V FM",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA V FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA IV FM",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA IV FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA II FM",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA II FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA III FM",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA III FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA I FM",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA I FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA VI FM",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA VI FM",
-      "gleise": 1
-    },
-    {
-      "name": "manovra SSE",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "manovra SSE",
-      "gleise": 1
-    },
-    {
-      "name": "manovra SSE",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "manovra SSE",
-      "gleise": 1
-    },
-    {
-      "name": "Tr Prisnig",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr Prisnig",
-      "gleise": 1
-    },
-    {
-      "name": "Tr Prisnig",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr Prisnig",
-      "gleise": 1
-    },
-    {
-      "name": "manovra Sud",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "manovra Sud",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT IV",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT IV",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT III",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT III",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT II",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT II",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT I",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT I",
-      "gleise": 1
-    },
-    {
-      "name": "Pontebba I",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba I",
-      "gleise": 1
-    },
-    {
-      "name": "Pontebba II",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba II",
-      "gleise": 1
-    },
-    {
-      "name": "Pontebba IV",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba IV",
-      "gleise": 1
-    },
-    {
-      "name": "Pontebba III",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba III",
-      "gleise": 1
-    },
-    {
-      "name": "Tarcento IV",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento IV",
-      "gleise": 1
-    },
-    {
-      "name": "Tarcento III",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento III",
-      "gleise": 1
-    },
-    {
-      "name": "Tarcento I",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento I",
-      "gleise": 1
-    },
-    {
-      "name": "Tarcento II",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento II",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO VI",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO VI",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO VII",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO VII",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO VIII",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO VIII",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO III",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO III",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO III [lato AT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO III",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO III [lato IT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO III",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO IV",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO IV",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO IV [lato AT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO IV",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO IV [lato IT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO IV",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO I",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO I",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO I [lato AT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO I",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO I [lato IT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO I",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO V",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO V",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO V [lato AT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO V",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO V [lato IT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO V",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO II",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO II",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO II [lato AT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO II",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO II [lato IT]",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO II",
-      "gleise": 1
-    },
-    {
-      "name": "Tr IIa",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr IIa",
-      "gleise": 1
-    },
-    {
-      "name": "Tr IIa",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr IIa",
-      "gleise": 1
-    },
-    {
-      "name": "Tr IIb",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr IIb",
-      "gleise": 1
-    },
-    {
-      "name": "Tr IIb",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr IIb",
-      "gleise": 1
-    },
-    {
-      "name": "Tr Leila",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr Leila",
-      "gleise": 1
-    },
-    {
-      "name": "Tr Leila",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr Leila",
-      "gleise": 1
-    },
-    {
-      "name": "Tricesimo",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tricesimo"
-    },
-    {
-      "name": "Tricesimo",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tricesimo",
-      "gleise": 1
-    },
-    {
-      "name": "Tricesimo",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tricesimo",
-      "gleise": 1
-    },
-    {
-      "name": "Ugovizza IV",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza IV",
-      "gleise": 1
-    },
-    {
-      "name": "Ugovizza II",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza II",
-      "gleise": 1
-    },
-    {
-      "name": "Ugovizza III",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza III",
-      "gleise": 1
-    },
-    {
-      "name": "Ugovizza I",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza I",
-      "gleise": 1
-    },
-    {
-      "name": "Venzone",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Venzone"
-    },
-    {
-      "name": "Venzone",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Venzone",
-      "gleise": 1
-    },
-    {
-      "name": "Venzone",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Venzone",
-      "gleise": 1
-    },
-    {
-      "name": "Udine",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Thörl ÖBB",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Serfer",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "SSE",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Osoppo",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Deposito",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Tr Sud",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Tr Prisnig",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Tr Leila",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Tr IIa",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Tr IIb",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Udine",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Udine",
-      "gleise": 1
-    },
-    {
-      "name": "UD Parco",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Udine",
-      "gleise": 1
-    },
-    {
-      "name": "Cervignano SM",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Udine",
-      "gleise": 1
-    },
-    {
-      "name": "Thörl ÖBB",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Thörl ÖBB",
-      "gleise": 2
-    },
-    {
-      "name": "Serfer",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Serfer",
-      "gleise": 1
-    },
-    {
-      "name": "SSE",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SSE",
-      "gleise": 1
-    },
-    {
-      "name": "Osoppo",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Osoppo",
-      "gleise": 1
-    },
-    {
-      "name": "Deposito",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Deposito",
-      "gleise": 1
-    },
-    {
-      "name": "Tr Sud",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr Sud",
-      "gleise": 1
-    },
-    {
-      "name": "Tr Prisnig",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr Prisnig",
-      "gleise": 1
-    },
-    {
-      "name": "Tr Leila",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr Leila",
-      "gleise": 1
-    },
-    {
-      "name": "Tr IIa",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr IIa",
-      "gleise": 1
-    },
-    {
-      "name": "Tr IIb",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tr IIb",
-      "gleise": 1
-    },
-    {
-      "name": "manovra Sud",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "manovra Sud",
-      "gleise": 1
-    },
-    {
-      "name": "Carnia",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Carnia"
-    },
-    {
-      "name": "GEMONA",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA"
-    },
-    {
-      "name": "GEMONA FM",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA FM"
-    },
-    {
-      "name": "GEMONA I",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA III",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA II",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA IV",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA V FM",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA IV FM",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA II FM",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA III FM",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA I FM",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA FM",
-      "gleise": 1
-    },
-    {
-      "name": "GEMONA VI FM",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GEMONA FM",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT IV",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT III",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT II",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT I",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT",
-      "gleise": 1
-    },
-    {
-      "name": "PM VAT",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM VAT"
-    },
-    {
-      "name": "Pontebba",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba"
-    },
-    {
-      "name": "manovra SSE",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba"
-    },
-    {
-      "name": "Pontebba I",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba",
-      "gleise": 1
-    },
-    {
-      "name": "Pontebba II",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba",
-      "gleise": 1
-    },
-    {
-      "name": "Pontebba IV",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba",
-      "gleise": 1
-    },
-    {
-      "name": "Pontebba III",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Pontebba",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO"
-    },
-    {
-      "name": "Tr IIa",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO"
-    },
-    {
-      "name": "Tr Leila",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO"
-    },
-    {
-      "name": "Tr Prisnig",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO"
-    },
-    {
-      "name": "Tr IIb",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO"
-    },
-    {
-      "name": "manovra Sud",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO"
-    },
-    {
-      "name": "TARVISIO VI",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO VII",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO VIII",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO III",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO IV",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO I",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO V",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO",
-      "gleise": 1
-    },
-    {
-      "name": "TARVISIO II",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "TARVISIO",
-      "gleise": 1
-    },
-    {
-      "name": "Tarcento",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento"
-    },
-    {
-      "name": "Tarcento IV",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento",
-      "gleise": 1
-    },
-    {
-      "name": "Tarcento III",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento",
-      "gleise": 1
-    },
-    {
-      "name": "Tarcento I",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento",
-      "gleise": 1
-    },
-    {
-      "name": "Tarcento II",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tarcento",
-      "gleise": 1
-    },
-    {
-      "name": "Ugovizza",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza"
-    },
-    {
-      "name": "Ugovizza IV",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza",
-      "gleise": 1
-    },
-    {
-      "name": "Ugovizza II",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza",
-      "gleise": 1
-    },
-    {
-      "name": "Ugovizza III",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza",
-      "gleise": 1
-    },
-    {
-      "name": "Ugovizza I",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ugovizza",
-      "gleise": 1
-    },
-    {
-      "name": "Carnia II",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Carnia",
-      "gleise": 1
-    },
-    {
-      "name": "Carnia IV",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Carnia",
-      "gleise": 1
-    },
-    {
-      "name": "Carnia III",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Carnia",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Carnia I",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Carnia",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Carnia II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Carnia II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Carnia II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Carnia",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Carnia III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Carnia III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Carnia III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Carnia",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Carnia IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Carnia IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Carnia IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Carnia",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cervignano SM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Udine",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Deposito",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Deposito",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Deposito",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "GEMONA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "GEMONA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "GEMONA FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "GEMONA FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA FM",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA I",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA I FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA I FM",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA I FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA FM",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA II FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA II FM",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA II FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA FM",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA III FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA III FM",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA III FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA FM",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA IV FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA IV FM",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA IV FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA FM",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA V FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA V FM",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA V FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA FM",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA VI FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA VI FM",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GEMONA VI FM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GEMONA FM",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Osoppo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Osoppo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Osoppo",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PM VAT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PM VAT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM VAT I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT I",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM VAT I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM VAT II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM VAT II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM VAT III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM VAT III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM VAT IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM VAT IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM VAT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Pontebba",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Pontebba",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pontebba I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba I",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pontebba I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pontebba II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pontebba II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pontebba III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pontebba III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pontebba IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pontebba IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SSE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SSE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SSE",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Serfer",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Serfer",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Serfer",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "TARVISIO",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "TARVISIO",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO I",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO I [lato AT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO I",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO I [lato IT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO I",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO II [lato AT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO II [lato IT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO III [lato AT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO III [lato IT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO IV [lato AT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO IV [lato IT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO V",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO V",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO V",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO V [lato AT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO V",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO V [lato IT]",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO V",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO VI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO VI",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO VI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO VII",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO VII",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO VII",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO VIII",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO VIII",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TARVISIO VIII",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tarcento",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tarcento",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tarcento I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento I",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tarcento I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tarcento II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tarcento II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tarcento III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tarcento III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tarcento IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tarcento IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tarcento",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Thörl ÖBB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Thörl ÖBB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Thörl ÖBB",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr IIa",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr IIa",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr IIa",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr IIa",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr IIa",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr IIa",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr IIa",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr IIa",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr IIb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr IIb",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr IIb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr IIb",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr IIb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr IIb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr IIb",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr IIb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr Leila",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr Leila",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr Leila",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr Leila",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr Leila",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr Leila",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr Leila",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr Leila",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr Prisnig",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr Prisnig",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr Prisnig",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr Prisnig",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr Prisnig",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr Prisnig",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr Prisnig",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr Prisnig",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tr Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tr Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tr Sud",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tricesimo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tricesimo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tricesimo",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tricesimo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tricesimo",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tricesimo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tricesimo",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "UD Parco",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Udine",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Udine",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Udine",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Udine",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ugovizza",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ugovizza",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ugovizza I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza I",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ugovizza I",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ugovizza II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza II",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ugovizza II",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ugovizza III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza III",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ugovizza III",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ugovizza IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza IV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ugovizza IV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ugovizza",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Venzone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Venzone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Venzone",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Venzone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Venzone",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Venzone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Venzone",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
       "name": "cantiere B",
-      "typ": "Bft",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere B"
+      "typ": "Bf"
     },
     {
-      "name": "cantiere C",
-      "typ": "Bft",
       "auto": false,
+      "flags": "",
+      "name": "cantiere B",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere C"
+      "stamm": "cantiere B",
+      "typ": "Bft"
     },
     {
-      "name": "cantiere D",
-      "typ": "Bft",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "cantiere D"
-    },
-    {
-      "name": "cantiere E",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere E"
-    },
-    {
-      "name": "cantiere F",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere F"
-    },
-    {
+      "gleise": 1,
       "name": "cantiere B dispari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere B",
-      "gleise": 1
+      "stamm": "cantiere B dispari",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "cantiere B dispari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere B",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "cantiere B pari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "cantiere B pari",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "cantiere B pari",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "cantiere B",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "cantiere C",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "cantiere C",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere C",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "cantiere C dispari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere C",
-      "gleise": 1
+      "stamm": "cantiere C dispari",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "cantiere C dispari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere C",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "cantiere C pari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "cantiere C pari",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "cantiere C pari",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "cantiere C",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "cantiere D",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "cantiere D",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere D",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "cantiere D dispari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere D",
-      "gleise": 1
+      "stamm": "cantiere D dispari",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "cantiere D dispari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere D",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "cantiere D pari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "cantiere D pari",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "cantiere D pari",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "cantiere D",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "cantiere E",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "cantiere E",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere E",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "cantiere E dispari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere E",
-      "gleise": 1
+      "stamm": "cantiere E dispari",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "cantiere E dispari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere E",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "cantiere E pari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "cantiere E pari",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "cantiere E pari",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "cantiere E",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "cantiere F pari",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "cantiere F",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "cantiere F",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "cantiere F",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere F",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "cantiere F dispari",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "cantiere F dispari",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "cantiere F dispari",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "cantiere F",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "cantiere F pari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere F pari",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "cantiere F pari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "cantiere F",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ex Bagni S.Caterina",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ex Bagni S.Caterina",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ex Bagni S.Caterina",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ex Bagni S.Caterina",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ex Bagni S.Caterina",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ex Bagni S.Caterina",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ex Bagni S.Caterina",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "manovra SSE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "manovra SSE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "manovra SSE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "manovra SSE",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "manovra SSE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Pontebba",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "manovra Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "manovra Sud",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "manovra Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "manovra Sud",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "manovra Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TARVISIO",
+      "typ": "Bft"
     }
   ],
   "strecken": [
     {
+      "auto": false,
+      "haupt": true,
       "name": "Udine-Thörl",
       "ordnung": 1,
-      "auto": false,
       "stationen": [
         "Anst Udine",
         "Bf PM VAT",
@@ -1852,10 +1858,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "italien",
-  "_aid": 146,
-  "_build": 5851,
-  "_name": "Tarvisio Boscov.",
-  "_region": "Triveneto",
-  "_version": 3
+  "zugschema": "italien"
 }

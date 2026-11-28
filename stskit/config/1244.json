@@ -1,632 +1,651 @@
 {
+  "_aid": 1244,
+  "_build": 5851,
+  "_name": "Aalter",
+  "_region": "Belgien",
+  "_version": 3,
   "default": true,
   "elemente": [
     {
-      "name": "Beernem",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bellem",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bruges",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Hansbeke",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Landegem",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Lichtervelde",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Maria-Aalter",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Oostkamp",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Tronchiennes",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "ZD",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Zedelgem",
-      "typ": "Bf",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Aalter",
-      "typ": "Bf",
       "auto": false,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "4G",
-      "typ": "Gl",
-      "auto": false,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "4",
-      "gleise": 1
-    },
-    {
-      "name": "4",
-      "typ": "Gl",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "4",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "1",
-      "typ": "Gl",
-      "auto": false,
       "sichtbar": true,
-      "flags": "",
       "stamm": "1",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "1G",
-      "typ": "Gl",
-      "auto": false,
       "sichtbar": true,
-      "flags": "",
       "stamm": "1",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "3",
-      "typ": "Gl",
       "auto": false,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "2",
-      "typ": "Gl",
-      "auto": false,
       "sichtbar": true,
-      "flags": "",
       "stamm": "2",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "Beernem",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Beernem"
-    },
-    {
-      "name": "Beernem",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Beernem",
-      "gleise": 1
-    },
-    {
-      "name": "Beernem",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Beernem",
-      "gleise": 1
-    },
-    {
-      "name": "Bellem",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bellem"
-    },
-    {
-      "name": "Bellem",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bellem",
-      "gleise": 1
-    },
-    {
-      "name": "Bellem",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bellem",
-      "gleise": 1
-    },
-    {
-      "name": "Bruges",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bruges"
-    },
-    {
-      "name": "Bruges",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bruges",
-      "gleise": 1
-    },
-    {
-      "name": "Bruges",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bruges",
-      "gleise": 1
-    },
-    {
-      "name": "Hansbeke",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hansbeke"
-    },
-    {
-      "name": "Hansbeke",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hansbeke",
-      "gleise": 1
-    },
-    {
-      "name": "Hansbeke",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hansbeke",
-      "gleise": 1
-    },
-    {
-      "name": "Landegem",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Landegem"
-    },
-    {
-      "name": "Landegem",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Landegem",
-      "gleise": 1
-    },
-    {
-      "name": "Landegem",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Landegem",
-      "gleise": 1
-    },
-    {
-      "name": "Lichtervelde",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lichtervelde"
-    },
-    {
-      "name": "Lichtervelde",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lichtervelde",
-      "gleise": 1
-    },
-    {
-      "name": "Lichtervelde",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lichtervelde",
-      "gleise": 1
-    },
-    {
-      "name": "Maria-Aalter",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Maria-Aalter"
-    },
-    {
-      "name": "Maria-Aalter",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Maria-Aalter",
-      "gleise": 1
-    },
-    {
-      "name": "Maria-Aalter",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Maria-Aalter",
-      "gleise": 1
-    },
-    {
-      "name": "Oostkamp",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Oostkamp"
-    },
-    {
-      "name": "Oostkamp",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Oostkamp",
-      "gleise": 1
-    },
-    {
-      "name": "Oostkamp",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Oostkamp",
-      "gleise": 1
-    },
-    {
-      "name": "Tronchiennes",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tronchiennes"
-    },
-    {
-      "name": "Tronchiennes",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tronchiennes",
-      "gleise": 1
-    },
-    {
-      "name": "Tronchiennes",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Tronchiennes",
-      "gleise": 1
-    },
-    {
-      "name": "ZD 3",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD"
-    },
-    {
-      "name": "ZD 3",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD 3",
-      "gleise": 1
-    },
-    {
-      "name": "ZD 1",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD 3",
-      "gleise": 1
-    },
-    {
-      "name": "ZD 2",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD 3",
-      "gleise": 1
-    },
-    {
-      "name": "ZD 4",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD 3",
-      "gleise": 1
-    },
-    {
-      "name": "ZD 3",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD 3",
-      "gleise": 1
-    },
-    {
-      "name": "ZD 1",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD 1",
-      "gleise": 1
-    },
-    {
-      "name": "ZD 2",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD 2",
-      "gleise": 1
-    },
-    {
-      "name": "ZD 4",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZD 4",
-      "gleise": 1
-    },
-    {
-      "name": "Zedelgem",
-      "typ": "Bft",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Zedelgem"
-    },
-    {
-      "name": "Zedelgem",
-      "typ": "Bs",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Zedelgem",
-      "gleise": 1
-    },
-    {
-      "name": "Zedelgem",
-      "typ": "Gl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Zedelgem",
-      "gleise": 1
-    },
-    {
-      "name": "Lichtervelde",
-      "typ": "Anst",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CNHI Landmaschinen",
-      "typ": "Anst",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bruges 2",
-      "typ": "Anst",
-      "auto": true,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bruges 1/3",
-      "typ": "Anst",
       "auto": false,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Gand-Saint-Pierre",
-      "typ": "Anst",
-      "auto": false,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Lichtervelde",
-      "typ": "Agl",
-      "auto": true,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Lichtervelde",
-      "gleise": 2
-    },
-    {
-      "name": "CNHI Landmaschinen",
-      "typ": "Agl",
-      "auto": true,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CNHI Landmaschinen",
-      "gleise": 1
-    },
-    {
-      "name": "3",
-      "typ": "Bft",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Aalter"
-    },
-    {
-      "name": "Bruges 2",
-      "typ": "Agl",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bruges 2",
-      "gleise": 2
-    },
-    {
-      "name": "Bruges 1",
-      "typ": "Agl",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bruges 1/3",
-      "gleise": 2
-    },
-    {
-      "name": "Bruges 3",
-      "typ": "Agl",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bruges 1/3",
-      "gleise": 2
-    },
-    {
-      "name": "Gand-Saint-Pierre Nah",
-      "typ": "Agl",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Gand-Saint-Pierre",
-      "gleise": 2
-    },
-    {
-      "name": "Gand-Saint-Pierre Fern",
-      "typ": "Agl",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Gand-Saint-Pierre",
-      "gleise": 2
-    },
-    {
-      "name": "4",
-      "typ": "Bs",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "1",
-      "typ": "Bs",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "3",
-      "typ": "Bs",
-      "auto": false,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "2",
-      "typ": "Bs",
-      "auto": false,
       "sichtbar": true,
-      "flags": "",
       "stamm": "3",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "3",
+      "sichtbar": true,
+      "stamm": "Aalter",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4G",
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Aalter",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Beernem",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Beernem",
+      "sichtbar": true,
+      "stamm": "Beernem",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Beernem",
+      "sichtbar": true,
+      "stamm": "Beernem",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Beernem",
+      "sichtbar": true,
+      "stamm": "Beernem",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bellem",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bellem",
+      "sichtbar": true,
+      "stamm": "Bellem",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bellem",
+      "sichtbar": true,
+      "stamm": "Bellem",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bellem",
+      "sichtbar": true,
+      "stamm": "Bellem",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bruges",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bruges",
+      "sichtbar": true,
+      "stamm": "Bruges",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bruges",
+      "sichtbar": true,
+      "stamm": "Bruges",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bruges",
+      "sichtbar": true,
+      "stamm": "Bruges",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Bruges 1",
+      "sichtbar": true,
+      "stamm": "Bruges 1/3",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bruges 1/3",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bruges 2",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Bruges 2",
+      "sichtbar": true,
+      "stamm": "Bruges 2",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Bruges 3",
+      "sichtbar": true,
+      "stamm": "Bruges 1/3",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CNHI Landmaschinen",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CNHI Landmaschinen",
+      "sichtbar": true,
+      "stamm": "CNHI Landmaschinen",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Gand-Saint-Pierre",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Gand-Saint-Pierre Fern",
+      "sichtbar": true,
+      "stamm": "Gand-Saint-Pierre",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Gand-Saint-Pierre Nah",
+      "sichtbar": true,
+      "stamm": "Gand-Saint-Pierre",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hansbeke",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hansbeke",
+      "sichtbar": true,
+      "stamm": "Hansbeke",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hansbeke",
+      "sichtbar": true,
+      "stamm": "Hansbeke",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hansbeke",
+      "sichtbar": true,
+      "stamm": "Hansbeke",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Landegem",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Landegem",
+      "sichtbar": true,
+      "stamm": "Landegem",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Landegem",
+      "sichtbar": true,
+      "stamm": "Landegem",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Landegem",
+      "sichtbar": true,
+      "stamm": "Landegem",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lichtervelde",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lichtervelde",
+      "sichtbar": true,
+      "stamm": "Lichtervelde",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lichtervelde",
+      "sichtbar": true,
+      "stamm": "Lichtervelde",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lichtervelde",
+      "sichtbar": true,
+      "stamm": "Lichtervelde",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lichtervelde",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Lichtervelde",
+      "sichtbar": true,
+      "stamm": "Lichtervelde",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Maria-Aalter",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Maria-Aalter",
+      "sichtbar": true,
+      "stamm": "Maria-Aalter",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Maria-Aalter",
+      "sichtbar": true,
+      "stamm": "Maria-Aalter",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Maria-Aalter",
+      "sichtbar": true,
+      "stamm": "Maria-Aalter",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Oostkamp",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Oostkamp",
+      "sichtbar": true,
+      "stamm": "Oostkamp",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Oostkamp",
+      "sichtbar": true,
+      "stamm": "Oostkamp",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Oostkamp",
+      "sichtbar": true,
+      "stamm": "Oostkamp",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Tronchiennes",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Tronchiennes",
+      "sichtbar": true,
+      "stamm": "Tronchiennes",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tronchiennes",
+      "sichtbar": true,
+      "stamm": "Tronchiennes",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tronchiennes",
+      "sichtbar": true,
+      "stamm": "Tronchiennes",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ZD",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZD 1",
+      "sichtbar": true,
+      "stamm": "ZD 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZD 1",
+      "sichtbar": true,
+      "stamm": "ZD 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZD 2",
+      "sichtbar": true,
+      "stamm": "ZD 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZD 2",
+      "sichtbar": true,
+      "stamm": "ZD 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ZD 3",
+      "sichtbar": true,
+      "stamm": "ZD",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZD 3",
+      "sichtbar": true,
+      "stamm": "ZD 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZD 3",
+      "sichtbar": true,
+      "stamm": "ZD 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZD 4",
+      "sichtbar": true,
+      "stamm": "ZD 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZD 4",
+      "sichtbar": true,
+      "stamm": "ZD 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Zedelgem",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Zedelgem",
+      "sichtbar": true,
+      "stamm": "Zedelgem",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Zedelgem",
+      "sichtbar": true,
+      "stamm": "Zedelgem",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Zedelgem",
+      "sichtbar": true,
+      "stamm": "Zedelgem",
+      "typ": "Gl"
     }
   ],
   "strecken": [
     {
+      "auto": false,
+      "name": "Bruges - Lichtervelde",
+      "ordnung": 1,
+      "stationen": [
+        "Anst Bruges 2",
+        "Bf Bruges",
+        "Bf ZD",
+        "Bf Zedelgem",
+        "Bf Lichtervelde",
+        "Anst Lichtervelde"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": true,
       "name": "Bruges-Grand-Saint-Pierre",
       "ordnung": 1,
-      "auto": false,
       "stationen": [
         "Bf Bruges",
         "Bf Oostkamp",
@@ -638,26 +657,8 @@
         "Bf Landegem",
         "Bf Tronchiennes"
       ]
-    },
-    {
-      "name": "Bruges - Lichtervelde",
-      "ordnung": 1,
-      "auto": false,
-      "stationen": [
-        "Anst Bruges 2",
-        "Bf Bruges",
-        "Bf ZD",
-        "Bf Zedelgem",
-        "Bf Lichtervelde",
-        "Anst Lichtervelde"
-      ]
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "benelux",
-  "_aid": 1244,
-  "_build": 5851,
-  "_name": "Aalter",
-  "_region": "Belgien",
-  "_version": 3
+  "zugschema": "benelux"
 }

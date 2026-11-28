@@ -1,1360 +1,1365 @@
 {
+  "_aid": 710,
+  "_build": 5851,
+  "_name": "RhB / Klosters",
+  "_region": "Ostschweiz",
+  "_version": 3,
   "default": true,
   "elemente": [
     {
-      "name": "CAPA",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CDUE",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DAD",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DAF",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DAGL",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DALT",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DAM",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DAV",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DAW",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FID",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FURN",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FUWI",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "JAZ",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "KLO",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "KLOD",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "KUEB",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "SAAS",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "SERN",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "WIES",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CAPA",
-      "typ": "Bft",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "CAPA"
-    },
-    {
-      "name": "CAPA",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAPA",
-      "gleise": 1
-    },
-    {
-      "name": "CAPA",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAPA",
-      "gleise": 1
-    },
-    {
-      "name": "CDUE",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CDUE"
-    },
-    {
-      "name": "CDUE 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CDUE 1",
-      "gleise": 1
-    },
-    {
-      "name": "CDUE 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CDUE 2",
-      "gleise": 1
-    },
-    {
-      "name": "DAD",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAD"
-    },
-    {
-      "name": "DAD 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAD 1",
-      "gleise": 1
-    },
-    {
-      "name": "DAD 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAD 2",
-      "gleise": 1
-    },
-    {
-      "name": "DAF",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAF"
-    },
-    {
-      "name": "DAF 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAF 1",
-      "gleise": 1
-    },
-    {
-      "name": "DAF 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAF 2",
-      "gleise": 1
-    },
-    {
-      "name": "DAGL",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAGL"
-    },
-    {
-      "name": "DAGL 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAGL 2",
-      "gleise": 1
-    },
-    {
-      "name": "DAGL 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAGL 1",
-      "gleise": 1
-    },
-    {
-      "name": "DALT",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DALT"
-    },
-    {
-      "name": "DALT 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DALT 1",
-      "gleise": 1
-    },
-    {
-      "name": "DALT 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DALT 2",
-      "gleise": 1
-    },
-    {
-      "name": "DAM",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAM"
-    },
-    {
-      "name": "DAM",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAM",
-      "gleise": 1
-    },
-    {
-      "name": "DAM",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAM",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 11",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV"
-    },
-    {
-      "name": "DAV 50",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV"
-    },
-    {
-      "name": "DAV 3",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV"
-    },
-    {
-      "name": "DAV",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV"
-    },
-    {
-      "name": "DAV 2A",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 2",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 2B",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 2",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 2",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 1",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 1A",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 1",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 1B",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 1",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 5",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 4",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 3",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 11",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 11",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 11",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 11",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 50",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 50",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 51",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 50",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 50",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 50",
-      "gleise": 1
-    },
-    {
-      "name": "DAV 51",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 51",
-      "gleise": 1
-    },
-    {
-      "name": "DAW",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAW"
-    },
-    {
-      "name": "DAW 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAW 1",
-      "gleise": 1
-    },
-    {
-      "name": "DAW 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DAW 2",
-      "gleise": 1
-    },
-    {
-      "name": "FID",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FID"
-    },
-    {
-      "name": "FID",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FID",
-      "gleise": 1
-    },
-    {
-      "name": "FID",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FID",
-      "gleise": 1
-    },
-    {
-      "name": "FURN",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FURN"
-    },
-    {
-      "name": "FURN",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FURN",
-      "gleise": 1
-    },
-    {
-      "name": "FURN",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FURN",
-      "gleise": 1
-    },
-    {
-      "name": "FUWI",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FUWI"
-    },
-    {
-      "name": "FUWI",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FUWI",
-      "gleise": 1
-    },
-    {
-      "name": "FUWI",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FUWI",
-      "gleise": 1
-    },
-    {
-      "name": "JAZ",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "JAZ"
-    },
-    {
-      "name": "JAZ",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "JAZ",
-      "gleise": 1
-    },
-    {
-      "name": "JAZ",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "JAZ",
-      "gleise": 1
-    },
-    {
-      "name": "KLO",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO"
-    },
-    {
-      "name": "KLO 2B",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO 2",
-      "gleise": 1
-    },
-    {
-      "name": "KLO 2A",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO 2",
-      "gleise": 1
-    },
-    {
-      "name": "KLO 3B",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO 3",
-      "gleise": 1
-    },
-    {
-      "name": "KLO 3A",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO 3",
-      "gleise": 1
-    },
-    {
-      "name": "KLO 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO 1",
-      "gleise": 1
-    },
-    {
-      "name": "KLO 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO 4",
-      "gleise": 1
-    },
-    {
-      "name": "KLOD",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLOD"
-    },
-    {
-      "name": "KLOD 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLOD 1",
-      "gleise": 1
-    },
-    {
-      "name": "KLOD 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KLOD 2",
-      "gleise": 1
-    },
-    {
-      "name": "KUEB 3",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KUEB"
-    },
-    {
-      "name": "KUEB",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KUEB"
-    },
-    {
-      "name": "KUEB 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KUEB 2",
-      "gleise": 1
-    },
-    {
-      "name": "KUEB 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KUEB 3",
-      "gleise": 1
-    },
-    {
-      "name": "KUEB 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "KUEB 1",
-      "gleise": 1
-    },
-    {
-      "name": "SAAS",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SAAS"
-    },
-    {
-      "name": "SAAS 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SAAS 2",
-      "gleise": 1
-    },
-    {
-      "name": "SAAS 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SAAS 1",
-      "gleise": 1
-    },
-    {
-      "name": "SERN",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SERN"
-    },
-    {
-      "name": "SERN 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SERN 2",
-      "gleise": 1
-    },
-    {
-      "name": "SERN 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SERN 1",
-      "gleise": 1
-    },
-    {
-      "name": "WIES",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "WIES"
-    },
-    {
-      "name": "WIES 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "WIES 2",
-      "gleise": 1
-    },
-    {
-      "name": "WIES 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "WIES 1",
-      "gleise": 1
-    },
-    {
-      "name": "Schiers",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Büel",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Selfranga",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Filisur",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "Abstellfeld",
-      "typ": "Anst",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Anst"
     },
     {
-      "name": "Depot",
-      "typ": "Anst",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Schiers",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Schiers",
-      "gleise": 1
-    },
-    {
-      "name": "Büel",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Büel",
-      "gleise": 1
-    },
-    {
-      "name": "Selfranga",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Selfranga",
-      "gleise": 1
-    },
-    {
-      "name": "Filisur",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Filisur",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Abstellfeld",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Abstellfeld",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "Depot",
-      "typ": "Agl",
       "auto": false,
+      "flags": "",
+      "name": "Büel",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Depot",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Büel",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Büel",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CAPA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CAPA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CAPA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAPA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CAPA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAPA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CAPA",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CDUE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CDUE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CDUE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "CDUE 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "CDUE",
-      "gleise": 1
+      "stamm": "CDUE 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CDUE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CDUE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "CDUE 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "CDUE 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "CDUE 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "CDUE",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "DAD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DAD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAD",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAD 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "DAD",
-      "gleise": 1
+      "stamm": "DAD 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAD 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAD",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAD 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "DAD 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "DAD 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "DAD",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "DAF",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DAF",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAF",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAF 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "DAF",
-      "gleise": 1
+      "stamm": "DAF 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAF 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAF",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAF 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "DAF 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "DAF 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "DAF",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "DAGL 2",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "DAGL",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "DAGL",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "DAGL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAGL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAGL 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "DAGL 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "DAGL 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "DAGL",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAGL 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAGL 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAGL 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAGL",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DALT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DALT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DALT",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DALT 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "DALT",
-      "gleise": 1
+      "stamm": "DALT 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DALT 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DALT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DALT 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "DALT 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "DALT 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "DALT",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "DAV 3",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "DAM",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV 3",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
-      "name": "DAV 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "DAM",
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "DAM",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "DAM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAM",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAM",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DAV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DAV",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "DAV",
-      "gleise": 1
+      "typ": "Bft"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAV 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "DAV",
-      "gleise": 1
+      "stamm": "DAV 1",
+      "typ": "Gl"
     },
     {
-      "name": "DAV 5",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "DAV",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "DAV 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 11",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 1A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 1B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 2A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 2B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DAV 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAV 4",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "DAV 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "DAV 4",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "DAV",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DAV 50",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 50",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 50",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 50",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 50",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 51",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 50",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAV 51",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAV 51",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DAW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DAW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAW",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAW 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "DAW",
-      "gleise": 1
+      "stamm": "DAW 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DAW 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DAW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "DAW 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "DAW 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "DAW 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "DAW",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "KLO 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "Depot",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
-      "name": "KLO 3",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Depot",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO",
-      "gleise": 1
+      "stamm": "Depot",
+      "typ": "Agl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "FID",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FID",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FID",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FID",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FID",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FID",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FID",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "FURN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FURN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FURN",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FURN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FURN",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FURN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FURN",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "FUWI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FUWI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FUWI",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FUWI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FUWI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FUWI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FUWI",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Filisur",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Filisur",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Filisur",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "JAZ",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "JAZ",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "JAZ",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "JAZ",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "JAZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "JAZ",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "JAZ",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "KLO",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "KLO",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLO",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "KLO 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "KLO",
-      "gleise": 1
+      "stamm": "KLO 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLO 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLO 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLO 2A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLO 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLO 2B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLO 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLO 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLO",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLO 3A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLO 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLO 3B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLO 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "KLO 4",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "KLO 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "KLO 4",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "KLO",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "KLOD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "KLOD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLOD",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "KLOD 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "KLOD",
-      "gleise": 1
+      "stamm": "KLOD 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLOD 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLOD",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "KLOD 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "KLOD 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "KLOD 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "KLOD",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "KUEB 3",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "KUEB",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "KUEB 3",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
-      "name": "KUEB 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "KUEB",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "KUEB",
-      "gleise": 1
+      "typ": "Bft"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "KUEB 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "KUEB 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "KUEB 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "KUEB",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "SAAS 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KUEB 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "SAAS",
-      "gleise": 1
+      "stamm": "KUEB 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KUEB 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KUEB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "KUEB 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KUEB",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KUEB 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KUEB 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KUEB 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KUEB 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "SAAS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SAAS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAAS",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "SAAS 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "SAAS 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "SAAS 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "SAAS",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "SERN 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAAS 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "SERN",
-      "gleise": 1
+      "stamm": "SAAS 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAAS 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAAS",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "SERN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SERN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SERN",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "SERN 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "SERN 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "SERN 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "SERN",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "WIES 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SERN 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "WIES",
-      "gleise": 1
+      "stamm": "SERN 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SERN 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SERN",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Schiers",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Schiers",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Schiers",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Selfranga",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Selfranga",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Selfranga",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "WIES",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "WIES",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "WIES",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "WIES 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "WIES 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "WIES 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "WIES",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "WIES 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "WIES 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "WIES 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "WIES",
+      "typ": "Bs"
     }
   ],
   "strecken": [
     {
-      "name": "Schiers-Filisur",
-      "haupt": false,
-      "ordnung": 1,
       "auto": false,
+      "haupt": true,
+      "name": "Schiers-Filisur",
+      "ordnung": 1,
       "stationen": [
         "Anst Schiers",
         "Bf FUWI",
@@ -1380,10 +1385,10 @@
       ]
     },
     {
-      "name": "Schiers-Selfranga",
-      "haupt": false,
-      "ordnung": 3,
       "auto": false,
+      "haupt": false,
+      "name": "Schiers-Selfranga",
+      "ordnung": 2,
       "stationen": [
         "Anst Schiers",
         "Bf FUWI",
@@ -1400,11 +1405,67 @@
       ]
     }
   ],
-  "streckenmarkierung": [],
-  "zugschema": "schweiz-rhb",
-  "_aid": 710,
-  "_build": 5851,
-  "_name": "RhB / Klosters",
-  "_region": "Ostschweiz",
-  "_version": 3
+  "streckenmarkierung": [
+    {
+      "flags": "None",
+      "station1": "Bf DALT",
+      "station2": "Bf CDUE"
+    },
+    {
+      "flags": "None",
+      "station1": "Bf DALT",
+      "station2": "Bf DAW"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf KLO",
+      "station2": "Bf KLOD"
+    },
+    {
+      "flags": "None",
+      "station1": "Bf KLO",
+      "station2": "Bf CDUE"
+    },
+    {
+      "fahrzeit": 2.0,
+      "station1": "Bf FUWI",
+      "station2": "Bf FURN"
+    },
+    {
+      "fahrzeit": 2.0,
+      "station1": "Bf JAZ",
+      "station2": "Bf FURN"
+    },
+    {
+      "fahrzeit": 2.0,
+      "station1": "Bf JAZ",
+      "station2": "Bf FID"
+    },
+    {
+      "fahrzeit": 4.0,
+      "station1": "Bf KUEB",
+      "station2": "Bf FID"
+    },
+    {
+      "fahrzeit": 3.5,
+      "station1": "Bf KUEB",
+      "station2": "Bf CAPA"
+    },
+    {
+      "fahrzeit": 3.5,
+      "station1": "Bf KLOD",
+      "station2": "Bf SERN"
+    },
+    {
+      "fahrzeit": 3.0,
+      "station1": "Bf SAAS",
+      "station2": "Bf CAPA"
+    },
+    {
+      "fahrzeit": 4.5,
+      "station1": "Bf SAAS",
+      "station2": "Bf SERN"
+    }
+  ],
+  "zugschema": "schweiz-rhb"
 }

@@ -1,660 +1,665 @@
 {
+  "_aid": 658,
+  "_build": 5851,
+  "_name": "Lausanne",
+  "_region": "Westschweiz",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
-      "name": "BOSS",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CVN",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "LS",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "PRMA",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "PU",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "PUN",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "BOSS",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "BOSS"
-    },
-    {
       "name": "BOSS",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "name": "BOSS",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "BOSS",
-      "gleise": 1
+      "typ": "Bft"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "BOSS",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "BOSS",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "CVN",
-      "typ": "Bft",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "CVN"
-    },
-    {
-      "name": "CVN 1",
-      "typ": "Gl",
-      "auto": false,
+      "gleise": 1,
+      "name": "BOSS",
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "BOSS",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
-      "stamm": "CVN 1",
-      "gleise": 1
-    },
-    {
-      "name": "CVN 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CVN 2",
-      "gleise": 1
-    },
-    {
-      "name": "LS",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS"
-    },
-    {
-      "name": "LS 9",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "S",
-      "stamm": "LS 9",
-      "gleise": 1
-    },
-    {
-      "name": "LS 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 5",
-      "gleise": 1
-    },
-    {
-      "name": "LS 7",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 7",
-      "gleise": 1
-    },
-    {
-      "name": "LS 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 4",
-      "gleise": 1
-    },
-    {
-      "name": "LS 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 2",
-      "gleise": 1
-    },
-    {
-      "name": "LS 70",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 70",
-      "gleise": 1
-    },
-    {
-      "name": "LS 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 3",
-      "gleise": 1
-    },
-    {
-      "name": "LS 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 1",
-      "gleise": 1
-    },
-    {
-      "name": "LS 6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 6",
-      "gleise": 1
-    },
-    {
-      "name": "LS 8",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS 8",
-      "gleise": 1
-    },
-    {
-      "name": "LS T4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS T4",
-      "gleise": 1
-    },
-    {
-      "name": "LS T3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LS T3",
-      "gleise": 1
-    },
-    {
-      "name": "PRMA",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PRMA"
-    },
-    {
-      "name": "PRMA",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PRMA",
-      "gleise": 1
-    },
-    {
-      "name": "PRMA",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PRMA",
-      "gleise": 1
-    },
-    {
-      "name": "PU",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PU"
-    },
-    {
-      "name": "PU",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PU",
-      "gleise": 1
-    },
-    {
-      "name": "PU",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PU",
-      "gleise": 1
-    },
-    {
-      "name": "PUN",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PUN"
-    },
-    {
-      "name": "PUN",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PUN",
-      "gleise": 1
-    },
-    {
-      "name": "PUN",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PUN",
-      "gleise": 1
-    },
-    {
-      "name": "GRV",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "LSSB",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "REN",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "P-Gruppe",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "CU",
-      "typ": "Anst",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Anst"
     },
     {
-      "name": "J-Gruppe",
-      "typ": "Anst",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "D-Gruppe",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "GRV 805",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "GRV",
-      "gleise": 1
-    },
-    {
-      "name": "GRV 905",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GRV",
-      "gleise": 1
-    },
-    {
-      "name": "LSSB",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LSSB",
-      "gleise": 1
-    },
-    {
-      "name": "REN 815",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "REN",
-      "gleise": 1
-    },
-    {
-      "name": "REN 812",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "REN",
-      "gleise": 1
-    },
-    {
-      "name": "REN 813",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "REN",
-      "gleise": 1
-    },
-    {
-      "name": "REN 811",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "REN",
-      "gleise": 1
-    },
-    {
-      "name": "REN 814",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "REN",
-      "gleise": 1
-    },
-    {
-      "name": "P-Gruppe",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P-Gruppe",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "CU 102",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "CU",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "CU 202",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "CU",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "J-Gruppe",
-      "typ": "Agl",
       "auto": false,
+      "flags": "",
+      "name": "CVN",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "J-Gruppe",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
-      "name": "D-Gruppe",
-      "typ": "Agl",
       "auto": false,
+      "flags": "",
+      "name": "CVN",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "D-Gruppe",
-      "gleise": 1
+      "stamm": "CVN",
+      "typ": "Bft"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "CVN 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "CVN",
-      "gleise": 1
+      "stamm": "CVN 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CVN 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CVN",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "CVN 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "CVN 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "CVN 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "CVN",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "LS 9",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "D-Gruppe",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
-      "name": "LS 5",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D-Gruppe",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "stamm": "D-Gruppe",
+      "typ": "Agl"
     },
     {
-      "name": "LS 7",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "GRV",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
-      "name": "LS 4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GRV 805",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "stamm": "GRV",
+      "typ": "Agl"
     },
     {
-      "name": "LS 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GRV 905",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "stamm": "GRV",
+      "typ": "Agl"
     },
     {
-      "name": "LS 70",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "J-Gruppe",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
-      "name": "LS 3",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "J-Gruppe",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "stamm": "J-Gruppe",
+      "typ": "Agl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "LS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "LS 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "stamm": "LS 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "LS 6",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "stamm": "LS 6",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 70",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS 70",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 70",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "LS 8",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LS",
-      "gleise": 1
+      "stamm": "LS 8",
+      "typ": "Gl"
     },
     {
-      "name": "LS T4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 8",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "LS",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "S",
+      "gleise": 1,
+      "name": "LS 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS 9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "LS T3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "LS T3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "LS T3",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "LS",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS T4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS T4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LS T4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LSSB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LSSB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LSSB",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "P-Gruppe",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "P-Gruppe",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P-Gruppe",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PRMA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PRMA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRMA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRMA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRMA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRMA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRMA",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PU",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PU",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PU",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PUN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PUN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PUN",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PUN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PUN",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PUN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PUN",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "REN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REN 811",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REN",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REN 812",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REN",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REN 813",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REN",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REN 814",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REN",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REN 815",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REN",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
+      "auto": true,
       "name": "REN-CU",
       "ordnung": 116,
-      "auto": true,
       "stationen": [
         "Anst REN",
         "Bf PRMA",
@@ -664,9 +669,10 @@
       ]
     },
     {
+      "auto": false,
+      "haupt": true,
       "name": "REN-GRV",
       "ordnung": 117,
-      "auto": true,
       "stationen": [
         "Anst REN",
         "Bf PRMA",
@@ -679,10 +685,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "schweiz",
-  "_aid": 658,
-  "_build": 5851,
-  "_name": "Lausanne",
-  "_region": "Westschweiz",
-  "_version": 3
+  "zugschema": "schweiz"
 }

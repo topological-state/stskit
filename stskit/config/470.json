@@ -1,836 +1,841 @@
 {
+  "_aid": 470,
+  "_build": 5851,
+  "_name": "Hamburg Hbf",
+  "_region": "Hamburg - Schleswig-Holstein",
+  "_version": 3,
   "default": true,
   "elemente": [
     {
-      "name": "Hamburg Hbf",
-      "typ": "Bf",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ericus",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Berliner Tor",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Dammtor",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Hasselbrook",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Hbf",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Anckelmannsplatz",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "9",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Hamburg Hbf"
-    },
-    {
-      "name": "27",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hamburg Hbf"
-    },
-    {
-      "name": "33",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hamburg Hbf"
-    },
-    {
+      "gleise": 1,
       "name": "10",
-      "typ": "Bs",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "9",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "9",
-      "typ": "Bs",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "9",
-      "gleise": 1
-    },
-    {
-      "name": "13a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "13b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "5b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "5",
-      "gleise": 1
-    },
-    {
-      "name": "5a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "5",
-      "gleise": 1
-    },
-    {
-      "name": "8b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "8",
-      "gleise": 1
-    },
-    {
-      "name": "8a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "8",
-      "gleise": 1
-    },
-    {
-      "name": "11b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "11",
-      "gleise": 1
-    },
-    {
-      "name": "11a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "11",
-      "gleise": 1
-    },
-    {
-      "name": "11b lang",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "11",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "10",
-      "typ": "Gl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "10",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "12b",
-      "typ": "Gl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "12",
-      "gleise": 1
-    },
-    {
-      "name": "12a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "12",
-      "gleise": 1
-    },
-    {
-      "name": "6a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "6",
-      "gleise": 1
-    },
-    {
-      "name": "6b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "6",
-      "gleise": 1
-    },
-    {
-      "name": "14a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "14",
-      "gleise": 1
-    },
-    {
-      "name": "14b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "14",
-      "gleise": 1
-    },
-    {
-      "name": "7a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "7",
-      "gleise": 1
-    },
-    {
-      "name": "7b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "7",
-      "gleise": 1
-    },
-    {
-      "name": "9",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "9",
-      "gleise": 1
-    },
-    {
-      "name": "27",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "27",
-      "gleise": 1
-    },
-    {
-      "name": "27",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "27",
-      "gleise": 1
-    },
-    {
-      "name": "33",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "33",
-      "gleise": 1
-    },
-    {
-      "name": "34",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "33",
-      "gleise": 1
-    },
-    {
-      "name": "33",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "33",
-      "gleise": 1
-    },
-    {
-      "name": "34",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "34",
-      "gleise": 1
-    },
-    {
-      "name": "36",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "36",
-      "gleise": 1
-    },
-    {
-      "name": "35",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "35",
-      "gleise": 1
-    },
-    {
-      "name": "Ericus",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ericus"
-    },
-    {
-      "name": "Ericus",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ericus",
-      "gleise": 1
-    },
-    {
-      "name": "Anckelmannsplatz",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Anckelmannsplatz",
-      "gleise": 1
-    },
-    {
-      "name": "Ericus",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ericus",
-      "gleise": 1
-    },
-    {
-      "name": "Berliner Tor",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Berliner Tor"
-    },
-    {
-      "name": "Berliner Tor",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Berliner Tor",
-      "gleise": 1
-    },
-    {
-      "name": "Berliner Tor",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Berliner Tor",
-      "gleise": 1
-    },
-    {
-      "name": "Dammtor",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dammtor"
-    },
-    {
-      "name": "Dammtor",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dammtor",
-      "gleise": 1
-    },
-    {
-      "name": "Dammtor",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dammtor",
-      "gleise": 1
-    },
-    {
-      "name": "Hasselbrook",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hasselbrook"
-    },
-    {
-      "name": "Hasselbrook",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hasselbrook",
-      "gleise": 1
-    },
-    {
-      "name": "Hasselbrook",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hasselbrook",
-      "gleise": 1
-    },
-    {
-      "name": "Bad Oldesloe",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Rothenburgsort",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Abst",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Altona",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Rothenburgsort Ericus",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Harburg",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Hbf S",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bad Oldesloe",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bad Oldesloe",
-      "gleise": 2
-    },
-    {
-      "name": "Rothenburgsort",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rothenburgsort",
-      "gleise": 1
-    },
-    {
-      "name": "Abst 3",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Abst",
-      "gleise": 1
-    },
-    {
-      "name": "Abst 2",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Abst",
-      "gleise": 1
-    },
-    {
-      "name": "Abst 1",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Abst",
-      "gleise": 1
-    },
-    {
-      "name": "Altona",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Altona",
-      "gleise": 2
-    },
-    {
-      "name": "Rothenburgsort Ericus",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rothenburgsort Ericus",
-      "gleise": 1
-    },
-    {
-      "name": "Hbf",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf"
-    },
-    {
-      "name": "Anckelmannsplatz",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Anckelmannsplatz"
-    },
-    {
-      "name": "Harburg Güter",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Harburg",
-      "gleise": 2
-    },
-    {
-      "name": "Harburg Fern",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Harburg",
-      "gleise": 2
-    },
-    {
-      "name": "Harburg Tunnel",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Harburg",
-      "gleise": 1
-    },
-    {
-      "name": "Hbf S Nord",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf S",
-      "gleise": 1
-    },
-    {
-      "name": "Hbf S Süd",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf S",
-      "gleise": 1
-    },
-    {
-      "name": "13",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "5",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "8",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "11",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "12",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "6",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "14",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "7",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "36",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
-      "name": "35",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hbf",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "10 lang",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Hbf",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Anckelmannsplatz",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Anckelmannsplatz",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "10 lang",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "10 lang",
-      "gleise": 1
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11b lang",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "13a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "13b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "14a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "14",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "14b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "14",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "27",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hamburg Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "27",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "27",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "27",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "27",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "33",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hamburg Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "33",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "33",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "33",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "33",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "33",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "34",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "35",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "35",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "35",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "36",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "6a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "6b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "7a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "7b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hamburg Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Abst",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abst 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abst",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abst 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abst",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abst 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abst",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Altona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Altona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Altona",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Anckelmannsplatz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Anckelmannsplatz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Anckelmannsplatz",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Anckelmannsplatz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Anckelmannsplatz",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Anckelmannsplatz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Anckelmannsplatz",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bad Oldesloe",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Bad Oldesloe",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bad Oldesloe",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Berliner Tor",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Berliner Tor",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Berliner Tor",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Berliner Tor",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Berliner Tor",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Berliner Tor",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Berliner Tor",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Dammtor",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Dammtor",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dammtor",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Dammtor",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dammtor",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Dammtor",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dammtor",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ericus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ericus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ericus",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ericus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ericus",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ericus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ericus",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hamburg Hbf",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Harburg",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Harburg Fern",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Harburg",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Harburg Güter",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Harburg",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Harburg Tunnel",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Harburg",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hasselbrook",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hasselbrook",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hasselbrook",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hasselbrook",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hasselbrook",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hasselbrook",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hasselbrook",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hbf",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hbf",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hbf S",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbf S Nord",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf S",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hbf S Süd",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hbf S",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Rothenburgsort",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rothenburgsort",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rothenburgsort",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Rothenburgsort Ericus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rothenburgsort Ericus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rothenburgsort Ericus",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
-      "name": "Altona-Bad Oldesloe",
-      "haupt": false,
-      "ordnung": 100,
       "auto": true,
+      "haupt": true,
+      "name": "Altona-Bad Oldesloe",
+      "ordnung": 100,
       "stationen": [
         "Anst Altona",
         "Bf Dammtor",
@@ -841,10 +846,10 @@
       ]
     },
     {
-      "name": "Altona-Harburg",
-      "haupt": false,
-      "ordnung": 101,
       "auto": true,
+      "haupt": false,
+      "name": "Altona-Harburg",
+      "ordnung": 101,
       "stationen": [
         "Anst Altona",
         "Bf Dammtor",
@@ -853,10 +858,10 @@
       ]
     },
     {
-      "name": "Altona-Rothenburgsort",
-      "haupt": false,
-      "ordnung": 102,
       "auto": true,
+      "haupt": false,
+      "name": "Altona-Rothenburgsort",
+      "ordnung": 102,
       "stationen": [
         "Anst Altona",
         "Bf Dammtor",
@@ -866,10 +871,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "deutschland",
-  "_aid": 470,
-  "_build": 5851,
-  "_name": "Hamburg Hbf",
-  "_region": "Hamburg - Schleswig-Holstein",
-  "_version": 3
+  "zugschema": "deutschland"
 }

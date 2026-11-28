@@ -1,193 +1,1323 @@
 {
-    "_aid": 719,
-    "_build": 5847,
-    "_name": "L\u00fcneburg",
-    "_region": "Bremen-Niedersachsen",
-    "_version": 2,
-    "anschlussgruppen": {
-        "ALBG 15x": {
-            "__class__": "Set",
-            "data": [
-                "150",
-                "151-153"
-            ]
-        },
-        "Bleckede": {
-            "__class__": "Set",
-            "data": [
-                "Bleckede (OHE)"
-            ]
-        },
-        "B\u00fcchen": {
-            "__class__": "Set",
-            "data": [
-                "B\u00fcchen"
-            ]
-        },
-        "Dahlenburg": {
-            "__class__": "Set",
-            "data": [
-                "Dahlenburg"
-            ]
-        },
-        "Industriebahn": {
-            "__class__": "Set",
-            "data": [
-                "Industriebahn"
-            ]
-        },
-        "Maschen": {
-            "__class__": "Set",
-            "data": [
-                "Maschen"
-            ]
-        },
-        "Soltau": {
-            "__class__": "Set",
-            "data": [
-                "Soltau (OHE)"
-            ]
-        },
-        "Uelzen": {
-            "__class__": "Set",
-            "data": [
-                "Uelzen"
-            ]
-        },
-        "Winsen": {
-            "__class__": "Set",
-            "data": [
-                "Winsen OHE"
-            ]
-        }
+  "_aid": 719,
+  "_build": 5851,
+  "_name": "Lüneburg",
+  "_region": "Bremen-Niedersachsen",
+  "_version": 3,
+  "default": false,
+  "elemente": [
+    {
+      "auto": true,
+      "flags": "",
+      "name": "150",
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "ABAD": {
-            "__class__": "Set",
-            "data": [
-                "ABAD4",
-                "Bardowick",
-                "ABAD1",
-                "ABAD3",
-                "ABAD2"
-            ]
-        },
-        "ABIL": {
-            "__class__": "Set",
-            "data": [
-                "ABIL1",
-                "ABIL2",
-                "ABIL3"
-            ]
-        },
-        "ABVS": {
-            "__class__": "Set",
-            "data": [
-                "ABVS5",
-                "ABVS6",
-                "ABVS1",
-                "Bad Bevensen",
-                "ABVS2"
-            ]
-        },
-        "ADEV": {
-            "__class__": "Set",
-            "data": [
-                "ADEV1",
-                "ADEV3",
-                "ADEV2"
-            ]
-        },
-        "ALBG": {
-            "__class__": "Set",
-            "data": [
-                "ALBG101",
-                "ALBG204",
-                "ALBG121",
-                "ALBG302",
-                "ALBG201",
-                "ALBG120",
-                "ALBG301",
-                "ALBG132",
-                "ALBG139",
-                "ALBG126",
-                "ALBG102",
-                "ALBG203",
-                "ALBG61",
-                "ALBG202",
-                "ALBG131",
-                "ALBG140",
-                "ALBG205",
-                "ALBG233"
-            ]
-        },
-        "ARH": {
-            "__class__": "Set",
-            "data": [
-                "Radbruch",
-                "ARH3",
-                "ARH2",
-                "ARH1"
-            ]
-        },
-        "AWI": {
-            "__class__": "Set",
-            "data": [
-                "AWI5",
-                "AWI4",
-                "AWI2",
-                "AWI3",
-                "AWI1",
-                "AWI51"
-            ]
-        },
-        "Adendorf": {
-            "__class__": "Set",
-            "data": [
-                "Adendorf"
-            ]
-        },
-        "Echem": {
-            "__class__": "Set",
-            "data": [
-                "Echem"
-            ]
-        },
-        "J\u00e4ger": {
-            "__class__": "Set",
-            "data": [
-                "J\u00e4ger"
-            ]
-        },
-        "Tankstelle": {
-            "__class__": "Set",
-            "data": [
-                "Tankstelle"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "150",
+      "sichtbar": true,
+      "stamm": "150",
+      "typ": "Agl"
     },
-    "hauptstrecke": "Maschen-Uelzen",
-    "sektoren": {},
-    "strecken": {
-        "ALBG-B\u00fcchen": [
-            "ALBG",
-            "J\u00e4ger",
-            "Adendorf",
-            "Echem",
-            "B\u00fcchen"
-        ],
-        "Maschen-Uelzen": [
-            "Maschen",
-            "AWI",
-            "ARH",
-            "ABAD",
-            "ALBG",
-            "ADEV",
-            "ABIL",
-            "ABVS",
-            "Uelzen"
-        ]
+    {
+      "auto": true,
+      "flags": "",
+      "name": "151-153",
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "streckenmarkierung": []
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "151-153",
+      "sichtbar": true,
+      "stamm": "151-153",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ABAD",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABAD1",
+      "sichtbar": true,
+      "stamm": "ABAD4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABAD1",
+      "sichtbar": true,
+      "stamm": "ABAD1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABAD2",
+      "sichtbar": true,
+      "stamm": "ABAD4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABAD2",
+      "sichtbar": true,
+      "stamm": "ABAD2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABAD3",
+      "sichtbar": true,
+      "stamm": "ABAD4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABAD3",
+      "sichtbar": true,
+      "stamm": "ABAD3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ABAD4",
+      "sichtbar": true,
+      "stamm": "ABAD",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABAD4",
+      "sichtbar": true,
+      "stamm": "ABAD4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABAD4",
+      "sichtbar": true,
+      "stamm": "ABAD4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ABIL",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABIL1",
+      "sichtbar": true,
+      "stamm": "ABIL3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABIL1",
+      "sichtbar": true,
+      "stamm": "ABIL1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABIL2",
+      "sichtbar": true,
+      "stamm": "ABIL3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABIL2",
+      "sichtbar": true,
+      "stamm": "ABIL2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ABIL3",
+      "sichtbar": true,
+      "stamm": "ABIL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABIL3",
+      "sichtbar": true,
+      "stamm": "ABIL3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABIL3",
+      "sichtbar": true,
+      "stamm": "ABIL3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ABVS",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ABVS1",
+      "sichtbar": true,
+      "stamm": "ABVS",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABVS1",
+      "sichtbar": true,
+      "stamm": "ABVS1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABVS1",
+      "sichtbar": true,
+      "stamm": "ABVS1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABVS2",
+      "sichtbar": true,
+      "stamm": "ABVS1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABVS2",
+      "sichtbar": true,
+      "stamm": "ABVS2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABVS5",
+      "sichtbar": true,
+      "stamm": "ABVS1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABVS5",
+      "sichtbar": true,
+      "stamm": "ABVS5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABVS6",
+      "sichtbar": true,
+      "stamm": "ABVS1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ABVS6",
+      "sichtbar": true,
+      "stamm": "ABVS6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ADEV",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ADEV1",
+      "sichtbar": true,
+      "stamm": "ADEV3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ADEV1",
+      "sichtbar": true,
+      "stamm": "ADEV1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ADEV2",
+      "sichtbar": true,
+      "stamm": "ADEV3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ADEV2",
+      "sichtbar": true,
+      "stamm": "ADEV2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ADEV3",
+      "sichtbar": true,
+      "stamm": "ADEV",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ADEV3",
+      "sichtbar": true,
+      "stamm": "ADEV3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ADEV3",
+      "sichtbar": true,
+      "stamm": "ADEV3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ALBG",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG101",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG101",
+      "sichtbar": true,
+      "stamm": "ALBG101",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG102",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG102",
+      "sichtbar": true,
+      "stamm": "ALBG102",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG120",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG120",
+      "sichtbar": true,
+      "stamm": "ALBG120",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG121",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG121",
+      "sichtbar": true,
+      "stamm": "ALBG121",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG126",
+      "sichtbar": true,
+      "stamm": "ALBG61",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG126",
+      "sichtbar": true,
+      "stamm": "ALBG126",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG131",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG131",
+      "sichtbar": true,
+      "stamm": "ALBG131",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG132",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG132",
+      "sichtbar": true,
+      "stamm": "ALBG132",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ALBG139",
+      "sichtbar": true,
+      "stamm": "ALBG",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG139",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG139",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG140",
+      "sichtbar": true,
+      "stamm": "ALBG139",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG140",
+      "sichtbar": true,
+      "stamm": "ALBG140",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG201",
+      "sichtbar": true,
+      "stamm": "ALBG204",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG201",
+      "sichtbar": true,
+      "stamm": "ALBG201",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG202",
+      "sichtbar": true,
+      "stamm": "ALBG204",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG202",
+      "sichtbar": true,
+      "stamm": "ALBG202",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG203",
+      "sichtbar": true,
+      "stamm": "ALBG204",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG203",
+      "sichtbar": true,
+      "stamm": "ALBG203",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ALBG204",
+      "sichtbar": true,
+      "stamm": "ALBG",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG204",
+      "sichtbar": true,
+      "stamm": "ALBG204",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG204",
+      "sichtbar": true,
+      "stamm": "ALBG204",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG205",
+      "sichtbar": true,
+      "stamm": "ALBG204",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG205",
+      "sichtbar": true,
+      "stamm": "ALBG205",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ALBG233",
+      "sichtbar": true,
+      "stamm": "ALBG",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG233",
+      "sichtbar": true,
+      "stamm": "ALBG233",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG233",
+      "sichtbar": true,
+      "stamm": "ALBG233",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG301",
+      "sichtbar": true,
+      "stamm": "ALBG204",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG301",
+      "sichtbar": true,
+      "stamm": "ALBG301",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG302",
+      "sichtbar": true,
+      "stamm": "ALBG204",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG302",
+      "sichtbar": true,
+      "stamm": "ALBG302",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ALBG61",
+      "sichtbar": true,
+      "stamm": "ALBG",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG61",
+      "sichtbar": true,
+      "stamm": "ALBG61",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALBG61",
+      "sichtbar": true,
+      "stamm": "ALBG61",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ARH",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ARH1",
+      "sichtbar": true,
+      "stamm": "ARH3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ARH1",
+      "sichtbar": true,
+      "stamm": "ARH1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ARH2",
+      "sichtbar": true,
+      "stamm": "ARH3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ARH2",
+      "sichtbar": true,
+      "stamm": "ARH2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ARH3",
+      "sichtbar": true,
+      "stamm": "ARH",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ARH3",
+      "sichtbar": true,
+      "stamm": "ARH3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ARH3",
+      "sichtbar": true,
+      "stamm": "ARH3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "AWI",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI1",
+      "sichtbar": true,
+      "stamm": "AWI4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI1",
+      "sichtbar": true,
+      "stamm": "AWI1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI2",
+      "sichtbar": true,
+      "stamm": "AWI4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI2",
+      "sichtbar": true,
+      "stamm": "AWI2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI3",
+      "sichtbar": true,
+      "stamm": "AWI4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI3",
+      "sichtbar": true,
+      "stamm": "AWI3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "AWI4",
+      "sichtbar": true,
+      "stamm": "AWI",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI4",
+      "sichtbar": true,
+      "stamm": "AWI4",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI4",
+      "sichtbar": true,
+      "stamm": "AWI4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "AWI5",
+      "sichtbar": true,
+      "stamm": "AWI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI5",
+      "sichtbar": true,
+      "stamm": "AWI5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI5",
+      "sichtbar": true,
+      "stamm": "AWI5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "AWI51",
+      "sichtbar": true,
+      "stamm": "AWI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI51",
+      "sichtbar": true,
+      "stamm": "AWI51",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AWI51",
+      "sichtbar": true,
+      "stamm": "AWI51",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Adendorf",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Adendorf",
+      "sichtbar": true,
+      "stamm": "Adendorf",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Adendorf",
+      "sichtbar": true,
+      "stamm": "Adendorf",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Adendorf",
+      "sichtbar": true,
+      "stamm": "Adendorf",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bad Bevensen",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bad Bevensen",
+      "sichtbar": true,
+      "stamm": "Bad Bevensen",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bad Bevensen",
+      "sichtbar": true,
+      "stamm": "Bad Bevensen",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bad Bevensen",
+      "sichtbar": true,
+      "stamm": "Bad Bevensen",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bardowick",
+      "sichtbar": true,
+      "stamm": "ABAD4",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bardowick",
+      "sichtbar": true,
+      "stamm": "Bardowick",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bleckede (OHE)",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bleckede (OHE)",
+      "sichtbar": true,
+      "stamm": "Bleckede (OHE)",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Büchen",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Büchen",
+      "sichtbar": true,
+      "stamm": "Büchen",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Dahlenburg",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Dahlenburg",
+      "sichtbar": true,
+      "stamm": "Dahlenburg",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Echem",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Echem",
+      "sichtbar": true,
+      "stamm": "Echem",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Echem",
+      "sichtbar": true,
+      "stamm": "Echem",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Echem",
+      "sichtbar": true,
+      "stamm": "Echem",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Industriebahn",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Industriebahn",
+      "sichtbar": true,
+      "stamm": "Industriebahn",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Jäger",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Jäger",
+      "sichtbar": true,
+      "stamm": "Jäger",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jäger",
+      "sichtbar": true,
+      "stamm": "Jäger",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jäger",
+      "sichtbar": true,
+      "stamm": "Jäger",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Maschen",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Maschen",
+      "sichtbar": true,
+      "stamm": "Maschen",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Radbruch",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Radbruch",
+      "sichtbar": true,
+      "stamm": "Radbruch",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Radbruch",
+      "sichtbar": true,
+      "stamm": "Radbruch",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Radbruch",
+      "sichtbar": true,
+      "stamm": "Radbruch",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Soltau (OHE)",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Soltau (OHE)",
+      "sichtbar": true,
+      "stamm": "Soltau (OHE)",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Tankstelle",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tankstelle",
+      "sichtbar": true,
+      "stamm": "Tankstelle",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tankstelle",
+      "sichtbar": true,
+      "stamm": "Tankstelle",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tankstelle",
+      "sichtbar": true,
+      "stamm": "Tankstelle",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Uelzen",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Uelzen",
+      "sichtbar": true,
+      "stamm": "Uelzen",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Uelzen",
+      "sichtbar": true,
+      "stamm": "Uelzen",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Uelzen",
+      "sichtbar": true,
+      "stamm": "Uelzen",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Uelzen",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Uelzen",
+      "sichtbar": true,
+      "stamm": "Uelzen",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Winsen OHE",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Winsen OHE",
+      "sichtbar": true,
+      "stamm": "Winsen OHE",
+      "typ": "Agl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "Maschen-Uelzen",
+      "ordnung": 129,
+      "stationen": [
+        "Anst Maschen",
+        "Bf AWI",
+        "Bf ARH",
+        "Bf ABAD",
+        "Bf ALBG",
+        "Bf ADEV",
+        "Bf ABIL",
+        "Bf ABVS",
+        "Anst Uelzen"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "deutschland"
 }

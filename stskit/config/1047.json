@@ -1,1113 +1,1119 @@
 {
+  "_aid": 1047,
+  "_build": 5851,
+  "_name": "Namur",
+  "_region": "Belgien",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
-      "name": "Andenne",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Java",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "MD",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "NA",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Sclaigneaux",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Château",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Flémalle",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Namur",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Üst Beez",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "7",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "7",
-      "gleise": 1
-    },
-    {
-      "name": "11",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "11",
-      "gleise": 1
-    },
-    {
-      "name": "11G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "11",
-      "gleise": 1
-    },
-    {
-      "name": "3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "9",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "9",
-      "gleise": 1
-    },
-    {
-      "name": "9G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "9",
-      "gleise": 1
-    },
-    {
-      "name": "2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "2",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "1",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "1",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "4",
-      "typ": "Gl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "4",
-      "gleise": 1
-    },
-    {
-      "name": "5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "5",
-      "gleise": 1
-    },
-    {
-      "name": "6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "6",
-      "gleise": 1
-    },
-    {
-      "name": "10",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "10",
-      "gleise": 1
-    },
-    {
-      "name": "10G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "10",
-      "gleise": 1
-    },
-    {
-      "name": "8",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "8",
-      "gleise": 1
-    },
-    {
-      "name": "8G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "8",
-      "gleise": 1
-    },
-    {
-      "name": "13",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "12",
-      "gleise": 1
-    },
-    {
-      "name": "12",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "12",
-      "gleise": 1
-    },
-    {
-      "name": "12b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "12",
-      "gleise": 1
-    },
-    {
-      "name": "13",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "Andenne",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Andenne"
-    },
-    {
-      "name": "Andenne",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Andenne",
-      "gleise": 1
-    },
-    {
-      "name": "Andenne",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Andenne",
-      "gleise": 1
-    },
-    {
-      "name": "Château-de-Seilles",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Château-de-Seilles",
-      "gleise": 1
-    },
-    {
-      "name": "Flémalle-Haute",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Flémalle-Haute",
-      "gleise": 1
-    },
-    {
-      "name": "Java",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Java"
-    },
-    {
-      "name": "Java 3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Java",
-      "gleise": 1
-    },
-    {
-      "name": "Java",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Java",
-      "gleise": 1
-    },
-    {
-      "name": "Java 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Java 3",
-      "gleise": 1
-    },
-    {
-      "name": "Java",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Java",
-      "gleise": 1
-    },
-    {
-      "name": "MD",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD"
-    },
-    {
-      "name": "MD 1",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD"
-    },
-    {
-      "name": "MD 3b",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD"
-    },
-    {
-      "name": "MD 3a",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD"
-    },
-    {
-      "name": "MD",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD",
-      "gleise": 1
-    },
-    {
-      "name": "MD",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD",
-      "gleise": 1
-    },
-    {
-      "name": "MD 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 3",
-      "gleise": 1
-    },
-    {
-      "name": "MD 3a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 3",
-      "gleise": 1
-    },
-    {
-      "name": "MD 3b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 3",
-      "gleise": 1
-    },
-    {
-      "name": "MD 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 5",
-      "gleise": 1
-    },
-    {
-      "name": "MD 5a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 5",
-      "gleise": 1
-    },
-    {
-      "name": "MD 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 1",
-      "gleise": 1
-    },
-    {
-      "name": "MD 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 2",
-      "gleise": 1
-    },
-    {
-      "name": "NA",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA"
-    },
-    {
-      "name": "NA 1",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA"
-    },
-    {
-      "name": "NA 3b",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA"
-    },
-    {
-      "name": "NA",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA",
-      "gleise": 1
-    },
-    {
-      "name": "NA",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA",
-      "gleise": 1
-    },
-    {
-      "name": "NA 1",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA 1",
-      "gleise": 1
-    },
-    {
-      "name": "NA 2",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA 1",
-      "gleise": 1
-    },
-    {
-      "name": "NA 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA 1",
-      "gleise": 1
-    },
-    {
-      "name": "NA 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA 3",
-      "gleise": 1
-    },
-    {
-      "name": "NA 3a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA 3",
-      "gleise": 1
-    },
-    {
-      "name": "NA 3b",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA 3",
-      "gleise": 1
-    },
-    {
-      "name": "NA 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA 2",
-      "gleise": 1
-    },
-    {
-      "name": "Sclaigneaux",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Sclaigneaux"
-    },
-    {
-      "name": "Sclaigneaux",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Sclaigneaux",
-      "gleise": 1
-    },
-    {
-      "name": "Sclaigneaux",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Sclaigneaux",
-      "gleise": 1
-    },
-    {
-      "name": "Üst Beez",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Üst Beez",
-      "gleise": 1
-    },
-    {
-      "name": "Flémalle-Haute",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Gembloux",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ronet",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CLI Ronet",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Dolomies",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Dinant",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ciney",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Flémalle-Haute",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Flémalle-Haute",
-      "gleise": 2
-    },
-    {
-      "name": "Gembloux",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Gembloux",
-      "gleise": 2
-    },
-    {
-      "name": "Ronet 1",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ronet",
-      "gleise": 2
-    },
-    {
-      "name": "Ronet 2",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ronet",
-      "gleise": 1
-    },
-    {
-      "name": "Ronet 3",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ronet",
-      "gleise": 1
-    },
-    {
-      "name": "CLI Ronet",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CLI Ronet",
-      "gleise": 2
-    },
-    {
-      "name": "Dolomies 1",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dolomies",
-      "gleise": 1
-    },
-    {
-      "name": "Dolomies 2",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dolomies",
-      "gleise": 1
-    },
-    {
-      "name": "Dinant",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dinant",
-      "gleise": 2
-    },
-    {
-      "name": "Ciney",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ciney",
-      "gleise": 2
-    },
-    {
-      "name": "12",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "12b",
-      "gleise": 1
-    },
-    {
-      "name": "Château",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Château"
-    },
-    {
-      "name": "Château-de-Seilles",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Château",
-      "gleise": 1
-    },
-    {
-      "name": "Flémalle",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Flémalle"
-    },
-    {
-      "name": "Flémalle-Haute",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Flémalle",
-      "gleise": 1
-    },
-    {
-      "name": "MD 1",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 1",
-      "gleise": 1
-    },
-    {
-      "name": "MD 2",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 1",
-      "gleise": 1
-    },
-    {
-      "name": "MD 5",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 3a",
-      "gleise": 1
-    },
-    {
-      "name": "MD 7a",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 3a",
-      "gleise": 1
-    },
-    {
-      "name": "MD 9a",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 3a",
-      "gleise": 1
-    },
-    {
-      "name": "MD 7a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 7a",
-      "gleise": 1
-    },
-    {
-      "name": "MD 9a",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 9a",
-      "gleise": 1
-    },
-    {
-      "name": "MD 3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MD 3b",
-      "gleise": 1
-    },
-    {
-      "name": "NA 3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "NA 3b",
-      "gleise": 1
-    },
-    {
-      "name": "1-7",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Namur"
-    },
-    {
-      "name": "8-11",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Namur"
-    },
-    {
-      "name": "12b",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Namur"
-    },
-    {
-      "name": "12",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Namur"
-    },
-    {
-      "name": "7",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "1-7",
-      "gleise": 1
-    },
-    {
-      "name": "3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "1-7",
-      "gleise": 1
-    },
-    {
-      "name": "2",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "1-7",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "1-7",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "1-7",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "1-7",
-      "gleise": 1
+      "stamm": "Namur",
+      "typ": "Bft"
     },
     {
-      "name": "5",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "1-7",
-      "gleise": 1
-    },
-    {
-      "name": "6",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "1-7",
-      "gleise": 1
-    },
-    {
-      "name": "11",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "8-11",
-      "gleise": 1
-    },
-    {
-      "name": "9",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "8-11",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "10",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "8-11",
-      "gleise": 1
+      "stamm": "10",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "8-11",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "10G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "10",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "8-11",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "12b",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Namur",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "12b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Namur",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1-7",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1-7",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1-7",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1-7",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1-7",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "1-7",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "8",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "8-11",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Üst Beez",
-      "typ": "Bft",
       "auto": false,
+      "flags": "",
+      "name": "8-11",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Üst Beez"
+      "stamm": "Namur",
+      "typ": "Bft"
     },
     {
-      "name": "Üst Beez",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8G",
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "8-11",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "9G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Andenne",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Andenne",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Andenne",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Andenne",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Andenne",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Andenne",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Andenne",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CLI Ronet",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "CLI Ronet",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CLI Ronet",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Château",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Château",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Château",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Château-de-Seilles",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Château-de-Seilles",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Château-de-Seilles",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Château",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ciney",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Ciney",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ciney",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Dinant",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Dinant",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dinant",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Dolomies",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Dolomies 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dolomies",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Dolomies 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dolomies",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Flémalle",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Flémalle",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Flémalle",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Flémalle-Haute",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Flémalle-Haute",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Flémalle-Haute",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Flémalle-Haute",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Flémalle-Haute",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Flémalle-Haute",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Flémalle",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Gembloux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Gembloux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Gembloux",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Java",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Java",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Java",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Java",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Java",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Java",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Java",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Java 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Java",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Java 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Java 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MD 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 3b",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MD 3a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 3a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MD 3b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 3b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 3a",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 5a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 7a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 3a",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 7a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 7a",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 9a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 3a",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MD 9a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MD 9a",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "NA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "NA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "NA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA 3b",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA 3a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "NA 3b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NA 3b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NA 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Namur",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ronet",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Ronet 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ronet",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ronet 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ronet",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ronet 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ronet",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Sclaigneaux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Sclaigneaux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sclaigneaux",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sclaigneaux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sclaigneaux",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sclaigneaux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sclaigneaux",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Üst Beez",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Üst Beez",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Üst Beez",
-      "gleise": 1
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Üst Beez",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Üst Beez",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Üst Beez",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Üst Beez",
+      "typ": "Bs"
     }
   ],
   "strecken": [
     {
+      "auto": false,
+      "haupt": true,
       "name": "Ronet-Flémalle+",
       "ordnung": 1,
-      "auto": false,
       "stationen": [
         "Anst Ronet",
         "Bf Namur",
@@ -1123,10 +1129,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "benelux",
-  "_aid": 1047,
-  "_build": 5851,
-  "_name": "Namur",
-  "_region": "Belgien",
-  "_version": 3
+  "zugschema": "benelux"
 }

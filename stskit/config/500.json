@@ -1,350 +1,2657 @@
 {
-    "_aid": 500,
-    "_build": 5847,
-    "_name": "Basel RB",
-    "_region": "Zentralschweiz",
-    "_version": 2,
-    "zugschema": "schweiz",
-    "anschlussgruppen": {
-        "A": {
-            "__class__": "Set",
-            "data": [
-                "A33"
-            ]
-        },
-        "Abst": {
-            "__class__": "Set",
-            "data": [
-                "Abst B"
-            ]
-        },
-        "B+": {
-            "__class__": "Set",
-            "data": []
-        },
-        "BIRS": {
-            "__class__": "Set",
-            "data": [
-                "BIRS 551"
-            ]
-        },
-        "BS": {
-            "__class__": "Set",
-            "data": [
-                "BS 302",
-                "BS 202",
-                "BS 102"
-            ]
-        },
-        "BSGB": {
-            "__class__": "Set",
-            "data": [
-                "BSGB 902",
-                "BSGB 802"
-            ]
-        },
-        "Berg F": {
-            "__class__": "Set",
-            "data": [
-                "Berg F17-32",
-                "Berg F1-16"
-            ]
-        },
-        "Berg B": {
-            "__class__": "Set",
-            "data": [
-                "Berg B23-38",
-                "Berg B7-22"
-            ]
-        },
-        "D": {
-            "__class__": "Set",
-            "data": [
-                "D84"
-            ]
-        },
-        "Depot": {
-            "__class__": "Set",
-            "data": [
-                "Depot"
-            ]
-        },
-        "FRE": {
-            "__class__": "Set",
-            "data": [
-                "FRE 209",
-                "FRE 109"
-            ]
-        },
-        "GELN": {
-            "__class__": "Set",
-            "data": [
-                "GELN 602",
-                "GELN 702"
-            ]
-        },
-        "Gruppe C": {
-            "__class__": "Set",
-            "data": [
-                "Gruppe C"
-            ]
-        },
-        "Gruppe R": {
-            "__class__": "Set",
-            "data": [
-                "Gruppe R"
-            ]
-        },
-        "Industrie": {
-            "__class__": "Set",
-            "data": [
-                "Industrie"
-            ]
-        },
-        "LST": {
-            "__class__": "Set",
-            "data": [
-                "LST 804",
-                "LST 704"
-            ]
-        },
-        "Lok": {
-            "__class__": "Set",
-            "data": [
-                "Lok West",
-                "Lok Ost"
-            ]
-        },
-        "Lok Pratteln": {
-            "__class__": "Set",
-            "data": [
-                "Lok Pratteln"
-            ]
-        },
-        "RF": {
-            "__class__": "Set",
-            "data": [
-                "RF 175",
-                "RF 275"
-            ]
-        },
-        "Schweizerhalle": {
-            "__class__": "Set",
-            "data": [
-                "Schweizerhalle"
-            ]
-        }
+  "_aid": 500,
+  "_build": 5851,
+  "_name": "Basel RB",
+  "_region": "Zentralschweiz",
+  "_version": 3,
+  "default": false,
+  "elemente": [
+    {
+      "auto": true,
+      "flags": "",
+      "name": "A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "A": {
-            "__class__": "Set",
-            "data": [
-                "A 8",
-                "A 6",
-                "A 2",
-                "A 1",
-                "A 13",
-                "A 45",
-                "A 10",
-                "A 46",
-                "A 36",
-                "A 37",
-                "A 39"
-            ]
-        },
-        "B": {
-            "__class__": "Set",
-            "data": [
-                "B 2",
-                "B 4"
-            ]
-        },
-        "C": {
-            "__class__": "Set",
-            "data": [
-                "C 79"
-            ]
-        },
-        "D": {
-            "__class__": "Set",
-            "data": [
-                "D 64",
-                "D 66",
-                "D 62",
-                "D 63",
-                "D 72",
-                "D 67",
-                "D 61",
-                "D 80"
-            ]
-        },
-        "E": {
-            "__class__": "Set",
-            "data": [
-                "E 4",
-                "E 11",
-                "E 14",
-                "E 1",
-                "E 13",
-                "E 15",
-                "E 7",
-                "E 3",
-                "E 9",
-                "E 2",
-                "E 19",
-                "E 34",
-                "E 35",
-                "E 88"
-            ]
-        },
-        "F": {
-            "__class__": "Set",
-            "data": [
-                "F 35",
-                "F 40"
-            ]
-        },
-        "G": {
-            "__class__": "Set",
-            "data": [
-                "G 56",
-                "G 72",
-                "G 80",
-                "G 75",
-                "G 66",
-                "G 67",
-                "G 62",
-                "G 71",
-                "G 55",
-                "G 68",
-                "G 83"
-            ]
-        },
-        "K": {
-            "__class__": "Set",
-            "data": [
-                "K 6"
-            ]
-        },
-        "KAU": {
-            "__class__": "Set",
-            "data": [
-                "KAU 5G",
-                "KAU 4",
-                "KAU 5",
-                "KAU 3",
-                "KAU 4G"
-            ]
-        },
-        "MU": {
-            "__class__": "Set",
-            "data": [
-                "MU 2",
-                "MU 3",
-                "MU 4",
-                "MU 1"
-            ]
-        },
-        "P": {
-            "__class__": "Set",
-            "data": [
-                "P 05"
-            ]
-        },
-        "PR": {
-            "__class__": "Set",
-            "data": [
-                "PR 1",
-                "PR 5",
-                "PR 7",
-                "PR 2",
-                "PR 4",
-                "PR 460",
-                "PR 471"
-            ]
-        },
-        "PRSR": {
-            "__class__": "Set",
-            "data": [
-                "PRSR"
-            ]
-        },
-        "T": {
-            "__class__": "Set",
-            "data": [
-                "T 30"
-            ]
-        }
+    {
+      "auto": true,
+      "flags": "",
+      "name": "A 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A",
+      "typ": "Bft"
     },
-    "sektoren": {
-        "KAU 4": {
-            "__class__": "Set",
-            "data": [
-                "KAU 4",
-                "KAU 4G"
-            ]
-        },
-        "KAU 5": {
-            "__class__": "Set",
-            "data": [
-                "KAU 5",
-                "KAU 5G"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 1",
+      "typ": "Gl"
     },
-    "hauptstrecke": "BS-RF",
-    "strecken": {
-        "BS-FRE": [
-            "BS",
-            "MU",
-            "PR",
-            "FRE"
-        ],
-        "BS-LST": [
-            "BS",
-            "MU",
-            "LST"
-        ],
-        "BS-RF": [
-            "BS",
-            "MU",
-            "PR",
-            "PRSR",
-            "KAU",
-            "RF"
-        ],
-        "BSGB-FRE": [
-            "BSGB",
-            "A",
-            "D",
-            "PR",
-            "FRE"
-        ],
-        "BSGB-RF": [
-            "BSGB",
-            "A",
-            "D",
-            "PR",
-            "PRSR",
-            "KAU",
-            "RF"
-        ],
-        "GELN-FRE": [
-            "GELN",
-            "A",
-            "D",
-            "PR",
-            "FRE"
-        ],
-        "GELN-RF": [
-            "GELN",
-            "A",
-            "D",
-            "PR",
-            "PRSR",
-            "KAU",
-            "RF"
-        ]
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 13",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 15",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "A 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "A 36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 36",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 36",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 37",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 36",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 37",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 37",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "A 39",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 39",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 39",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 39",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 39",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Abst B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abst B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abst B",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "B 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "B 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "B 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "B 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "B 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "B 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "B14-36",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "B6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "B7-13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "BSBH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "BSBH 551",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BSBH",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "BSGB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BSGB 405",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BSGB",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BSGB 505",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BSGB",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Berg B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Berg B24-38",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Berg B",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Berg B8-23",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Berg B",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Berg F",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Berg F1-7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Berg F",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Berg F8-16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Berg F",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "D",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 61",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 61",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 61",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 64",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 62",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 62",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 62",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 64",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 63",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 63",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 63",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 64",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "D 64",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 64",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 64",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 64",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 64",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 66",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 66",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 66",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 64",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 67",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 67",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 67",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 64",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 72",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 72",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "D 72",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "D 64",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Depot",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Depot",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Depot",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "E",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 13",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 14",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 15",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "E 19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 19",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 19",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "E 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 9",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "F",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "F 35",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F 35",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "F 35",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "F 40",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F 40",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "F 40",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "F 45",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "B 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "F 45",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F 45",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "F0",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "F1-3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "F12-16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "F17-25",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "F26-32",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "F4-11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 56",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 56",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 56",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 61",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 68",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 61",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 61",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 66",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 66",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 66",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 67",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 67",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 67",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "G 68",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 68",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 68",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 68",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 71",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 71",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 71",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 72",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 72",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 72",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 75",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 75",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 75",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "G 80",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 80",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "G 80",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "G 80",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "GELL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GELL 602",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GELL",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GELL 702",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GELL",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Gruppe R",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Gruppe R",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Gruppe R",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "J",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "J 21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "J 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "J 21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "J 21",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "J 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "J",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "J 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "J 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "J 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "J 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "J 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "J 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "J 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "J 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "K",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "K28",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "K",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lok Ost",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lok Ost",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lok Ost",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lok West",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lok West",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lok West",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MU A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MU A15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MU A",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "PR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PR 316",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PR",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PR 336",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PR",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PR 356",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PR",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PR 366",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PR",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Schweizerhalle",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Schweizerhalle",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Schweizerhalle",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "T",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "T 30",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "T",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "T 30",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "T 30",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "T 30",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "T 30",
+      "typ": "Gl"
     }
+  ],
+  "strecken": [
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-BSBH",
+      "ordnung": 100,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Bf B",
+        "Bf A",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-BSGB",
+      "ordnung": 101,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Bf B",
+        "Bf A",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-Berg B",
+      "ordnung": 102,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Bf B",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-Berg F",
+      "ordnung": 103,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Anst PR",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-F",
+      "ordnung": 104,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Bf B",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-GELL",
+      "ordnung": 105,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Bf B",
+        "Bf A",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-Lok Ost",
+      "ordnung": 107,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Bf B",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-PR",
+      "ordnung": 109,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Anst PR"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "B-Schweizerhalle",
+      "ordnung": 110,
+      "stationen": [
+        "Anst B",
+        "Bf D",
+        "Anst PR",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-B",
+      "ordnung": 111,
+      "stationen": [
+        "Anst BSBH",
+        "Bf G",
+        "Bf B",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-BSGB",
+      "ordnung": 112,
+      "stationen": [
+        "Anst BSBH",
+        "Bf A",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-Berg B",
+      "ordnung": 113,
+      "stationen": [
+        "Anst BSBH",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-Berg F",
+      "ordnung": 114,
+      "stationen": [
+        "Anst BSBH",
+        "Bf G",
+        "Bf B",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-F",
+      "ordnung": 115,
+      "stationen": [
+        "Anst BSBH",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-GELL",
+      "ordnung": 116,
+      "stationen": [
+        "Anst BSBH",
+        "Bf G",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-Lok Ost",
+      "ordnung": 118,
+      "stationen": [
+        "Anst BSBH",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-PR",
+      "ordnung": 120,
+      "stationen": [
+        "Anst BSBH",
+        "Bf G",
+        "Bf B",
+        "Bf D",
+        "Anst PR"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSBH-Schweizerhalle",
+      "ordnung": 121,
+      "stationen": [
+        "Anst BSBH",
+        "Bf G",
+        "Bf B",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-B",
+      "ordnung": 122,
+      "stationen": [
+        "Anst BSGB",
+        "Bf A",
+        "Bf B",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-BSBH",
+      "ordnung": 123,
+      "stationen": [
+        "Anst BSGB",
+        "Bf G",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-Berg B",
+      "ordnung": 124,
+      "stationen": [
+        "Anst BSGB",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-Berg F",
+      "ordnung": 125,
+      "stationen": [
+        "Anst BSGB",
+        "Bf A",
+        "Bf B",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-F",
+      "ordnung": 126,
+      "stationen": [
+        "Anst BSGB",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-GELL",
+      "ordnung": 127,
+      "stationen": [
+        "Anst BSGB",
+        "Bf G",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-Lok Ost",
+      "ordnung": 129,
+      "stationen": [
+        "Anst BSGB",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-PR",
+      "ordnung": 131,
+      "stationen": [
+        "Anst BSGB",
+        "Bf A",
+        "Bf B",
+        "Bf D",
+        "Anst PR"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "BSGB-Schweizerhalle",
+      "ordnung": 132,
+      "stationen": [
+        "Anst BSGB",
+        "Bf A",
+        "Bf B",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-B",
+      "ordnung": 133,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Bf B",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-BSBH",
+      "ordnung": 134,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-BSGB",
+      "ordnung": 135,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-Berg F",
+      "ordnung": 136,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Bf B",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-F",
+      "ordnung": 137,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Anst GELL",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-GELL",
+      "ordnung": 138,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-Lok Ost",
+      "ordnung": 140,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-PR",
+      "ordnung": 142,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Bf B",
+        "Bf D",
+        "Anst PR"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg B-Schweizerhalle",
+      "ordnung": 143,
+      "stationen": [
+        "Anst Berg B",
+        "Bf A",
+        "Bf B",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-B",
+      "ordnung": 144,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Bf B",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-BSBH",
+      "ordnung": 145,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Bf B",
+        "Bf G",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-BSGB",
+      "ordnung": 146,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Bf B",
+        "Bf A",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-Berg B",
+      "ordnung": 147,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Bf B",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-F",
+      "ordnung": 148,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Bf B",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-GELL",
+      "ordnung": 149,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Bf B",
+        "Bf G",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-Lok Ost",
+      "ordnung": 151,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Bf B",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-PR",
+      "ordnung": 153,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Anst PR"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Berg F-Schweizerhalle",
+      "ordnung": 154,
+      "stationen": [
+        "Anst Berg F",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-B",
+      "ordnung": 155,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Bf B",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-BSBH",
+      "ordnung": 156,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-BSGB",
+      "ordnung": 157,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-Berg B",
+      "ordnung": 158,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Bf B",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-Berg F",
+      "ordnung": 159,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Bf B",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-GELL",
+      "ordnung": 160,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-Lok Ost",
+      "ordnung": 162,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Bf B",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-PR",
+      "ordnung": 164,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Bf B",
+        "Bf D",
+        "Anst PR"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "F-Schweizerhalle",
+      "ordnung": 165,
+      "stationen": [
+        "Anst F",
+        "Bf G",
+        "Bf B",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-B",
+      "ordnung": 166,
+      "stationen": [
+        "Anst GELL",
+        "Bf G",
+        "Bf B",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-BSBH",
+      "ordnung": 167,
+      "stationen": [
+        "Anst GELL",
+        "Bf G",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-BSGB",
+      "ordnung": 168,
+      "stationen": [
+        "Anst GELL",
+        "Bf A",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-Berg B",
+      "ordnung": 169,
+      "stationen": [
+        "Anst GELL",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-Berg F",
+      "ordnung": 170,
+      "stationen": [
+        "Anst GELL",
+        "Bf G",
+        "Bf B",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-F",
+      "ordnung": 171,
+      "stationen": [
+        "Anst GELL",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-Lok Ost",
+      "ordnung": 173,
+      "stationen": [
+        "Anst GELL",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-PR",
+      "ordnung": 175,
+      "stationen": [
+        "Anst GELL",
+        "Bf G",
+        "Bf B",
+        "Bf D",
+        "Anst PR"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "GELL-Schweizerhalle",
+      "ordnung": 176,
+      "stationen": [
+        "Anst GELL",
+        "Bf G",
+        "Bf B",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-B",
+      "ordnung": 188,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Bf B",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-BSBH",
+      "ordnung": 189,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-BSGB",
+      "ordnung": 190,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-Berg B",
+      "ordnung": 191,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-Berg F",
+      "ordnung": 192,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Bf B",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-F",
+      "ordnung": 193,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Anst GELL",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-GELL",
+      "ordnung": 194,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-PR",
+      "ordnung": 197,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Bf B",
+        "Bf D",
+        "Anst PR"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Lok Ost-Schweizerhalle",
+      "ordnung": 198,
+      "stationen": [
+        "Anst Lok Ost",
+        "Bf A",
+        "Bf B",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-B",
+      "ordnung": 210,
+      "stationen": [
+        "Anst PR",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-BSBH",
+      "ordnung": 211,
+      "stationen": [
+        "Anst PR",
+        "Bf D",
+        "Bf B",
+        "Bf G",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-BSGB",
+      "ordnung": 212,
+      "stationen": [
+        "Anst PR",
+        "Bf D",
+        "Bf B",
+        "Bf A",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-Berg B",
+      "ordnung": 213,
+      "stationen": [
+        "Anst PR",
+        "Bf D",
+        "Bf B",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-Berg F",
+      "ordnung": 214,
+      "stationen": [
+        "Anst PR",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-F",
+      "ordnung": 215,
+      "stationen": [
+        "Anst PR",
+        "Bf D",
+        "Bf B",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-GELL",
+      "ordnung": 216,
+      "stationen": [
+        "Anst PR",
+        "Bf D",
+        "Bf B",
+        "Bf G",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-Lok Ost",
+      "ordnung": 218,
+      "stationen": [
+        "Anst PR",
+        "Bf D",
+        "Bf B",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "PR-Schweizerhalle",
+      "ordnung": 220,
+      "stationen": [
+        "Anst PR",
+        "Bf E",
+        "Anst Schweizerhalle"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-B",
+      "ordnung": 221,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Bf B",
+        "Bf D",
+        "Anst B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-BSBH",
+      "ordnung": 222,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Bf B",
+        "Bf G",
+        "Anst BSBH"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-BSGB",
+      "ordnung": 223,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Bf B",
+        "Bf A",
+        "Anst BSGB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-Berg B",
+      "ordnung": 224,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Bf B",
+        "Bf A",
+        "Anst Berg B"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-Berg F",
+      "ordnung": 225,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Anst Berg F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-F",
+      "ordnung": 226,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Bf B",
+        "Bf G",
+        "Anst F"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-GELL",
+      "ordnung": 227,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Bf B",
+        "Bf G",
+        "Anst GELL"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-Lok Ost",
+      "ordnung": 229,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Bf B",
+        "Bf A",
+        "Anst Lok Ost"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Schweizerhalle-PR",
+      "ordnung": 231,
+      "stationen": [
+        "Anst Schweizerhalle",
+        "Bf E",
+        "Anst PR"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "schweiz"
 }

@@ -1,214 +1,947 @@
 {
-    "_aid": 839,
-    "_build": 5851,
-    "_name": "Malm\u00f6 C",
-    "_region": "Sverige",
-    "_version": 2,
-    "anschlussgruppen": {
-        "Ablaufberg": {
-            "__class__": "Set",
-            "data": [
-                "Ablaufberg"
-            ]
-        },
-        "Autolink": {
-            "__class__": "Set",
-            "data": [
-                "Autolink 1",
-                "Autolink 2"
-            ]
-        },
-        "BW": {
-            "__class__": "Set",
-            "data": [
-                "BW"
-            ]
-        },
-        "Depot": {
-            "__class__": "Set",
-            "data": [
-                "Depot"
-            ]
-        },
-        "Hamnen": {
-            "__class__": "Set",
-            "data": [
-                "Hamnen"
-            ]
-        },
-        "Hyllie": {
-            "__class__": "Set",
-            "data": [
-                "Hyllie"
-            ]
-        },
-        "Ladestra\u00dfen": {
-            "__class__": "Set",
-            "data": [
-                "Ladestra\u00dfen"
-            ]
-        },
-        "Lok": {
-            "__class__": "Set",
-            "data": [
-                "Lok"
-            ]
-        },
-        "Lund": {
-            "__class__": "Set",
-            "data": [
-                "Lund 4",
-                "Lund 2",
-                "Lund 1",
-                "Lund 3"
-            ]
-        },
-        "Lund Gbg": {
-            "__class__": "Set",
-            "data": [
-                "Lund Gbg 1",
-                "Lund Gbg 2"
-            ]
-        },
-        "MA 21-24": {
-            "__class__": "Set",
-            "data": [
-                "MA 21-24"
-            ]
-        },
-        "MG 61-63": {
-            "__class__": "Set",
-            "data": [
-                "MG 61-63"
-            ]
-        },
-        "Reng\u00f6ring": {
-            "__class__": "Set",
-            "data": [
-                "Reng\u00f6ring"
-            ]
-        },
-        "Toyota": {
-            "__class__": "Set",
-            "data": [
-                "Toyota"
-            ]
-        },
-        "\u00d6sterv\u00e4rn": {
-            "__class__": "Set",
-            "data": [
-                "\u00d6sterv\u00e4rn 1",
-                "\u00d6sterv\u00e4rn 2"
-            ]
-        }
+  "_aid": 839,
+  "_build": 5851,
+  "_name": "Malmö C",
+  "_region": "Sverige",
+  "_version": 3,
+  "default": false,
+  "elemente": [
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ablaufberg",
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "Auto": {
-            "__class__": "Set",
-            "data": [
-                "Auto 2",
-                "Auto 1",
-                "Auto 5",
-                "Auto 4"
-            ]
-        },
-        "M": {
-            "__class__": "Set",
-            "data": [
-                "M 2a",
-                "M 10",
-                "M 6",
-                "M 3b",
-                "M 8",
-                "M 3a",
-                "M 9",
-                "M 4a",
-                "M 7",
-                "M 1b",
-                "M 2b",
-                "M 5",
-                "M 4b",
-                "M 1a",
-                "M 401",
-                "M 402"
-            ]
-        },
-        "MA": {
-            "__class__": "Set",
-            "data": [
-                "MA 7",
-                "MA 12",
-                "MA 46",
-                "MA 8"
-            ]
-        },
-        "MG": {
-            "__class__": "Set",
-            "data": [
-                "MG 3",
-                "MG 1",
-                "MG 0",
-                "MG 4",
-                "MG 2",
-                "MG 10",
-                "MG 64"
-            ]
-        },
-        "Triangeln": {
-            "__class__": "Set",
-            "data": [
-                "Triangeln"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ablaufberg",
+      "sichtbar": true,
+      "stamm": "Ablaufberg",
+      "typ": "Agl"
     },
-    "hauptstrecke": "Hyllie-Lund",
-    "sektoren": {
-        "M 1": {
-            "__class__": "Set",
-            "data": [
-                "M 1a",
-                "M 1b"
-            ]
-        },
-        "M 2": {
-            "__class__": "Set",
-            "data": [
-                "M 2a",
-                "M 2b"
-            ]
-        },
-        "M 3": {
-            "__class__": "Set",
-            "data": [
-                "M 3a",
-                "M 3b"
-            ]
-        },
-        "M 4": {
-            "__class__": "Set",
-            "data": [
-                "M 4a",
-                "M 4b"
-            ]
-        }
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Auto",
+      "sichtbar": true,
+      "typ": "Bf"
     },
-    "strecken": {
-        "Hyllie-Lund": [
-            "Hyllie",
-            "Triangeln",
-            "M",
-            "MA",
-            "Lund"
-        ],
-        "Hyllie-\u00d6sterv\u00e4rn": [
-            "Hyllie",
-            "Triangeln",
-            "M",
-            "MA",
-            "\u00d6sterv\u00e4rn"
-        ]
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Auto 1",
+      "sichtbar": true,
+      "stamm": "Auto",
+      "typ": "Bft"
     },
-    "streckenmarkierung": [],
-    "zugschema": "schweden"
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Auto 1",
+      "sichtbar": true,
+      "stamm": "Auto 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Auto 1",
+      "sichtbar": true,
+      "stamm": "Auto 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Auto 2",
+      "sichtbar": true,
+      "stamm": "Auto 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Auto 2",
+      "sichtbar": true,
+      "stamm": "Auto 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Auto 4",
+      "sichtbar": true,
+      "stamm": "Auto",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Auto 4",
+      "sichtbar": true,
+      "stamm": "Auto 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Auto 4",
+      "sichtbar": true,
+      "stamm": "Auto 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Auto 5",
+      "sichtbar": true,
+      "stamm": "Auto 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Auto 5",
+      "sichtbar": true,
+      "stamm": "Auto 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Autolink",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Autolink 1",
+      "sichtbar": true,
+      "stamm": "Autolink",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Autolink 2",
+      "sichtbar": true,
+      "stamm": "Autolink",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "BW",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BW",
+      "sichtbar": true,
+      "stamm": "BW",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Depot",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Depot",
+      "sichtbar": true,
+      "stamm": "Depot",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hamnen",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hamnen",
+      "sichtbar": true,
+      "stamm": "Hamnen",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hyllie",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Hyllie",
+      "sichtbar": true,
+      "stamm": "Hyllie",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ladestraßen",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ladestraßen",
+      "sichtbar": true,
+      "stamm": "Ladestraßen",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lok",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lok",
+      "sichtbar": true,
+      "stamm": "Lok",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lund",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lund 1",
+      "sichtbar": true,
+      "stamm": "Lund",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lund 2",
+      "sichtbar": true,
+      "stamm": "Lund",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lund 3",
+      "sichtbar": true,
+      "stamm": "Lund",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lund 4",
+      "sichtbar": true,
+      "stamm": "Lund",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lund Gbg",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lund Gbg 1",
+      "sichtbar": true,
+      "stamm": "Lund Gbg",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lund Gbg 2",
+      "sichtbar": true,
+      "stamm": "Lund Gbg",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "M",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 1",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 10",
+      "sichtbar": true,
+      "stamm": "M 10",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 10",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 1a",
+      "sichtbar": true,
+      "stamm": "M 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 1b",
+      "sichtbar": true,
+      "stamm": "M 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 2",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 2a",
+      "sichtbar": true,
+      "stamm": "M 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 2b",
+      "sichtbar": true,
+      "stamm": "M 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 3",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 3a",
+      "sichtbar": true,
+      "stamm": "M 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 3b",
+      "sichtbar": true,
+      "stamm": "M 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 4",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 401",
+      "sichtbar": true,
+      "stamm": "M 401",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 401",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 402",
+      "sichtbar": true,
+      "stamm": "M 402",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 402",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 4a",
+      "sichtbar": true,
+      "stamm": "M 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 4b",
+      "sichtbar": true,
+      "stamm": "M 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 5",
+      "sichtbar": true,
+      "stamm": "M 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 5",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "M 6",
+      "sichtbar": true,
+      "stamm": "M",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 6",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 6",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 7",
+      "sichtbar": true,
+      "stamm": "M 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 7",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 8",
+      "sichtbar": true,
+      "stamm": "M 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 8",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 9",
+      "sichtbar": true,
+      "stamm": "M 9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "M 9",
+      "sichtbar": true,
+      "stamm": "M 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MA",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MA",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 12",
+      "sichtbar": true,
+      "stamm": "MA 12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 12",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 21-24",
+      "sichtbar": true,
+      "stamm": "MA",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MA 46",
+      "sichtbar": true,
+      "stamm": "MA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 46",
+      "sichtbar": true,
+      "stamm": "MA 46",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 46",
+      "sichtbar": true,
+      "stamm": "MA 46",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 7",
+      "sichtbar": true,
+      "stamm": "MA 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 7",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 8",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MA 8",
+      "sichtbar": true,
+      "stamm": "MA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MA 8",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MG",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 0",
+      "sichtbar": true,
+      "stamm": "MG 0",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 0",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 1",
+      "sichtbar": true,
+      "stamm": "MG 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 1",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 10",
+      "sichtbar": true,
+      "stamm": "MG 10",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 10",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 2",
+      "sichtbar": true,
+      "stamm": "MG 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 2",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 3",
+      "sichtbar": true,
+      "stamm": "MG 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 3",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 4",
+      "sichtbar": true,
+      "stamm": "MG 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 4",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 61-63",
+      "sichtbar": true,
+      "stamm": "MG",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 64",
+      "sichtbar": true,
+      "stamm": "MG 64",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MG 64",
+      "sichtbar": true,
+      "stamm": "MA 8",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Rengöring",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rengöring",
+      "sichtbar": true,
+      "stamm": "Rengöring",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Toyota",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Toyota",
+      "sichtbar": true,
+      "stamm": "Toyota",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Triangeln",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Triangeln",
+      "sichtbar": true,
+      "stamm": "Triangeln",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Triangeln",
+      "sichtbar": true,
+      "stamm": "Triangeln",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Triangeln",
+      "sichtbar": true,
+      "stamm": "Triangeln",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Östervärn",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Östervärn 1",
+      "sichtbar": true,
+      "stamm": "Östervärn",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Östervärn 2",
+      "sichtbar": true,
+      "stamm": "Östervärn",
+      "typ": "Agl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "Hyllie-Lund",
+      "ordnung": 124,
+      "stationen": [
+        "Anst Hyllie",
+        "Bf Triangeln",
+        "Bf M",
+        "Anst Lund"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Hyllie-Östervärn",
+      "ordnung": 127,
+      "stationen": [
+        "Anst Hyllie",
+        "Bf Triangeln",
+        "Bf M",
+        "Anst Östervärn"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "schweden"
 }

@@ -1,1919 +1,1925 @@
 {
+  "_aid": 347,
+  "_build": 5851,
+  "_name": "Como San Giovanni",
+  "_region": "Lombardia",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
-      "name": "Albate-Trecallo",
-      "typ": "Bf",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Anzano del Parco",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bivio/P.C. Rosales",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Brenna-Alzate",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CA",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Cantù-Cermenate",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ceriano Laghetto-Groane",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Cesano Maderno",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Cesano Maderno Groane",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CL",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CL manovra",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CO",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Como-Camerlata",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CU",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Cucciago",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "SE",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "GR",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "PMA",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Seveso-Baruccana",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "EA Chiasso",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "EA Seveso",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "EA 8-14",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "EA Merone",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "A 8",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A 8",
-      "gleise": 1
-    },
-    {
-      "name": "A 8-14",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A 8",
-      "gleise": 1
-    },
-    {
-      "name": "A Chiasso",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A Chiasso",
-      "gleise": 1
-    },
-    {
-      "name": "A Seveso",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A Seveso",
-      "gleise": 1
-    },
-    {
-      "name": "Albate-Trecallo",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Albate-Trecallo"
-    },
-    {
-      "name": "Albate-Trecallo",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Albate-Trecallo",
-      "gleise": 1
-    },
-    {
-      "name": "Albate-Trecallo",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Albate-Trecallo",
-      "gleise": 1
-    },
-    {
-      "name": "Anzano del Parco",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Anzano del Parco"
-    },
-    {
-      "name": "Anzano del Parco",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Anzano del Parco",
-      "gleise": 1
-    },
-    {
-      "name": "Anzano del Parco",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Anzano del Parco",
-      "gleise": 1
-    },
-    {
-      "name": "Bivio/P.C. Rosales",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bivio/P.C. Rosales"
-    },
-    {
-      "name": "Bivio/P.C. Rosales",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bivio/P.C. Rosales",
-      "gleise": 1
-    },
-    {
-      "name": "Bivio/P.C. Rosales",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bivio/P.C. Rosales",
-      "gleise": 1
-    },
-    {
-      "name": "Brenna-Alzate",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brenna-Alzate"
-    },
-    {
-      "name": "Brenna-Alzate",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brenna-Alzate",
-      "gleise": 1
-    },
-    {
-      "name": "Brenna-Alzate",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brenna-Alzate",
-      "gleise": 1
-    },
-    {
-      "name": "CA 1",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA"
-    },
-    {
-      "name": "CA 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 1",
-      "gleise": 1
-    },
-    {
-      "name": "CA 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 1",
-      "gleise": 1
-    },
-    {
-      "name": "CA 3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 1",
-      "gleise": 1
-    },
-    {
-      "name": "CA 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 1",
-      "gleise": 1
-    },
-    {
-      "name": "CA 1G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 1",
-      "gleise": 1
-    },
-    {
-      "name": "CA 1W",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 1",
-      "gleise": 1
-    },
-    {
-      "name": "CA 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 2",
-      "gleise": 1
-    },
-    {
-      "name": "CA 2G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 2",
-      "gleise": 1
-    },
-    {
-      "name": "CA 2a",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 2",
-      "gleise": 1
-    },
-    {
-      "name": "CA 2b",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 2",
-      "gleise": 1
-    },
-    {
-      "name": "CA 3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 3",
-      "gleise": 1
-    },
-    {
-      "name": "CA 3G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CA 3",
-      "gleise": 1
-    },
-    {
-      "name": "Cantù-Cermenate",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cantù-Cermenate"
-    },
-    {
-      "name": "Cantù-Cermenate",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cantù-Cermenate",
-      "gleise": 1
-    },
-    {
-      "name": "Cantù-Cermenate",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cantù-Cermenate",
-      "gleise": 1
-    },
-    {
-      "name": "Ceriano Laghetto-Groane",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ceriano Laghetto-Groane"
-    },
-    {
-      "name": "Ceriano Laghetto-Groane",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ceriano Laghetto-Groane",
-      "gleise": 1
-    },
-    {
-      "name": "Ceriano Laghetto-Groane",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ceriano Laghetto-Groane",
-      "gleise": 1
-    },
-    {
-      "name": "Cesano Maderno",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesano Maderno"
-    },
-    {
-      "name": "Cesano Maderno",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesano Maderno",
-      "gleise": 1
-    },
-    {
-      "name": "Cesano Maderno",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesano Maderno",
-      "gleise": 1
-    },
-    {
-      "name": "Cesano Maderno Groane",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesano Maderno Groane"
-    },
-    {
-      "name": "Cesano Maderno Groane",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesano Maderno Groane",
-      "gleise": 1
-    },
-    {
-      "name": "Cesano Maderno Groane",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesano Maderno Groane",
-      "gleise": 1
-    },
-    {
-      "name": "CL 1",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL"
-    },
-    {
-      "name": "CL 2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL"
-    },
-    {
-      "name": "CL 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 1",
-      "gleise": 1
-    },
-    {
-      "name": "CL 3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 1",
-      "gleise": 1
-    },
-    {
-      "name": "CL 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 1",
-      "gleise": 1
-    },
-    {
-      "name": "CL 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 1",
-      "gleise": 1
-    },
-    {
-      "name": "CL 1G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 1",
-      "gleise": 1
-    },
-    {
-      "name": "CL 3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 3",
-      "gleise": 1
-    },
-    {
-      "name": "CL 3G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 3",
-      "gleise": 1
-    },
-    {
-      "name": "CL 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 2",
-      "gleise": 1
-    },
-    {
-      "name": "CL 2G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 2",
-      "gleise": 1
-    },
-    {
-      "name": "CL manovra",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL manovra"
-    },
-    {
-      "name": "CL manovra",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL manovra",
-      "gleise": 1
-    },
-    {
-      "name": "CL manovra",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL manovra",
-      "gleise": 1
-    },
-    {
-      "name": "CO 2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO"
-    },
-    {
-      "name": "CO 3",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO"
-    },
-    {
-      "name": "CO 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 2",
-      "gleise": 1
-    },
-    {
-      "name": "CO 3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 2",
-      "gleise": 1
-    },
-    {
-      "name": "CO 4",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 2",
-      "gleise": 1
-    },
-    {
-      "name": "CO 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "CO 2",
-      "gleise": 1
-    },
-    {
-      "name": "CO 6",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 2",
-      "gleise": 1
-    },
-    {
-      "name": "CO 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 2",
-      "gleise": 1
-    },
-    {
-      "name": "CO 3G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 3",
-      "gleise": 1
-    },
-    {
-      "name": "CO 3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 3",
-      "gleise": 1
-    },
-    {
-      "name": "CO 4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 4",
-      "gleise": 1
-    },
-    {
-      "name": "CO 4G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 4",
-      "gleise": 1
-    },
-    {
-      "name": "CO 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 1",
-      "gleise": 1
-    },
-    {
-      "name": "CO 6",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 6",
-      "gleise": 1
-    },
-    {
-      "name": "CO 6G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 6",
-      "gleise": 1
-    },
-    {
-      "name": "Como-Camerlata",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Como-Camerlata"
-    },
-    {
-      "name": "Como-Camerlata",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Como-Camerlata",
-      "gleise": 1
-    },
-    {
-      "name": "Como-Camerlata corto",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Como-Camerlata",
-      "gleise": 1
-    },
-    {
-      "name": "Como-Camerlata lungo",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Como-Camerlata",
-      "gleise": 1
-    },
-    {
-      "name": "Como-Camerlata",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Como-Camerlata",
-      "gleise": 1
-    },
-    {
-      "name": "Como-Camerlata corto",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Como-Camerlata corto",
-      "gleise": 1
-    },
-    {
-      "name": "Como-Camerlata lungo",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Como-Camerlata lungo",
-      "gleise": 1
-    },
-    {
-      "name": "CU 2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CU"
-    },
-    {
-      "name": "CU 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CU 2",
-      "gleise": 1
-    },
-    {
-      "name": "CU 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CU 2",
-      "gleise": 1
-    },
-    {
-      "name": "CU 2G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CU 2",
-      "gleise": 1
-    },
-    {
-      "name": "CU 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CU 2",
-      "gleise": 1
-    },
-    {
-      "name": "CU 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CU 1",
-      "gleise": 1
-    },
-    {
-      "name": "CU 1G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CU 1",
-      "gleise": 1
-    },
-    {
-      "name": "Cucciago",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cucciago"
-    },
-    {
-      "name": "Cucciago",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cucciago",
-      "gleise": 1
-    },
-    {
-      "name": "Cucciago",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cucciago",
-      "gleise": 1
-    },
-    {
-      "name": "SE 3",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE"
-    },
-    {
-      "name": "SE 4",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE"
-    },
-    {
-      "name": "SE 3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 3",
-      "gleise": 1
-    },
-    {
-      "name": "SE 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 3",
-      "gleise": 1
-    },
-    {
-      "name": "SE 5",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 3",
-      "gleise": 1
-    },
-    {
-      "name": "SE 4",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 3",
-      "gleise": 1
-    },
-    {
-      "name": "SE 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 3",
-      "gleise": 1
-    },
-    {
-      "name": "SE 6",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 3",
-      "gleise": 1
-    },
-    {
-      "name": "SE 3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 3",
-      "gleise": 1
-    },
-    {
-      "name": "SE 3b",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 3",
-      "gleise": 1
-    },
-    {
-      "name": "E 8-14",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "E 8",
-      "gleise": 1
-    },
-    {
-      "name": "SE 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 1",
-      "gleise": 1
-    },
-    {
-      "name": "SE 5",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 5",
-      "gleise": 1
-    },
-    {
-      "name": "SE 4b",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 4",
-      "gleise": 1
-    },
-    {
-      "name": "SE 4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 4",
-      "gleise": 1
-    },
-    {
-      "name": "SE 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 2",
-      "gleise": 1
-    },
-    {
-      "name": "SE 6",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 6",
-      "gleise": 1
-    },
-    {
-      "name": "E Chiasso",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "E Chiasso",
-      "gleise": 1
-    },
-    {
-      "name": "E Merone",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "E Merone",
-      "gleise": 1
-    },
-    {
-      "name": "E Seveso",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "E Seveso",
-      "gleise": 1
-    },
-    {
-      "name": "GR 2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GR"
-    },
-    {
-      "name": "GR 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GR 2",
-      "gleise": 1
-    },
-    {
-      "name": "GR 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GR 2",
-      "gleise": 1
-    },
-    {
-      "name": "GR 3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GR 2",
-      "gleise": 1
-    },
-    {
-      "name": "GR 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GR 2",
-      "gleise": 1
-    },
-    {
-      "name": "GR 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GR 1",
-      "gleise": 1
-    },
-    {
-      "name": "GR 3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GR 3",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA"
-    },
-    {
-      "name": "PMA 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 2",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 4",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 2",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 2",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 2",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 2",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 2G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 2",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 4",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 1",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 1G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 1",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 3",
-      "gleise": 1
-    },
-    {
-      "name": "PMA 3A",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PMA 3",
-      "gleise": 1
-    },
-    {
-      "name": "Seveso-Baruccana",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Seveso-Baruccana"
-    },
-    {
-      "name": "Seveso-Baruccana",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Seveso-Baruccana",
-      "gleise": 1
-    },
-    {
-      "name": "Seveso-Baruccana",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Seveso-Baruccana",
-      "gleise": 1
-    },
-    {
-      "name": "Seveso",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Merone",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Saronno",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "7s",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Monza",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "7-14",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bertani Trasporti",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Carnate",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "RFI",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "deposito Tn",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "5-8",
-      "typ": "Anst",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "6-7",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "BASF",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Chiasso 1",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Chiasso 2",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Seveso",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Seveso",
-      "gleise": 1
-    },
-    {
-      "name": "Merone",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Merone",
-      "gleise": 1
-    },
-    {
-      "name": "Saronno",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Saronno",
-      "gleise": 2
-    },
-    {
-      "name": "7s",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "7s",
-      "gleise": 1
-    },
-    {
-      "name": "Monza",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Monza",
-      "gleise": 2
-    },
-    {
-      "name": "7-14",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "7-14",
-      "gleise": 1
-    },
-    {
-      "name": "Bertani Trasporti",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bertani Trasporti",
-      "gleise": 1
-    },
-    {
-      "name": "Carnate",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Carnate",
-      "gleise": 1
-    },
-    {
-      "name": "RFI",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RFI",
-      "gleise": 1
-    },
-    {
-      "name": "deposito Tn",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "deposito Tn",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "5-8",
-      "typ": "Agl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "5-8",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
+      "auto": true,
+      "flags": "",
       "name": "6-7",
-      "typ": "Agl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
       "flags": "",
+      "gleise": 1,
+      "name": "6-7",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "6-7",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "BASF",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "name": "7-14",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "BASF",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
-      "name": "EA Chiasso",
-      "typ": "Bft",
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7-14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "7-14",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "7s",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7s",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "7s",
+      "typ": "Agl"
+    },
+    {
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "EA Chiasso"
-    },
-    {
-      "name": "EA Seveso",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "EA Seveso"
-    },
-    {
+      "gleise": 1,
       "name": "A 8",
-      "typ": "Bft",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A 8",
+      "typ": "Bs"
+    },
+    {
       "auto": false,
+      "flags": "",
+      "name": "A 8",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "EA 8-14"
-    },
-    {
-      "name": "EA 8-14",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "EA 8-14"
-    },
-    {
-      "name": "EA Merone",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "EA Merone"
-    },
-    {
-      "name": "CL 1 Tr",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 2",
-      "gleise": 1
-    },
-    {
-      "name": "CL 2 Tr",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 2",
-      "gleise": 1
-    },
-    {
-      "name": "CL 1 Tr",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 1 Tr",
-      "gleise": 1
-    },
-    {
-      "name": "CL 2 Tr",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CL 2 Tr",
-      "gleise": 1
-    },
-    {
-      "name": "CO 1 Tr",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 3",
-      "gleise": 1
-    },
-    {
-      "name": "CO 1 Tr",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CO 1 Tr",
-      "gleise": 1
-    },
-    {
-      "name": "SE 1 Tr",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 4",
-      "gleise": 1
-    },
-    {
-      "name": "SE 1 Tr",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SE 1 Tr",
-      "gleise": 1
-    },
-    {
-      "name": "Chiasso 1",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Chiasso 1",
-      "gleise": 2
-    },
-    {
-      "name": "Chiasso 2",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Chiasso 2",
-      "gleise": 2
-    },
-    {
-      "name": "A Chiasso",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "EA Chiasso",
-      "gleise": 1
-    },
-    {
-      "name": "E Chiasso",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "EA Chiasso",
-      "gleise": 1
-    },
-    {
-      "name": "A Seveso",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "EA Seveso",
-      "gleise": 1
-    },
-    {
-      "name": "E Seveso",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "EA Seveso",
-      "gleise": 1
-    },
-    {
-      "name": "E 8",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
       "stamm": "EA 8-14",
-      "gleise": 1
+      "typ": "Bft"
     },
     {
-      "name": "E Merone",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A 8-14",
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "A 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "A Chiasso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A Chiasso",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A Chiasso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Chiasso",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A Seveso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A Seveso",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A Seveso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Seveso",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Albate-Trecallo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Albate-Trecallo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Albate-Trecallo",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Albate-Trecallo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Albate-Trecallo",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Albate-Trecallo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Albate-Trecallo",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Anzano del Parco",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Anzano del Parco",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Anzano del Parco",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Anzano del Parco",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Anzano del Parco",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Anzano del Parco",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Anzano del Parco",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "BASF",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "BASF",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BASF",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bertani Trasporti",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bertani Trasporti",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bertani Trasporti",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bivio/P.C. Rosales",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bivio/P.C. Rosales",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bivio/P.C. Rosales",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bivio/P.C. Rosales",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bivio/P.C. Rosales",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bivio/P.C. Rosales",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bivio/P.C. Rosales",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brenna-Alzate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brenna-Alzate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brenna-Alzate",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brenna-Alzate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brenna-Alzate",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brenna-Alzate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brenna-Alzate",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 1W",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 2a",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 2b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CA 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CA 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CL 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 1 Tr",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 1 Tr",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 1 Tr",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CL 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 2 Tr",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 2 Tr",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 2 Tr",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CL manovra",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CL manovra",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL manovra",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL manovra",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL manovra",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CL manovra",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CL manovra",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CO",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CO 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 1 Tr",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 1 Tr",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 1 Tr",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CO 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 4G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CO 6G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CO 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CU 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CU",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CU 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CU 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CU 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CU 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CU 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CU 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CU 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CU 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CU 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CU 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CU 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CU 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cantù-Cermenate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cantù-Cermenate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cantù-Cermenate",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cantù-Cermenate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cantù-Cermenate",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cantù-Cermenate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cantù-Cermenate",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Carnate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Carnate",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Carnate",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ceriano Laghetto-Groane",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ceriano Laghetto-Groane",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ceriano Laghetto-Groane",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ceriano Laghetto-Groane",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ceriano Laghetto-Groane",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ceriano Laghetto-Groane",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ceriano Laghetto-Groane",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cesano Maderno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cesano Maderno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesano Maderno",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cesano Maderno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesano Maderno",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cesano Maderno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesano Maderno",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cesano Maderno Groane",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cesano Maderno Groane",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesano Maderno Groane",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cesano Maderno Groane",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesano Maderno Groane",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cesano Maderno Groane",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesano Maderno Groane",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Chiasso 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Chiasso 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Chiasso 1",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Chiasso 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Chiasso 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Chiasso 2",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Como-Camerlata",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Como-Camerlata",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Como-Camerlata",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Como-Camerlata",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Como-Camerlata",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Como-Camerlata",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Como-Camerlata",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Como-Camerlata corto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Como-Camerlata",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Como-Camerlata corto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Como-Camerlata corto",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Como-Camerlata lungo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Como-Camerlata",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Como-Camerlata lungo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Como-Camerlata lungo",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cucciago",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cucciago",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cucciago",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cucciago",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cucciago",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cucciago",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cucciago",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA 8-14",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E 8-14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E Chiasso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E Chiasso",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E Chiasso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Chiasso",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E Merone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E Merone",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E Merone",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "EA Merone",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E Seveso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "E Seveso",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "E Seveso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Seveso",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA 8-14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA 8-14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA 8-14",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA Chiasso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA Chiasso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Chiasso",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA Merone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA Merone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Merone",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA Seveso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA Seveso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Seveso",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "GR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GR 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GR 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GR 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GR 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GR 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GR 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GR 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GR 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "GR 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GR",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GR 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GR 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GR 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GR 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Merone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Merone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Merone",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Monza",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Monza",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Monza",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "PMA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "PMA 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 3A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PMA 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PMA 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "RFI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "RFI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RFI",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "SE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 1 Tr",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 1 Tr",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 1 Tr",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "SE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 3b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "SE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 4b",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SE 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Saronno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Saronno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Saronno",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Seveso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Seveso",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Seveso",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Seveso-Baruccana",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Seveso-Baruccana",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Seveso-Baruccana",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Seveso-Baruccana",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Seveso-Baruccana",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Seveso-Baruccana",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Seveso-Baruccana",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "deposito Tn",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "deposito Tn",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "deposito Tn",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
+      "auto": false,
+      "haupt": true,
       "name": "Chiasso-Monza",
       "ordnung": 1,
-      "auto": false,
       "stationen": [
         "Anst Chiasso 1",
         "Bf EA Chiasso",
@@ -1930,9 +1936,26 @@
       ]
     },
     {
+      "auto": false,
+      "haupt": false,
+      "name": "Como-Merone",
+      "ordnung": 3,
+      "stationen": [
+        "Bf CO",
+        "Bf Como-Camerlata",
+        "Bf PMA",
+        "Bf Albate-Trecallo",
+        "Bf CU",
+        "Bf Brenna-Alzate",
+        "Bf Anzano del Parco",
+        "Anst Merone"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
       "name": "Monza-Chiasso",
       "ordnung": 101,
-      "auto": true,
       "stationen": [
         "Anst Monza",
         "Bf SE",
@@ -1942,11 +1965,32 @@
       ]
     }
   ],
-  "streckenmarkierung": [],
-  "zugschema": "italien",
-  "_aid": 347,
-  "_build": 5851,
-  "_name": "Como San Giovanni",
-  "_region": "Lombardia",
-  "_version": 3
+  "streckenmarkierung": [
+    {
+      "flags": "G",
+      "station1": "Bf PMA",
+      "station2": "Bf Albate-Trecallo"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Albate-Trecallo",
+      "station2": "Bf CU"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf CU",
+      "station2": "Bf Brenna-Alzate"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Brenna-Alzate",
+      "station2": "Bf Anzano del Parco"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Anzano del Parco",
+      "station2": "Anst Merone"
+    }
+  ],
+  "zugschema": "italien"
 }

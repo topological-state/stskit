@@ -1,434 +1,1658 @@
 {
-    "_aid": 446,
-    "_build": 5851,
-    "_name": "Nogara/Legnago",
-    "_region": "Italien Nord",
-    "_version": 2,
-    "anschlussgruppen": {
-        "Kreuz Verona": {
-            "__class__": "Set",
-            "data": [
-                "Kreuz Verona"
-            ]
-        },
-        "Mantova": {
-            "__class__": "Set",
-            "data": [
-                "Mantova"
-            ]
-        },
-        "Monselice": {
-            "__class__": "Set",
-            "data": [
-                "Monselice"
-            ]
-        },
-        "Poggio Rusco": {
-            "__class__": "Set",
-            "data": [
-                "Poggio Rusco"
-            ]
-        },
-        "Rovigo": {
-            "__class__": "Set",
-            "data": [
-                "Rovigo"
-            ]
-        },
-        "Verladung": {
-            "__class__": "Set",
-            "data": [
-                "Verladung"
-            ]
-        },
-        "Verladung/BW": {
-            "__class__": "Set",
-            "data": [
-                "Verladung/BW"
-            ]
-        }
+  "_aid": 446,
+  "_build": 5851,
+  "_name": "Nogara/Legnago",
+  "_region": "Triveneto",
+  "_version": 3,
+  "default": true,
+  "elemente": [
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bevilacqua",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "Bevilacqua": {
-            "__class__": "Set",
-            "data": [
-                "Bevilacqua 2G",
-                "Bevilacqua 1",
-                "Bevilacqua 2",
-                "Bevilacqua 1G"
-            ]
-        },
-        "Bonferraro": {
-            "__class__": "Set",
-            "data": [
-                "Bonferraro"
-            ]
-        },
-        "Boschi S.Anna": {
-            "__class__": "Set",
-            "data": [
-                "Boschi S.Anna"
-            ]
-        },
-        "Bovolone": {
-            "__class__": "Set",
-            "data": [
-                "Bovolone 1",
-                "Bovolone 2",
-                "Bovolone 2G",
-                "Bovolone 1G"
-            ]
-        },
-        "Castagnaro": {
-            "__class__": "Set",
-            "data": [
-                "Castagnaro 1G",
-                "Castagnaro 1",
-                "Castagnaro 2",
-                "Castagnaro 2G"
-            ]
-        },
-        "Cerea": {
-            "__class__": "Set",
-            "data": [
-                "Cerea 3G",
-                "Cerea 2G",
-                "Cerea 1",
-                "Cerea 1G",
-                "Cerea 3",
-                "Cerea 2"
-            ]
-        },
-        "Einfahrt Kreuz Verona": {
-            "__class__": "Set",
-            "data": [
-                "Einfahrt Kreuz Verona"
-            ]
-        },
-        "Isola della Scala": {
-            "__class__": "Set",
-            "data": [
-                "Isola della Scala 4G",
-                "Isola della Scala 4",
-                "Isola della Scala 2G",
-                "Isola della Scala 3",
-                "Isola della Scala 2",
-                "Isola della Scala 3G",
-                "Isola della Scala 5"
-            ]
-        },
-        "Legnago": {
-            "__class__": "Set",
-            "data": [
-                "Legnago 6A",
-                "Legnago 1G",
-                "Legnago 2",
-                "Legnago 4",
-                "Legnago 7C",
-                "Legnago 7B",
-                "Legnago 19",
-                "Legnago 11",
-                "Legnago 5G",
-                "Legnago 7A",
-                "Legnago 51",
-                "Legnago 1",
-                "Legnago W1",
-                "Legnago W2",
-                "Legnago 10",
-                "Legnago 52",
-                "Legnago 6B",
-                "Legnago 4G",
-                "Legnago 12",
-                "Legnago 6C",
-                "Legnago 3",
-                "Legnago 3G",
-                "Legnago W3",
-                "Legnago 2G",
-                "Legnago 18",
-                "Legnago 5",
-                "Legnago 17"
-            ]
-        },
-        "Nogara": {
-            "__class__": "Set",
-            "data": [
-                "Nogara 2G",
-                "Nogara 3",
-                "Nogara 6",
-                "Nogara 6G",
-                "Nogara 4G",
-                "Nogara 5G",
-                "Nogara 3G",
-                "Nogara 1",
-                "Nogara 2",
-                "Nogara 5",
-                "Nogara 4",
-                "Nogara 1G"
-            ]
-        },
-        "Ostiglia": {
-            "__class__": "Set",
-            "data": [
-                "Ostiglia 2",
-                "Ostiglia 1"
-            ]
-        },
-        "Sanguinetto": {
-            "__class__": "Set",
-            "data": [
-                "Sanguinetto 1G",
-                "Sanguinetto 2",
-                "Sanguinetto 1",
-                "Sanguinetto 2G"
-            ]
-        },
-        "Villa Bartolomea": {
-            "__class__": "Set",
-            "data": [
-                "Villa Bartolomea"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bevilacqua",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bevilacqua",
+      "typ": "Bft"
     },
-    "hauptstrecke": "Kreuz Verona-Poggio Rusco",
-    "sektoren": {
-        "Bevilacqua 1": {
-            "__class__": "Set",
-            "data": [
-                "Bevilacqua 1",
-                "Bevilacqua 1G"
-            ]
-        },
-        "Bevilacqua 2": {
-            "__class__": "Set",
-            "data": [
-                "Bevilacqua 2",
-                "Bevilacqua 2G"
-            ]
-        },
-        "Bovolone 1": {
-            "__class__": "Set",
-            "data": [
-                "Bovolone 1",
-                "Bovolone 1G"
-            ]
-        },
-        "Bovolone 2": {
-            "__class__": "Set",
-            "data": [
-                "Bovolone 2",
-                "Bovolone 2G"
-            ]
-        },
-        "Castagnaro 1": {
-            "__class__": "Set",
-            "data": [
-                "Castagnaro 1",
-                "Castagnaro 1G"
-            ]
-        },
-        "Castagnaro 2": {
-            "__class__": "Set",
-            "data": [
-                "Castagnaro 2",
-                "Castagnaro 2G"
-            ]
-        },
-        "Cerea 1": {
-            "__class__": "Set",
-            "data": [
-                "Cerea 1",
-                "Cerea 1G"
-            ]
-        },
-        "Cerea 2": {
-            "__class__": "Set",
-            "data": [
-                "Cerea 2G",
-                "Cerea 2"
-            ]
-        },
-        "Cerea 3": {
-            "__class__": "Set",
-            "data": [
-                "Cerea 3G",
-                "Cerea 3"
-            ]
-        },
-        "Isola della Scala 2": {
-            "__class__": "Set",
-            "data": [
-                "Isola della Scala 2G",
-                "Isola della Scala 2"
-            ]
-        },
-        "Isola della Scala 3": {
-            "__class__": "Set",
-            "data": [
-                "Isola della Scala 3G",
-                "Isola della Scala 3"
-            ]
-        },
-        "Isola della Scala 4": {
-            "__class__": "Set",
-            "data": [
-                "Isola della Scala 4G",
-                "Isola della Scala 4"
-            ]
-        },
-        "Legnago 1": {
-            "__class__": "Set",
-            "data": [
-                "Legnago 1G",
-                "Legnago 1"
-            ]
-        },
-        "Legnago 2": {
-            "__class__": "Set",
-            "data": [
-                "Legnago 2",
-                "Legnago 2G"
-            ]
-        },
-        "Legnago 3": {
-            "__class__": "Set",
-            "data": [
-                "Legnago 3",
-                "Legnago 3G"
-            ]
-        },
-        "Legnago 4": {
-            "__class__": "Set",
-            "data": [
-                "Legnago 4G",
-                "Legnago 4"
-            ]
-        },
-        "Legnago 5": {
-            "__class__": "Set",
-            "data": [
-                "Legnago 5G",
-                "Legnago 5"
-            ]
-        },
-        "Legnago 6": {
-            "__class__": "Set",
-            "data": [
-                "Legnago 6B",
-                "Legnago 6C",
-                "Legnago 6A"
-            ]
-        },
-        "Legnago 7": {
-            "__class__": "Set",
-            "data": [
-                "Legnago 7A",
-                "Legnago 7C",
-                "Legnago 7B"
-            ]
-        },
-        "Nogara 1": {
-            "__class__": "Set",
-            "data": [
-                "Nogara 1",
-                "Nogara 1G"
-            ]
-        },
-        "Nogara 2": {
-            "__class__": "Set",
-            "data": [
-                "Nogara 2",
-                "Nogara 2G"
-            ]
-        },
-        "Nogara 3": {
-            "__class__": "Set",
-            "data": [
-                "Nogara 3G",
-                "Nogara 3"
-            ]
-        },
-        "Nogara 4": {
-            "__class__": "Set",
-            "data": [
-                "Nogara 4G",
-                "Nogara 4"
-            ]
-        },
-        "Nogara 5": {
-            "__class__": "Set",
-            "data": [
-                "Nogara 5",
-                "Nogara 5G"
-            ]
-        },
-        "Nogara 6": {
-            "__class__": "Set",
-            "data": [
-                "Nogara 6",
-                "Nogara 6G"
-            ]
-        },
-        "Sanguinetto 1": {
-            "__class__": "Set",
-            "data": [
-                "Sanguinetto 1G",
-                "Sanguinetto 1"
-            ]
-        },
-        "Sanguinetto 2": {
-            "__class__": "Set",
-            "data": [
-                "Sanguinetto 2",
-                "Sanguinetto 2G"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bevilacqua 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bevilacqua 1",
+      "typ": "Gl"
     },
-    "strecken": {
-        "Kreuz Verona-Poggio Rusco": [
-            "Kreuz Verona",
-            "Einfahrt Kreuz Verona",
-            "Isola della Scala",
-            "Nogara",
-            "Ostiglia",
-            "Poggio Rusco"
-        ],
-        "Kreuz Verona-Rovigo": [
-            "Kreuz Verona",
-            "Einfahrt Kreuz Verona",
-            "Isola della Scala",
-            "Bovolone",
-            "Cerea",
-            "Legnago",
-            "Villa Bartolomea",
-            "Castagnaro",
-            "Rovigo"
-        ],
-        "Mantova-Monselice": [
-            "Mantova",
-            "Bonferraro",
-            "Nogara",
-            "Sanguinetto",
-            "Cerea",
-            "Legnago",
-            "Boschi S.Anna",
-            "Bevilacqua",
-            "Monselice"
-        ]
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bevilacqua 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bevilacqua",
+      "typ": "Bs"
     },
-    "streckenmarkierung": [
-    	["Mantova", "Bonferraro", "G"],
-    	["Bonferraro", "Nogara", "G"],
-    	["Nogara", "Sanguinetto", "G"],
-    	["Sanguinetto", "Cerea", "G"],
-    	["Legnago", "Villa Bartolomea", "G"],
-    	["Villa Bartolomea", "Castagnaro", "G"],
-    	["Castagnaro", "Rovigo", "G"],
-    	["Legnago", "Boschi S.Anna", "G"],
-    	["Boschi S.Anna", "Bevilacqua", "G"],
-    	["Bevilacqua", "Monselice", "G"],
-    	["Isola della Scala", "Bovolone", "G"],
-    	["Bovolone", "Cerea", "G"]
-    ],
-    "zugschema": "italien"
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bevilacqua 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bevilacqua 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bevilacqua 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bevilacqua 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bevilacqua 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bevilacqua",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bevilacqua 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bevilacqua 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bonferraro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bonferraro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bonferraro",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bonferraro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bonferraro",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bonferraro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bonferraro",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Boschi S.Anna",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Boschi S.Anna",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boschi S.Anna",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Boschi S.Anna",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boschi S.Anna",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Boschi S.Anna",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boschi S.Anna",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bovolone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bovolone",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bovolone",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bovolone 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bovolone 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bovolone 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bovolone",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bovolone 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bovolone 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bovolone 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bovolone 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bovolone 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bovolone",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bovolone 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bovolone 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Castagnaro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Castagnaro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castagnaro",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castagnaro 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castagnaro 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castagnaro 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castagnaro",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castagnaro 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castagnaro 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castagnaro 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castagnaro 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castagnaro 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castagnaro",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castagnaro 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castagnaro 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Cerea",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Cerea",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cerea 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cerea 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Einfahrt Kreuz Verona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Einfahrt Kreuz Verona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Einfahrt Kreuz Verona",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Einfahrt Kreuz Verona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Einfahrt Kreuz Verona",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Einfahrt Kreuz Verona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Einfahrt Kreuz Verona",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Isola della Scala",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Isola della Scala",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 4G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Isola della Scala 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Isola della Scala",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Kreuz Verona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Kreuz Verona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Kreuz Verona",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Legnago",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Legnago",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 10",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 17",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 18",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 18",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 18",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 19",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 4G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 51",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 51",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 51",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 52",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 52",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 52",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 5G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 6A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 6B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 6C",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 7A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 7B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago 7C",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago W1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago W1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago W1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago W2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago W2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago W2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago W3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago W3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Legnago W3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Legnago",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Mantova",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mantova",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mantova",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Monselice",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Monselice",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Monselice",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Nogara",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Nogara",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 4G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 5G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nogara 6G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Nogara 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ostiglia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ostiglia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ostiglia",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ostiglia 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ostiglia 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ostiglia 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ostiglia",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ostiglia 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ostiglia 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ostiglia 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ostiglia",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Poggio Rusco",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Poggio Rusco",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Poggio Rusco",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Rovigo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovigo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovigo",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Sanguinetto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Sanguinetto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sanguinetto",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sanguinetto 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sanguinetto 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sanguinetto 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sanguinetto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sanguinetto 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sanguinetto 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sanguinetto 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sanguinetto 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sanguinetto 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sanguinetto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sanguinetto 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sanguinetto 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Verladung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verladung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verladung",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Verladung/BW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verladung/BW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verladung/BW",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Villa Bartolomea",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Villa Bartolomea",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Villa Bartolomea",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Villa Bartolomea",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Villa Bartolomea",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Villa Bartolomea",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Villa Bartolomea",
+      "typ": "Gl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Kreuz Verona-Poggio Rusco",
+      "ordnung": 102,
+      "stationen": [
+        "Anst Kreuz Verona",
+        "Bf Isola della Scala",
+        "Bf Nogara",
+        "Bf Ostiglia",
+        "Anst Poggio Rusco"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Kreuz Verona-Rovigo",
+      "ordnung": 103,
+      "stationen": [
+        "Anst Kreuz Verona",
+        "Bf Isola della Scala",
+        "Bf Bovolone",
+        "Bf Cerea",
+        "Bf Legnago",
+        "Bf Villa Bartolomea",
+        "Bf Castagnaro",
+        "Anst Rovigo"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": true,
+      "name": "Mantova-Monselice",
+      "ordnung": 106,
+      "stationen": [
+        "Anst Mantova",
+        "Bf Bonferraro",
+        "Bf Nogara",
+        "Bf Sanguinetto",
+        "Bf Cerea",
+        "Bf Legnago",
+        "Bf Boschi S.Anna",
+        "Bf Bevilacqua",
+        "Anst Monselice"
+      ]
+    }
+  ],
+  "streckenmarkierung": [
+    {
+      "flags": "G",
+      "station1": "Bf Isola della Scala",
+      "station2": "Bf Bovolone"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Nogara",
+      "station2": "Bf Bonferraro"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Nogara",
+      "station2": "Bf Sanguinetto"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Legnago",
+      "station2": "Bf Villa Bartolomea"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Legnago",
+      "station2": "Bf Boschi S.Anna"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Villa Bartolomea",
+      "station2": "Bf Castagnaro"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Castagnaro",
+      "station2": "Anst Rovigo"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Bonferraro",
+      "station2": "Anst Mantova"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Sanguinetto",
+      "station2": "Bf Cerea"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Cerea",
+      "station2": "Bf Bovolone"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Bevilacqua",
+      "station2": "Bf Boschi S.Anna"
+    },
+    {
+      "flags": "G",
+      "station1": "Bf Bevilacqua",
+      "station2": "Anst Monselice"
+    }
+  ],
+  "zugschema": "italien"
 }

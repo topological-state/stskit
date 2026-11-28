@@ -1,1176 +1,1181 @@
 {
+  "_aid": 471,
+  "_build": 5851,
+  "_name": "Nienburg/Weser",
+  "_region": "Bremen-Niedersachsen",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
-      "name": "HEIV",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HETR",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HHAG",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HHGH",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HLBU",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HNBG",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HNRU",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HPOG",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HROR",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HEIV",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "HEIV"
-    },
-    {
-      "name": "HEIV",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HEIV",
-      "gleise": 1
-    },
-    {
-      "name": "HEIV",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HEIV",
-      "gleise": 1
-    },
-    {
-      "name": "HETR",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR"
-    },
-    {
-      "name": "HETR 1 Gz",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR 1",
-      "gleise": 1
-    },
-    {
-      "name": "HETR 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR 1",
-      "gleise": 1
-    },
-    {
-      "name": "HETR 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR 2",
-      "gleise": 1
-    },
-    {
-      "name": "HETR 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR 3",
-      "gleise": 1
-    },
-    {
-      "name": "HETR 3 Gz",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR 3",
-      "gleise": 1
-    },
-    {
-      "name": "HETR 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR 4",
-      "gleise": 1
-    },
-    {
-      "name": "HETR 4III",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR 4",
-      "gleise": 1
-    },
-    {
-      "name": "HHAG",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HHAG"
-    },
-    {
-      "name": "HHAG 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HHAG 3",
-      "gleise": 1
-    },
-    {
-      "name": "HHAG 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HHAG 2",
-      "gleise": 1
-    },
-    {
-      "name": "HHAG 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HHAG 1",
-      "gleise": 1
-    },
-    {
-      "name": "HHGH",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HHGH"
-    },
-    {
-      "name": "HHGH",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HHGH",
-      "gleise": 1
-    },
-    {
-      "name": "HHGH",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HHGH",
-      "gleise": 1
-    },
-    {
-      "name": "HLBU",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HLBU"
-    },
-    {
-      "name": "HLBU 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HLBU 1",
-      "gleise": 1
-    },
-    {
-      "name": "HLBU 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HLBU 2",
-      "gleise": 1
-    },
-    {
-      "name": "HLBU 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HLBU 3",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG"
-    },
-    {
-      "name": "HNBG 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 1",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 1 Gz",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 1",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 5",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 3",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 3 Gz",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 3",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 2",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 2 Gz",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 2",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 11",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 11",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 8",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 8",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 9",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 9",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 12",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 12",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 4",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 4 Gz",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 4",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 7",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 7",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 6",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 10",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG 10",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG Wende 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG Wende 2",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG Wende 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG Wende 3",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG Wende 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG Wende 4",
-      "gleise": 1
-    },
-    {
-      "name": "HNRU",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNRU"
-    },
-    {
-      "name": "HNRU 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNRU 1",
-      "gleise": 1
-    },
-    {
-      "name": "HNRU 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNRU 2",
-      "gleise": 1
-    },
-    {
-      "name": "HNRU 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNRU 3",
-      "gleise": 1
-    },
-    {
-      "name": "HPOG",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HPOG"
-    },
-    {
-      "name": "HPOG 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HPOG 1",
-      "gleise": 1
-    },
-    {
-      "name": "HPOG 1 Gz",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HPOG 1",
-      "gleise": 1
-    },
-    {
-      "name": "HPOG 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HPOG 2",
-      "gleise": 1
-    },
-    {
-      "name": "HPOG 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HPOG 3",
-      "gleise": 1
-    },
-    {
-      "name": "HROR",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HROR"
-    },
-    {
-      "name": "HROR 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HROR 1",
-      "gleise": 1
-    },
-    {
-      "name": "HROR 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HROR 2",
-      "gleise": 1
-    },
-    {
-      "name": "HROR 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HROR 5",
-      "gleise": 1
-    },
-    {
-      "name": "HROR 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HROR 3",
-      "gleise": 1
-    },
-    {
-      "name": "Verden (Aller)",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Fliegerhorst",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Leese-Stolzenau",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Hoya",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Lagerhalle",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Liebenau",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "114-115",
-      "typ": "Anst",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Anst"
     },
     {
-      "name": "BASF",
-      "typ": "Anst",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Gleisbau",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Wunstorf",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Verden (Aller)",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Verden (Aller)",
-      "gleise": 2
-    },
-    {
-      "name": "Fliegerhorst",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Fliegerhorst",
-      "gleise": 1
-    },
-    {
-      "name": "Leese Stolzenau",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Leese-Stolzenau",
-      "gleise": 1
-    },
-    {
-      "name": "Leese-Stolzenau",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Leese-Stolzenau",
-      "gleise": 1
-    },
-    {
-      "name": "Hoya",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hoya",
-      "gleise": 1
-    },
-    {
-      "name": "Lagerhalle",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lagerhalle",
-      "gleise": 1
-    },
-    {
-      "name": "Liebenau",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Liebenau",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "114-115",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "114-115",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
+      "auto": false,
+      "flags": "",
       "name": "BASF",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "BASF",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "BASF",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "Fliegerhorst",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fliegerhorst",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fliegerhorst",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
       "name": "Gleisbau",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Gleisbau",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Gleisbau",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "Wunstorf",
-      "typ": "Agl",
       "auto": false,
+      "flags": "",
+      "name": "HEIV",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Wunstorf",
-      "gleise": 2
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "HEIV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HEIV",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HEIV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HEIV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HEIV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HEIV",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HETR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HETR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HETR",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HETR 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR",
-      "gleise": 1
+      "stamm": "HETR 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HETR 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HETR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HETR 1 Gz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HETR 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HETR 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR",
-      "gleise": 1
+      "stamm": "HETR 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HETR 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HETR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HETR 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HETR",
-      "gleise": 1
+      "stamm": "HETR 3",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HETR 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HETR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HETR 3 Gz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HETR 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HETR 4",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "HETR 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "HETR 4",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "HETR",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "HHAG 3",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HETR 4III",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HHAG",
-      "gleise": 1
+      "stamm": "HETR 4",
+      "typ": "Gl"
     },
     {
-      "name": "HHAG 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "HHAG",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HHAG",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "HHAG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HHAG",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HHAG 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "HHAG 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "HHAG 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "HHAG",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HHAG 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HHAG 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HHAG 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HHAG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HHAG 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HHAG 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HHAG 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HHAG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HHGH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HHGH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HHGH",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HHGH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HHGH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HHGH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HHGH",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HLBU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HLBU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HLBU",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HLBU 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HLBU",
-      "gleise": 1
+      "stamm": "HLBU 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HLBU 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HLBU",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HLBU 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HLBU",
-      "gleise": 1
+      "stamm": "HLBU 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HLBU 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HLBU",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HLBU 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "HLBU 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "HLBU 3",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "HLBU",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "HNBG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HNBG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HNBG 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
+      "stamm": "HNBG 1",
+      "typ": "Gl"
     },
     {
-      "name": "HNBG 5",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "HNBG",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "HNBG 3",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 1 Gz",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
+      "stamm": "HNBG 1",
+      "typ": "Gl"
     },
     {
-      "name": "HNBG 2",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 11",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 8",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 9",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 12",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 4",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 7",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
-    },
-    {
-      "name": "HNBG 6",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "HNBG 10",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
+      "stamm": "HNBG 10",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 2 Gz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 3 Gz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 4 Gz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG 9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HNBG Wende 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
+      "stamm": "HNBG Wende 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG Wende 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HNBG Wende 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HNBG",
-      "gleise": 1
+      "stamm": "HNBG Wende 3",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNBG Wende 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HNBG Wende 4",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "HNBG Wende 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "HNBG Wende 4",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "HNBG",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "HNRU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HNRU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNRU",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HNRU 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HNRU",
-      "gleise": 1
+      "stamm": "HNRU 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNRU 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNRU",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HNRU 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HNRU",
-      "gleise": 1
+      "stamm": "HNRU 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HNRU 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HNRU",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HNRU 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "HNRU 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "HNRU 3",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "HNRU",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "HPOG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HPOG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HPOG",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HPOG 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HPOG",
-      "gleise": 1
+      "stamm": "HPOG 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HPOG 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HPOG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HPOG 1 Gz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HPOG 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HPOG 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HPOG",
-      "gleise": 1
+      "stamm": "HPOG 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HPOG 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HPOG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HPOG 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "HPOG 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "HPOG 3",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "HPOG",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "HROR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HROR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HROR",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HROR 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HROR",
-      "gleise": 1
+      "stamm": "HROR 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HROR 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HROR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HROR 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "HROR",
-      "gleise": 1
+      "stamm": "HROR 2",
+      "typ": "Gl"
     },
     {
-      "name": "HROR 5",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HROR 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "HROR",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "HROR 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "HROR 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "HROR 3",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "HROR",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HROR 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HROR 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HROR 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HROR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hoya",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hoya",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hoya",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lagerhalle",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lagerhalle",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lagerhalle",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Leese Stolzenau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Leese-Stolzenau",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Leese-Stolzenau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Leese-Stolzenau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Leese-Stolzenau",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Liebenau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Liebenau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Liebenau",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Verden (Aller)",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Verden (Aller)",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verden (Aller)",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Wunstorf",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Wunstorf",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Wunstorf",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
-      "name": "Verden (Aller)-Wunstorf",
-      "haupt": true,
-      "ordnung": 1,
       "auto": false,
+      "haupt": true,
+      "name": "Verden (Aller)-Wunstorf",
+      "ordnung": 1,
       "stationen": [
         "Anst Verden (Aller)",
         "Bf HETR",
@@ -1187,10 +1192,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "deutschland",
-  "_aid": 471,
-  "_build": 5851,
-  "_name": "Nienburg/Weser",
-  "_region": "Bremen-Niedersachsen",
-  "_version": 3
+  "zugschema": "deutschland"
 }

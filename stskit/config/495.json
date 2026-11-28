@@ -1,824 +1,829 @@
 {
+  "_aid": 495,
+  "_build": 5851,
+  "_name": "Luzern",
+  "_region": "Zentralschweiz",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
-      "name": "ALD",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "GB SBB",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "GTS",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "LZ",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Verkehrshaus",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "LZ 302",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "ALD",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "ALD"
-    },
-    {
       "name": "ALD",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "name": "ALD",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "ALD",
-      "gleise": 1
+      "typ": "Bft"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "ALD",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "ALD",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "GB SBB",
-      "typ": "Bft",
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ALD",
+      "typ": "Gl"
+    },
+    {
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "GB SBB"
-    },
-    {
-      "name": "GB SBB",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GB SBB",
-      "gleise": 1
-    },
-    {
-      "name": "GB SBB",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GB SBB",
-      "gleise": 1
-    },
-    {
-      "name": "GTS",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GTS"
-    },
-    {
-      "name": "GTS",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GTS",
-      "gleise": 1
-    },
-    {
-      "name": "GTS",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "GTS",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 31",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ"
-    },
-    {
-      "name": "LZ 812",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ"
-    },
-    {
-      "name": "LZ",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ"
-    },
-    {
-      "name": "LZ 1",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ"
-    },
-    {
-      "name": "LZ 9",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 9",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 6",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 7",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 7",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 2",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 1",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 3",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 5",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 10",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 10",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 8",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 8",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 4",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 11",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 11",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 31",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 31",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 31",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 31",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 302",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 302",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 834",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 302",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 302",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 302",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 812",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 812",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 814",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 812",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 815",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 812",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 813",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 812",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 812",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 812",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 814",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 814",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 815",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 815",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 813",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 813",
-      "gleise": 1
-    },
-    {
-      "name": "LZ 834",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 834",
-      "gleise": 1
-    },
-    {
-      "name": "Verkehrshaus",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Verkehrshaus"
-    },
-    {
-      "name": "Verkehrshaus",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Verkehrshaus",
-      "gleise": 1
-    },
-    {
-      "name": "Verkehrshaus",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Verkehrshaus",
-      "gleise": 1
-    },
-    {
-      "name": "HW",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Depot",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "Abstellfeld",
-      "typ": "Anst",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "GB zb",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Verkehrshaus",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ebikon",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "EBR",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Littau",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "GB",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "HW 803",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "HW",
-      "gleise": 1
-    },
-    {
-      "name": "HW 703",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "HW",
-      "gleise": 1
-    },
-    {
-      "name": "Depot",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Depot",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Abstellfeld",
-      "typ": "Agl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Abstellfeld",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "GB zb",
-      "typ": "Agl",
+      "auto": false,
+      "flags": "",
+      "name": "Depot",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Depot",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Depot",
+      "typ": "Agl"
+    },
+    {
       "auto": true,
+      "flags": "",
+      "name": "EBR",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "GB zb",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
-      "name": "Verkehrshaus",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
+      "auto": true,
       "flags": "",
-      "stamm": "Verkehrshaus",
-      "gleise": 1
-    },
-    {
-      "name": "Ebikon",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ebikon",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "EBR 191",
-      "typ": "Agl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "EBR",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
       "name": "EBR 291",
-      "typ": "Agl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "EBR",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "Littau",
-      "typ": "Agl",
       "auto": false,
+      "flags": "",
+      "name": "Ebikon",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Littau",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ebikon",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ebikon",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "GB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
       "name": "GB SBB",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
       "flags": "",
+      "name": "GB SBB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GB SBB",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GB SBB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GB SBB",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GB SBB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GB SBB",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GB SBB",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "GB",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "LZ 9",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "GB zb",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
-      "name": "LZ 6",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GB zb",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "stamm": "GB zb",
+      "typ": "Agl"
     },
     {
-      "name": "LZ 7",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "GTS",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
-      "name": "LZ 2",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "GTS",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "stamm": "GTS",
+      "typ": "Bft"
     },
     {
-      "name": "LZ 3",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GTS",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "stamm": "GTS",
+      "typ": "Bs"
     },
     {
-      "name": "LZ 5",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "GTS",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "stamm": "GTS",
+      "typ": "Gl"
     },
     {
-      "name": "LZ 10",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "HW",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
-      "name": "LZ 8",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "HW 703",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "stamm": "HW",
+      "typ": "Agl"
     },
     {
-      "name": "LZ 4",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "HW 803",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "stamm": "HW",
+      "typ": "Agl"
     },
     {
-      "name": "LZ 11",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "LZ",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "LZ",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
       "name": "LZ 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "LZ 1",
-      "gleise": 1
+      "stamm": "LZ",
+      "typ": "Bft"
     },
     {
-      "name": "LZ 302",
-      "typ": "Bft",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 1",
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "LZ 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
-      "stamm": "LZ 302"
+      "gleise": 1,
+      "name": "LZ 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 10",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LZ 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 302",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 302",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LZ 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 302",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LZ 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 31",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 31",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LZ 812",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 812",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 812",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 812",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 812",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 813",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 812",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 813",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 813",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 814",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 812",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 814",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 814",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 815",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 812",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 815",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 815",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 834",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 302",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 834",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 834",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ 9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LZ 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LZ",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Littau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Littau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Littau",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Verkehrshaus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Verkehrshaus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verkehrshaus",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verkehrshaus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verkehrshaus",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verkehrshaus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verkehrshaus",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Verkehrshaus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verkehrshaus",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verkehrshaus",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
+      "auto": true,
+      "haupt": false,
       "name": "Depot-Ebikon",
-      "haupt": false,
       "ordnung": 100,
-      "auto": true,
       "stationen": [
         "Anst Depot",
         "Anst Ebikon"
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "Depot-GB",
-      "haupt": false,
       "ordnung": 101,
-      "auto": true,
       "stationen": [
         "Anst Depot",
         "Anst GB"
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "Depot-Horw",
-      "haupt": false,
       "ordnung": 102,
-      "auto": true,
       "stationen": [
         "Anst Depot",
         "Bf ALD"
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "Depot-Littau",
-      "haupt": false,
       "ordnung": 103,
-      "auto": true,
       "stationen": [
         "Anst Depot",
         "Anst Littau"
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "Depot-Verkehrshaus",
-      "haupt": false,
       "ordnung": 104,
-      "auto": true,
       "stationen": [
         "Anst Depot",
         "Anst Verkehrshaus"
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "Ebikon-Depot",
-      "haupt": false,
       "ordnung": 105,
-      "auto": true,
       "stationen": [
         "Anst Ebikon",
         "Anst Depot"
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "Ebikon-GB",
-      "haupt": false,
       "ordnung": 105,
-      "auto": true,
       "stationen": [
         "Anst Ebikon",
         "Bf GTS",
@@ -827,20 +832,20 @@
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "Ebikon-Horw",
-      "haupt": false,
       "ordnung": 106,
-      "auto": true,
       "stationen": [
         "Anst Ebikon",
         "Bf ALD"
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "Ebikon-Littau",
-      "haupt": false,
       "ordnung": 106,
-      "auto": true,
       "stationen": [
         "Anst Ebikon",
         "Bf GTS",
@@ -848,20 +853,10 @@
       ]
     },
     {
-      "name": "GB-Depot",
-      "haupt": false,
-      "ordnung": 107,
       "auto": true,
-      "stationen": [
-        "Anst GB",
-        "Anst Depot"
-      ]
-    },
-    {
+      "haupt": false,
       "name": "Ebikon-Verkehrshaus",
-      "haupt": false,
       "ordnung": 107,
-      "auto": true,
       "stationen": [
         "Anst Ebikon",
         "Bf GTS",
@@ -870,40 +865,20 @@
       ]
     },
     {
-      "name": "GB-Horw",
-      "haupt": false,
-      "ordnung": 108,
       "auto": true,
+      "haupt": false,
+      "name": "GB-Depot",
+      "ordnung": 107,
       "stationen": [
         "Anst GB",
-        "Bf ALD"
-      ]
-    },
-    {
-      "name": "Horw-Depot",
-      "haupt": false,
-      "ordnung": 109,
-      "auto": true,
-      "stationen": [
-        "Bf ALD",
         "Anst Depot"
       ]
     },
     {
-      "name": "Horw-Ebikon",
-      "haupt": false,
-      "ordnung": 110,
       "auto": true,
-      "stationen": [
-        "Bf ALD",
-        "Anst Ebikon"
-      ]
-    },
-    {
+      "haupt": false,
       "name": "GB-Ebikon",
-      "haupt": false,
       "ordnung": 110,
-      "auto": true,
       "stationen": [
         "Anst GB",
         "Bf GB SBB",
@@ -912,20 +887,20 @@
       ]
     },
     {
-      "name": "Horw-GB",
-      "haupt": false,
-      "ordnung": 111,
       "auto": true,
+      "haupt": false,
+      "name": "GB-Horw",
+      "ordnung": 108,
       "stationen": [
-        "Bf ALD",
-        "Anst GB"
+        "Anst GB",
+        "Bf ALD"
       ]
     },
     {
+      "auto": true,
+      "haupt": false,
       "name": "GB-Littau",
-      "haupt": false,
       "ordnung": 111,
-      "auto": true,
       "stationen": [
         "Anst GB",
         "Bf GB SBB",
@@ -934,20 +909,10 @@
       ]
     },
     {
-      "name": "Horw-Littau",
-      "haupt": false,
-      "ordnung": 112,
       "auto": true,
-      "stationen": [
-        "Bf ALD",
-        "Anst Littau"
-      ]
-    },
-    {
+      "haupt": false,
       "name": "GB-Verkehrshaus",
-      "haupt": false,
       "ordnung": 112,
-      "auto": true,
       "stationen": [
         "Anst GB",
         "Bf GB SBB",
@@ -957,40 +922,70 @@
       ]
     },
     {
-      "name": "Horw-Verkehrshaus",
-      "haupt": false,
-      "ordnung": 113,
       "auto": true,
+      "haupt": false,
+      "name": "Horw-Depot",
+      "ordnung": 109,
+      "stationen": [
+        "Bf ALD",
+        "Anst Depot"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Horw-Ebikon",
+      "ordnung": 110,
+      "stationen": [
+        "Bf ALD",
+        "Anst Ebikon"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Horw-GB",
+      "ordnung": 111,
+      "stationen": [
+        "Bf ALD",
+        "Anst GB"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Horw-Littau",
+      "ordnung": 112,
+      "stationen": [
+        "Bf ALD",
+        "Anst Littau"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Horw-Verkehrshaus",
+      "ordnung": 113,
       "stationen": [
         "Bf ALD",
         "Anst Verkehrshaus"
       ]
     },
     {
-      "name": "Littau-Depot",
-      "haupt": false,
-      "ordnung": 114,
       "auto": true,
+      "haupt": false,
+      "name": "Littau-Depot",
+      "ordnung": 114,
       "stationen": [
         "Anst Littau",
         "Anst Depot"
       ]
     },
     {
-      "name": "Littau-Horw",
-      "haupt": false,
-      "ordnung": 115,
       "auto": true,
-      "stationen": [
-        "Anst Littau",
-        "Bf ALD"
-      ]
-    },
-    {
+      "haupt": false,
       "name": "Littau-Ebikon",
-      "haupt": false,
       "ordnung": 115,
-      "auto": true,
       "stationen": [
         "Anst Littau",
         "Bf GTS",
@@ -998,20 +993,10 @@
       ]
     },
     {
-      "name": "Verkehrshaus-Depot",
-      "haupt": false,
-      "ordnung": 116,
       "auto": true,
-      "stationen": [
-        "Anst Verkehrshaus",
-        "Anst Depot"
-      ]
-    },
-    {
+      "haupt": false,
       "name": "Littau-GB",
-      "haupt": false,
       "ordnung": 116,
-      "auto": true,
       "stationen": [
         "Anst Littau",
         "Bf GTS",
@@ -1020,20 +1005,20 @@
       ]
     },
     {
-      "name": "Verkehrshaus-Horw",
-      "haupt": false,
-      "ordnung": 117,
       "auto": true,
+      "haupt": false,
+      "name": "Littau-Horw",
+      "ordnung": 115,
       "stationen": [
-        "Anst Verkehrshaus",
+        "Anst Littau",
         "Bf ALD"
       ]
     },
     {
-      "name": "Littau-Verkehrshaus",
-      "haupt": false,
-      "ordnung": 117,
       "auto": true,
+      "haupt": false,
+      "name": "Littau-Verkehrshaus",
+      "ordnung": 117,
       "stationen": [
         "Anst Littau",
         "Bf GTS",
@@ -1042,10 +1027,20 @@
       ]
     },
     {
-      "name": "Verkehrshaus-Ebikon",
-      "haupt": false,
-      "ordnung": 119,
       "auto": true,
+      "haupt": false,
+      "name": "Verkehrshaus-Depot",
+      "ordnung": 116,
+      "stationen": [
+        "Anst Verkehrshaus",
+        "Anst Depot"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Verkehrshaus-Ebikon",
+      "ordnung": 119,
       "stationen": [
         "Anst Verkehrshaus",
         "Bf LZ 10",
@@ -1054,10 +1049,10 @@
       ]
     },
     {
-      "name": "Verkehrshaus-GB",
-      "haupt": false,
-      "ordnung": 120,
       "auto": true,
+      "haupt": false,
+      "name": "Verkehrshaus-GB",
+      "ordnung": 120,
       "stationen": [
         "Anst Verkehrshaus",
         "Bf LZ 10",
@@ -1067,10 +1062,20 @@
       ]
     },
     {
-      "name": "Verkehrshaus-Littau",
-      "haupt": false,
-      "ordnung": 121,
       "auto": true,
+      "haupt": false,
+      "name": "Verkehrshaus-Horw",
+      "ordnung": 117,
+      "stationen": [
+        "Anst Verkehrshaus",
+        "Bf ALD"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Verkehrshaus-Littau",
+      "ordnung": 121,
       "stationen": [
         "Anst Verkehrshaus",
         "Bf LZ 10",
@@ -1080,10 +1085,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "schweiz",
-  "_aid": 495,
-  "_build": 5851,
-  "_name": "Luzern",
-  "_region": "Zentralschweiz",
-  "_version": 3
+  "zugschema": "schweiz"
 }

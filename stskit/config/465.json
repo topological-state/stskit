@@ -1,130 +1,800 @@
 {
-    "_aid": 465,
-    "_build": 5851,
-    "_name": "Limmattal",
-    "_region": "Z\u00fcrich und Umgebung",
-    "_version": 2,
-    "anschlussgruppen": {
-        "Kieswerk": {
-            "__class__": "Set",
-            "data": [
-                "Kieswerk"
-            ]
-        },
-        "MELH": {
-            "__class__": "Set",
-            "data": [
-                "MELH 321",
-                "MELH 421"
-            ]
-        },
-        "NHOF": {
-            "__class__": "Set",
-            "data": [
-                "NHOF 611",
-                "NHOF 711"
-            ]
-        },
-        "RBL": {
-            "__class__": "Set",
-            "data": [
-                "RBL 110",
-                "RBL 210",
-                "RBL 308",
-                "RBL 208",
-                "RBL 309",
-                "RBL 310"
-            ]
-        },
-        "W\u00fcrenlos": {
-            "__class__": "Set",
-            "data": [
-                "W\u00fcrenlos"
-            ]
-        },
-        "ZAS": {
-            "__class__": "Set",
-            "data": [
-                "ZAS 504",
-                "ZAS 604",
-                "ZAS 704",
-                "ZAS 404"
-            ]
-        },
-        "ZMUE": {
-            "__class__": "Set",
-            "data": [
-                "ZMUE 304"
-            ]
-        }
+  "_aid": 465,
+  "_build": 5851,
+  "_name": "Limmattal",
+  "_region": "Zürich und Umgebung",
+  "_version": 3,
+  "default": false,
+  "elemente": [
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "DT": {
-            "__class__": "Set",
-            "data": [
-                "DT 3",
-                "DT 5",
-                "DT 6",
-                "DT 4",
-                "DT 1",
-                "DT 2",
-                "DT 31"
-            ]
-        },
-        "GLZB": {
-            "__class__": "Set",
-            "data": [
-                "GLZB"
-            ]
-        },
-        "KLW": {
-            "__class__": "Set",
-            "data": [
-                "KLW 6",
-                "KLW 7",
-                "KLW 8",
-                "KLW 3",
-                "KLW 5",
-                "KLW 4",
-                "KLW 2"
-            ]
-        },
-        "SCHL": {
-            "__class__": "Set",
-            "data": [
-                "SCHL 2",
-                "SCHL 5",
-                "SCHL 7",
-                "SCHL 6",
-                "SCHL 3",
-                "SCHL 4",
-                "SCHL 1"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 1",
+      "typ": "Gl"
     },
-    "hauptstrecke": "ZAS-MELH",
-    "sektoren": {},
-    "strecken": {
-        "ZAS-MELH": [
-            "ZAS",
-            "SCHL",
-            "GLZB",
-            "DT",
-            "RBL",
-            "KLW",
-            "MELH"
-        ],
-        "ZAS-NHOF": [
-            "ZAS",
-            "SCHL",
-            "GLZB",
-            "DT",
-            "RBL",
-            "KLW",
-            "NHOF"
-        ]
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 1",
+      "typ": "Bs"
     },
-    "streckenmarkierung": [],
-    "zugschema": "schweiz"
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DT 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 31",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 31",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DT 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DT 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DT 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "GLZB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "GLZB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GLZB",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GLZB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GLZB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GLZB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GLZB",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "KLW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "KLW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "KLW 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KLW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Kieswerk",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Kieswerk",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Kieswerk",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MELH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MELH 321",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MELH",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MELH 421",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MELH",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "NHOF",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NHOF 611",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NHOF",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "NHOF 711",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "NHOF",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RBL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RBL 110",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RBL",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RBL 208",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RBL",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RBL 210",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RBL",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RBL 308",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RBL",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RBL 309",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RBL",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RBL 310",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RBL",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SCHL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SCHL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCHL 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCHL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Würenlos",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Würenlos",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Würenlos",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ZAS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZAS 404",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZAS",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZAS 504",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZAS",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZAS 604",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZAS",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZAS 704",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZAS",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ZMUE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZMUE 304",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZMUE",
+      "typ": "Agl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "ZAS-MELH",
+      "ordnung": 1,
+      "stationen": [
+        "Anst ZAS",
+        "Bf SCHL",
+        "Bf GLZB",
+        "Bf DT",
+        "Anst RBL",
+        "Bf KLW",
+        "Anst MELH"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "ZAS-NHOF",
+      "ordnung": 2,
+      "stationen": [
+        "Anst ZAS",
+        "Bf SCHL",
+        "Bf GLZB",
+        "Bf DT",
+        "Anst RBL",
+        "Bf KLW",
+        "Anst NHOF"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "ZAS-Würenlos",
+      "ordnung": 123,
+      "stationen": [
+        "Anst ZAS",
+        "Bf SCHL",
+        "Anst RBL",
+        "Bf KLW",
+        "Anst Würenlos"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "schweiz"
 }

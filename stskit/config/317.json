@@ -1,169 +1,1186 @@
 {
-    "_aid": 317,
-    "_build": 5847,
-    "_name": "Langenthal",
-    "_region": "Bern - L\u00f6tschberg",
-    "_version": 2,
-    "zugschema": "schweiz",
-    "anschlussgruppen": {
-        "GB": {
-            "__class__": "Set",
-            "data": [
-                "GB West"
-            ]
-        },
-        "INKV": {
-            "__class__": "Set",
-            "data": [
-                "INKV"
-            ]
-        },
-        "Industrie": {
-            "__class__": "Set",
-            "data": [
-                "Industrie"
-            ]
-        },
-        "Langenthal S\u00fcd": {
-            "__class__": "Set",
-            "data": [
-                "Langenthal S\u00fcd"
-            ]
-        },
-        "MATA": {
-            "__class__": "Set",
-            "data": [
-                "MATA 530",
-                "MATA 630"
-            ]
-        },
-        "ROG": {
-            "__class__": "Set",
-            "data": [
-                "ROG 455",
-                "ROG 355"
-            ]
-        },
-        "RTR": {
-            "__class__": "Set",
-            "data": [
-                "RTR 860",
-                "RTR 760"
-            ]
-        },
-        "WY": {
-            "__class__": "Set",
-            "data": [
-                "WY 475",
-                "WY 375"
-            ]
-        },
-        "asm": {
-            "__class__": "Set",
-            "data": [
-                "asm"
-            ]
-        }
+  "_aid": 317,
+  "_build": 5851,
+  "_name": "Oberaargau",
+  "_region": "Bern - Lötschberg",
+  "_version": 3,
+  "default": true,
+  "elemente": [
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Avesco",
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "GB": {
-            "__class__": "Set",
-            "data": [
-                "J5",
-                "P4",
-                "K4",
-                "K6",
-                "J6",
-                "K5"
-            ]
-        },
-        "HB": {
-            "__class__": "Set",
-            "data": [
-                "HB1",
-                "HB2",
-                "HB3",
-                "HB4",
-                "HB5"
-            ]
-        },
-        "LTH": {
-            "__class__": "Set",
-            "data": [
-                "LTH1",
-                "LTH2",
-                "LTH3",
-                "LTH4",
-                "LTH5",
-                "LTH11",
-                "LTH12",
-                "LTH13",
-                "LTH14"
-            ]
-        },
-        "LTHL": {
-            "__class__": "Set",
-            "data": [
-                "LTHL"
-            ]
-        },
-        "OENT": {
-            "__class__": "Set",
-            "data": [
-                "OENT"
-            ]
-        },
-        "RTW": {
-            "__class__": "Set",
-            "data": [
-                "RTW1",
-                "RTW2",
-                "RTW3"
-            ]
-        },
-        "WANZ": {
-            "__class__": "Set",
-            "data": [
-                "WANZ535",
-                "WANZ635",
-                "WANZ770"
-            ]
-        }
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Avesco",
+      "sichtbar": true,
+      "stamm": "Avesco",
+      "typ": "Agl"
     },
-    "hauptstrecke": "WY-ROG",
-    "sektoren": {},
-    "strecken": {
-        "INKV-RTR": [
-            "INKV",
-            "WANZ",
-            "LTHL",
-            "RTR"
-        ],
-        "MATA-RTR": [
-            "MATA",
-            "OENT",
-            "WANZ",
-            "LTHL",
-            "RTR"
-        ],
-        "WY-ROG": [
-            "WY",
-            "RTW",
-            "HB",
-            "GB",
-            "LTH",
-            "ROG"
-        ],
-        "WY/OENT-LTHL/ROG": [
-            "WY",
-            "OENT",
-            "RTW",
-            "HB",
-            "GB",
-            "LTH",
-            "LTHL",
-            "ROG"
-        ]
+    {
+      "auto": true,
+      "flags": "",
+      "name": "GB West",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GB West",
+      "sichtbar": true,
+      "stamm": "GB West",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "HB",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HB",
+      "sichtbar": true,
+      "stamm": "HB",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "HB",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "HB1",
+      "sichtbar": true,
+      "stamm": "HB",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB1",
+      "sichtbar": true,
+      "stamm": "HB1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB1",
+      "sichtbar": true,
+      "stamm": "HB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB2",
+      "sichtbar": true,
+      "stamm": "HB2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB2",
+      "sichtbar": true,
+      "stamm": "HB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB3",
+      "sichtbar": true,
+      "stamm": "HB3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB3",
+      "sichtbar": true,
+      "stamm": "HB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB4",
+      "sichtbar": true,
+      "stamm": "HB4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB4",
+      "sichtbar": true,
+      "stamm": "HB",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB43",
+      "sichtbar": true,
+      "stamm": "HB",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB44",
+      "sichtbar": true,
+      "stamm": "HB1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB44",
+      "sichtbar": true,
+      "stamm": "HB44",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB5",
+      "sichtbar": true,
+      "stamm": "HB5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HB5",
+      "sichtbar": true,
+      "stamm": "HB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "INKV",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "INKV 771",
+      "sichtbar": true,
+      "stamm": "INKV",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "INKV 871",
+      "sichtbar": true,
+      "stamm": "INKV",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LTG",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG262",
+      "sichtbar": true,
+      "stamm": "LTG262",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG262",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LTG263",
+      "sichtbar": true,
+      "stamm": "LTG",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG263",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG263",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG525",
+      "sichtbar": true,
+      "stamm": "LTG525",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG525",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG526",
+      "sichtbar": true,
+      "stamm": "LTG526",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG526",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG534",
+      "sichtbar": true,
+      "stamm": "LTG534",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG534",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG535",
+      "sichtbar": true,
+      "stamm": "LTG535",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG535",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG536",
+      "sichtbar": true,
+      "stamm": "LTG536",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG536",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG794",
+      "sichtbar": true,
+      "stamm": "LTG794",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG794",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG796",
+      "sichtbar": true,
+      "stamm": "LTG796",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTG796",
+      "sichtbar": true,
+      "stamm": "LTG263",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LTH",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LTH",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH1",
+      "sichtbar": true,
+      "stamm": "LTH1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH1",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH11",
+      "sichtbar": true,
+      "stamm": "LTH11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH11",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH13",
+      "sichtbar": true,
+      "stamm": "LTH13",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH13",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH14",
+      "sichtbar": true,
+      "stamm": "LTH14",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH14",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH2",
+      "sichtbar": true,
+      "stamm": "LTH2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH2",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH3",
+      "sichtbar": true,
+      "stamm": "LTH3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH3",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH4",
+      "sichtbar": true,
+      "stamm": "LTH4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH4",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH4kurz",
+      "sichtbar": true,
+      "stamm": "LTH4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LTH91",
+      "sichtbar": true,
+      "stamm": "LTH",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH91",
+      "sichtbar": true,
+      "stamm": "LTH91",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTH91",
+      "sichtbar": true,
+      "stamm": "LTH91",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LTHL",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LTHL",
+      "sichtbar": true,
+      "stamm": "LTHL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTHL",
+      "sichtbar": true,
+      "stamm": "LTHL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LTHL",
+      "sichtbar": true,
+      "stamm": "LTHL",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Langenthal Süd",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Langenthal Süd",
+      "sichtbar": true,
+      "stamm": "Langenthal Süd",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MATA",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MATA 530",
+      "sichtbar": true,
+      "stamm": "MATA",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MATA 630",
+      "sichtbar": true,
+      "stamm": "MATA",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MGT",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MGT1",
+      "sichtbar": true,
+      "stamm": "MGT1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MGT1",
+      "sichtbar": true,
+      "stamm": "MGT3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MGT1G",
+      "sichtbar": true,
+      "stamm": "MGT1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MGT2",
+      "sichtbar": true,
+      "stamm": "MGT2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MGT2",
+      "sichtbar": true,
+      "stamm": "MGT3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MGT2G",
+      "sichtbar": true,
+      "stamm": "MGT2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MGT3",
+      "sichtbar": true,
+      "stamm": "MGT",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MGT3",
+      "sichtbar": true,
+      "stamm": "MGT3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MGT3",
+      "sichtbar": true,
+      "stamm": "MGT3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "OENT",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "OENT",
+      "sichtbar": true,
+      "stamm": "OENT",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OENT",
+      "sichtbar": true,
+      "stamm": "OENT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OENT",
+      "sichtbar": true,
+      "stamm": "OENT",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ROG",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ROG3",
+      "sichtbar": true,
+      "stamm": "ROG4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ROG3",
+      "sichtbar": true,
+      "stamm": "ROG3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ROG4",
+      "sichtbar": true,
+      "stamm": "ROG",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ROG4",
+      "sichtbar": true,
+      "stamm": "ROG4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ROG4",
+      "sichtbar": true,
+      "stamm": "ROG4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RTR",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTR 350",
+      "sichtbar": true,
+      "stamm": "RTR",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTR 450",
+      "sichtbar": true,
+      "stamm": "RTR",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTR 760",
+      "sichtbar": true,
+      "stamm": "RTR",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTR 860",
+      "sichtbar": true,
+      "stamm": "RTR",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "RTW",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTW1",
+      "sichtbar": true,
+      "stamm": "RTW1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTW1",
+      "sichtbar": true,
+      "stamm": "RTW2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "RTW2",
+      "sichtbar": true,
+      "stamm": "RTW",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTW2",
+      "sichtbar": true,
+      "stamm": "RTW2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTW2",
+      "sichtbar": true,
+      "stamm": "RTW2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTW3",
+      "sichtbar": true,
+      "stamm": "RTW3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RTW3",
+      "sichtbar": true,
+      "stamm": "RTW2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "WANZ",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "WANZ535",
+      "sichtbar": true,
+      "stamm": "WANZ",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "WANZ535",
+      "sichtbar": true,
+      "stamm": "WANZ535",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "WANZ535",
+      "sichtbar": true,
+      "stamm": "WANZ535",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "WANZ635",
+      "sichtbar": true,
+      "stamm": "WANZ",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "WANZ635",
+      "sichtbar": true,
+      "stamm": "WANZ635",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "WANZ635",
+      "sichtbar": true,
+      "stamm": "WANZ635",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "WANZ770",
+      "sichtbar": true,
+      "stamm": "WANZ",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "WANZ770",
+      "sichtbar": true,
+      "stamm": "WANZ770",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "WANZ770",
+      "sichtbar": true,
+      "stamm": "WANZ770",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "WY",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "WY 375",
+      "sichtbar": true,
+      "stamm": "WY",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "WY 475",
+      "sichtbar": true,
+      "stamm": "WY",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "asm",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "asm",
+      "sichtbar": true,
+      "stamm": "asm",
+      "typ": "Agl"
     }
+  ],
+  "strecken": [
+    {
+      "auto": true,
+      "name": "INKV-MATA",
+      "ordnung": 101,
+      "stationen": [
+        "Anst INKV",
+        "Bf WANZ",
+        "Bf OENT",
+        "Anst MATA"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "INKV-RTR",
+      "ordnung": 102,
+      "stationen": [
+        "Anst INKV",
+        "Bf WANZ",
+        "Bf LTHL",
+        "Anst RTR"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Langenthal Süd-ROG",
+      "ordnung": 102,
+      "stationen": [
+        "Anst Langenthal Süd",
+        "Bf LTH"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Langenthal Süd-WY",
+      "ordnung": 107,
+      "stationen": [
+        "Anst Langenthal Süd",
+        "Bf LTH",
+        "Bf HB",
+        "Bf RTW",
+        "Anst WY"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "MATA-INKV",
+      "ordnung": 108,
+      "stationen": [
+        "Anst MATA",
+        "Bf OENT",
+        "Bf WANZ",
+        "Anst INKV"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "MATA-RTR",
+      "ordnung": 110,
+      "stationen": [
+        "Anst MATA",
+        "Bf OENT",
+        "Bf WANZ",
+        "Bf LTHL",
+        "Anst RTR"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "ROG-Langenthal Süd",
+      "ordnung": 106,
+      "stationen": [
+        "Bf LTH",
+        "Anst Langenthal Süd"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "ROG-WY",
+      "ordnung": 107,
+      "stationen": [
+        "Bf LTH",
+        "Bf HB",
+        "Bf RTW",
+        "Anst WY"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "RTR-INKV",
+      "ordnung": 112,
+      "stationen": [
+        "Anst RTR",
+        "Bf LTHL",
+        "Bf WANZ",
+        "Anst INKV"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "RTR-MATA",
+      "ordnung": 114,
+      "stationen": [
+        "Anst RTR",
+        "Bf LTHL",
+        "Bf WANZ",
+        "Bf OENT",
+        "Anst MATA"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "WY-Langenthal Süd",
+      "ordnung": 117,
+      "stationen": [
+        "Anst WY",
+        "Bf RTW",
+        "Bf HB",
+        "Bf LTH",
+        "Anst Langenthal Süd"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "WY-ROG",
+      "ordnung": 111,
+      "stationen": [
+        "Anst WY",
+        "Bf RTW",
+        "Bf HB",
+        "Bf LTH"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "schweiz"
 }

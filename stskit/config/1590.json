@@ -1,1820 +1,1825 @@
 {
+  "_aid": 1590,
+  "_build": 5851,
+  "_name": "Chiasso 2025",
+  "_region": "Tessin",
+  "_version": 3,
   "default": true,
   "elemente": [
     {
+      "auto": true,
+      "flags": "",
       "name": "BAL",
-      "typ": "Bf",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Bf"
     },
     {
-      "name": "CAP",
-      "typ": "Bf",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CHI",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CHIE",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CHSU",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "MAR",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "MEN",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "MOSM",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "STAF",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "STAO",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "VAM",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
+      "flags": "",
       "name": "BAL1",
-      "typ": "Bft",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "BAL"
+      "stamm": "BAL",
+      "typ": "Bft"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
       "name": "BAL1",
-      "typ": "Bs",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "BAL1",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "BASM701",
-      "typ": "Bs",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "BAL1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "BAL1",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
       "name": "BAL2",
-      "typ": "Bs",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "BAL1",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "BAL3",
-      "typ": "Bs",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "BAL1",
-      "gleise": 1
-    },
-    {
-      "name": "BAL1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "BAL1",
-      "gleise": 1
-    },
-    {
-      "name": "BASM701",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "BASM701",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "BAL2",
-      "typ": "Gl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "BAL2",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
       "name": "BAL3",
-      "typ": "Gl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "BAL1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
       "flags": "",
+      "gleise": 1,
+      "name": "BAL3",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "BAL3",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "CAP3",
-      "typ": "Bft",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAP"
-    },
-    {
-      "name": "CAP3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAP3",
-      "gleise": 1
-    },
-    {
-      "name": "CAP2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAP3",
-      "gleise": 1
-    },
-    {
-      "name": "CAP1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAP3",
-      "gleise": 1
-    },
-    {
-      "name": "CAP3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAP3",
-      "gleise": 1
-    },
-    {
-      "name": "CAP2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAP2",
-      "gleise": 1
-    },
-    {
-      "name": "CAP1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CAP1",
-      "gleise": 1
-    },
-    {
-      "name": "CHI7",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI23",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI28",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI29",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI112",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI131",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI212",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI223",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI964",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI996",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI"
-    },
-    {
-      "name": "CHI4",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI6",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI266",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI7",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI22",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI21",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI8",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI9",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI11",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI5",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI254",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI4H",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI4",
-      "gleise": 1
-    },
-    {
-      "name": "CHI4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI4",
-      "gleise": 1
-    },
-    {
-      "name": "CHI6H",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI6",
-      "gleise": 1
-    },
-    {
-      "name": "CHI6kurz",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI6",
-      "gleise": 1
-    },
-    {
-      "name": "CHI6",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI6",
-      "gleise": 1
-    },
-    {
-      "name": "CHI266",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI266",
-      "gleise": 1
-    },
-    {
-      "name": "CHI7",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI7",
-      "gleise": 1
-    },
-    {
-      "name": "CHI1H",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI1",
-      "gleise": 1
-    },
-    {
-      "name": "CHI1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI1",
-      "gleise": 1
-    },
-    {
-      "name": "CHI3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI3",
-      "gleise": 1
-    },
-    {
-      "name": "CHI22",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI22",
-      "gleise": 1
-    },
-    {
-      "name": "CHI21",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI21",
-      "gleise": 1
-    },
-    {
-      "name": "CHI8",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI8",
-      "gleise": 1
-    },
-    {
-      "name": "CHI9",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI9",
-      "gleise": 1
-    },
-    {
-      "name": "CHI11",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI11",
-      "gleise": 1
-    },
-    {
-      "name": "CHI5",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI5",
-      "gleise": 1
-    },
-    {
-      "name": "CHI254",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI254",
-      "gleise": 1
-    },
-    {
-      "name": "CHI2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI2",
-      "gleise": 1
-    },
-    {
-      "name": "CHI23",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI23",
-      "gleise": 1
-    },
-    {
-      "name": "CHI23-25",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI23",
-      "gleise": 1
-    },
-    {
-      "name": "CHI23-30",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI23",
-      "gleise": 1
-    },
-    {
-      "name": "CHI28",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI28",
-      "gleise": 1
-    },
-    {
-      "name": "CHI28",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI28",
-      "gleise": 1
-    },
-    {
-      "name": "CHI29",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI29",
-      "gleise": 1
-    },
-    {
-      "name": "CHI29-34",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI29",
-      "gleise": 1
-    },
-    {
-      "name": "CHI112",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI112",
-      "gleise": 1
-    },
-    {
-      "name": "CHI112",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI112",
-      "gleise": 1
-    },
-    {
-      "name": "CHI131",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI131",
-      "gleise": 1
-    },
-    {
-      "name": "CHI131",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI131",
-      "gleise": 1
-    },
-    {
-      "name": "CHI212",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI212",
-      "gleise": 1
-    },
-    {
-      "name": "CHI211",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI212",
-      "gleise": 1
-    },
-    {
-      "name": "CHI212",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI212",
-      "gleise": 1
-    },
-    {
-      "name": "CHI211",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI211",
-      "gleise": 1
-    },
-    {
-      "name": "CHI223",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI223",
-      "gleise": 1
-    },
-    {
-      "name": "CHI224",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI223",
-      "gleise": 1
-    },
-    {
-      "name": "CHI223",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI223",
-      "gleise": 1
-    },
-    {
-      "name": "CHI224",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI224",
-      "gleise": 1
-    },
-    {
-      "name": "CHI964",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI964",
-      "gleise": 1
-    },
-    {
-      "name": "CHI965",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI964",
-      "gleise": 1
-    },
-    {
-      "name": "CHI964",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI964",
-      "gleise": 1
-    },
-    {
-      "name": "CHI965",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI965",
-      "gleise": 1
-    },
-    {
-      "name": "CHI996",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI996",
-      "gleise": 1
-    },
-    {
-      "name": "CHI992",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI996",
-      "gleise": 1
-    },
-    {
-      "name": "CHI996",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI996",
-      "gleise": 1
-    },
-    {
-      "name": "CHI992",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI992",
-      "gleise": 1
-    },
-    {
-      "name": "CHIE",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHIE"
-    },
-    {
-      "name": "CHIE",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHIE",
-      "gleise": 1
-    },
-    {
-      "name": "CHIE",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHIE",
-      "gleise": 1
-    },
-    {
-      "name": "CHSU",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHSU"
-    },
-    {
-      "name": "CHSU",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHSU",
-      "gleise": 1
-    },
-    {
-      "name": "CHSU",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CHSU",
-      "gleise": 1
-    },
-    {
-      "name": "MAR4",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR"
-    },
-    {
-      "name": "MAR4",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR4",
-      "gleise": 1
-    },
-    {
-      "name": "MAR2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR4",
-      "gleise": 1
-    },
-    {
-      "name": "MAR3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR4",
-      "gleise": 1
-    },
-    {
-      "name": "MAR4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR4",
-      "gleise": 1
-    },
-    {
-      "name": "MAR4G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR4",
-      "gleise": 1
-    },
-    {
-      "name": "MAR2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR2",
-      "gleise": 1
-    },
-    {
-      "name": "MAR2G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR2",
-      "gleise": 1
-    },
-    {
-      "name": "MAR3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR3",
-      "gleise": 1
-    },
-    {
-      "name": "MAR3G",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MAR3",
-      "gleise": 1
-    },
-    {
-      "name": "MEN2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN"
-    },
-    {
-      "name": "MEN31",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN"
-    },
-    {
-      "name": "MEN66",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN"
-    },
-    {
-      "name": "MEN5",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN2",
-      "gleise": 1
-    },
-    {
-      "name": "MEN2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN2",
-      "gleise": 1
-    },
-    {
-      "name": "MEN1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN2",
-      "gleise": 1
-    },
-    {
-      "name": "MEN3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN2",
-      "gleise": 1
-    },
-    {
-      "name": "MEN4",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN2",
-      "gleise": 1
-    },
-    {
-      "name": "MEN6",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN2",
-      "gleise": 1
-    },
-    {
-      "name": "MEN5AB",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN5",
-      "gleise": 1
-    },
-    {
-      "name": "MEN5",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN5",
-      "gleise": 1
-    },
-    {
-      "name": "MEN5CD",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN5",
-      "gleise": 1
-    },
-    {
-      "name": "MEN2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN2",
-      "gleise": 1
-    },
-    {
-      "name": "MEN2AB",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN2",
-      "gleise": 1
-    },
-    {
-      "name": "MEN1AB",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN1",
-      "gleise": 1
-    },
-    {
-      "name": "MEN1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN1",
-      "gleise": 1
-    },
-    {
-      "name": "MEN3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN3",
-      "gleise": 1
-    },
-    {
-      "name": "MEN3AB",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN3",
-      "gleise": 1
-    },
-    {
-      "name": "MEN4AB",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN4",
-      "gleise": 1
-    },
-    {
-      "name": "MEN4CD",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN4",
-      "gleise": 1
-    },
-    {
-      "name": "MEN4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN4",
-      "gleise": 1
-    },
-    {
-      "name": "MEN6",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN6",
-      "gleise": 1
-    },
-    {
-      "name": "MEN31",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN31",
-      "gleise": 1
-    },
-    {
-      "name": "MEN31",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN31",
-      "gleise": 1
-    },
-    {
-      "name": "MEN66",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN66",
-      "gleise": 1
-    },
-    {
-      "name": "MEN66",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN66",
-      "gleise": 1
-    },
-    {
-      "name": "MOSM",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MOSM"
-    },
-    {
-      "name": "MOSM",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MOSM",
-      "gleise": 1
-    },
-    {
-      "name": "MOSM",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MOSM",
-      "gleise": 1
-    },
-    {
-      "name": "STAF1",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAF"
-    },
-    {
-      "name": "STAF1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAF1",
-      "gleise": 1
-    },
-    {
-      "name": "STAF2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAF1",
-      "gleise": 1
-    },
-    {
-      "name": "STAF1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAF1",
-      "gleise": 1
-    },
-    {
-      "name": "STAF2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAF2",
-      "gleise": 1
-    },
-    {
-      "name": "STAO2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAO"
-    },
-    {
-      "name": "STAO2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAO2",
-      "gleise": 1
-    },
-    {
-      "name": "STAO3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAO2",
-      "gleise": 1
-    },
-    {
-      "name": "STAO1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAO2",
-      "gleise": 1
-    },
-    {
-      "name": "STAO2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "STAO2",
-      "gleise": 1
-    },
-    {
-      "name": "STAO3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "STAO3",
-      "gleise": 1
-    },
-    {
-      "name": "STAO1",
-      "typ": "Gl",
-      "auto": true,
+      "gleise": 1,
+      "name": "BASM701",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "STAO1",
-      "gleise": 1
+      "stamm": "BAL1",
+      "typ": "Bs"
     },
     {
-      "name": "VAM",
-      "typ": "Bft",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "VAM"
-    },
-    {
-      "name": "VAM",
-      "typ": "Bs",
-      "auto": true,
+      "gleise": 1,
+      "name": "BASM701",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "VAM",
-      "gleise": 1
+      "stamm": "BASM701",
+      "typ": "Gl"
     },
     {
-      "name": "VAM",
-      "typ": "Gl",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "VAM",
-      "gleise": 1
-    },
-    {
-      "name": "CHSU",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "MDE",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "CAGA",
-      "typ": "Anst",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Anst"
     },
     {
-      "name": "CHSM",
-      "typ": "Anst",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Traffico combinato",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CHOD",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "COSG",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Deposito FFS",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Deposito RFI",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Valmorea",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "MEN",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CHI29-34",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CHI23-25",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CHI23-30",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CHSU",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "CHSU",
-      "gleise": 1
-    },
-    {
-      "name": "MDE 191",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MDE",
-      "gleise": 1
-    },
-    {
-      "name": "MDE 291",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "MDE",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "CAGA 504",
-      "typ": "Agl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "CAGA",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
       "name": "CAGA 604",
-      "typ": "Agl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "CAGA",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "CHSM 707",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "name": "CAP",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "CHSM",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
-      "name": "Traffico combinato",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAP1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Traffico combinato",
-      "gleise": 1
+      "stamm": "CAP3",
+      "typ": "Bs"
     },
     {
-      "name": "CHOD 998",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAP1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "CHOD",
-      "gleise": 1
+      "stamm": "CAP1",
+      "typ": "Gl"
     },
     {
-      "name": "CHOD 999",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAP2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "CHOD",
-      "gleise": 1
+      "stamm": "CAP3",
+      "typ": "Bs"
     },
     {
-      "name": "COSG 402",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAP2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "COSG",
-      "gleise": 1
+      "stamm": "CAP2",
+      "typ": "Gl"
     },
     {
-      "name": "COSG 401",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "name": "CAP3",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "COSG",
-      "gleise": 1
+      "stamm": "CAP",
+      "typ": "Bft"
     },
     {
-      "name": "Deposito FFS",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAP3",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Deposito FFS",
-      "gleise": 1
+      "stamm": "CAP3",
+      "typ": "Bs"
     },
     {
-      "name": "Deposito RFI",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAP3",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Deposito RFI",
-      "gleise": 1
+      "stamm": "CAP3",
+      "typ": "Gl"
     },
     {
-      "name": "Valmorea",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "name": "CHI",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Valmorea",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
-      "name": "MEN6",
-      "typ": "Agl",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "MEN",
-      "gleise": 1
+      "stamm": "CHI7",
+      "typ": "Bs"
     },
     {
-      "name": "bin. 29-34",
-      "typ": "Agl",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI29-34",
-      "gleise": 1
+      "stamm": "CHI1",
+      "typ": "Gl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI11",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI112",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI112",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI112",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI112",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI112",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI131",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI131",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI131",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI131",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI131",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI1H",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI21",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI211",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI212",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI211",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI211",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI212",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI212",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI212",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI212",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI212",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI22",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI22",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI22",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI223",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI223",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI223",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI223",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI223",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI224",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI223",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI224",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI224",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI23",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI23",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI23",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
       "name": "CHI23-25",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "CHI23-25",
-      "gleise": 1
+      "stamm": "CHI23",
+      "typ": "Gl"
     },
     {
-      "name": "CHI23-30",
-      "typ": "Agl",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "CHI23-25",
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "CHI23-25",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI23-25",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI23-30",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI23",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI23-30",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI23-30",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "CHI23-30",
-      "gleise": 1
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI254",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI254",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI254",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI266",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI266",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI266",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI28",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI28",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI28",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI28",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI28",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI29",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI29",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI29",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI29-34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI29",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CHI29-34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI4H",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI6H",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI6kurz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI8",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI9",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI964",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI964",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI964",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI964",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI964",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI965",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI964",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI965",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI965",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI992",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI996",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI992",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI992",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHI996",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI996",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI996",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHI996",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI996",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHIE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHIE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHIE",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHIE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHIE",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHIE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHIE",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHOD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHOD 998",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHOD",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHOD 999",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHOD",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHSM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHSM 707",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHSM",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHSU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHSU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHSU",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHSU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHSU",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHSU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHSU",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "CHSU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CHSU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHSU",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "COSG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "COSG 401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "COSG",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "COSG 402",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "COSG",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Deposito FFS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Deposito FFS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Deposito FFS",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Deposito RFI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Deposito RFI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Deposito RFI",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MAR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MAR4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAR4G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAR4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MDE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MDE 191",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MDE",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MDE 291",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MDE",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MEN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MEN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN1AB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MEN2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN2AB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MEN31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN31",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN31",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN3AB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN4AB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN4CD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN5AB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN5CD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MEN66",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN66",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN66",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEN66",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEN66",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MOSM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MOSM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MOSM",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MOSM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MOSM",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MOSM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MOSM",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "STAF",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "STAF1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAF",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAF1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAF1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAF1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAF1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAF2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAF1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAF2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAF2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "STAO",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAO1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAO2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAO1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAO1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "STAO2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAO",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAO2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAO2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAO2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAO2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAO3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAO2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "STAO3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STAO3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Traffico combinato",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Traffico combinato",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Traffico combinato",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "VAM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "VAM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "VAM",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "VAM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "VAM",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "VAM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "VAM",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Valmorea",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Valmorea",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Valmorea",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "bin. 29-34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CHI29-34",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
+      "auto": true,
       "name": "MDE-CAGA",
       "ordnung": 154,
-      "auto": true,
       "stationen": [
         "Anst MDE",
         "Bf MAR",
@@ -1827,9 +1832,10 @@
       ]
     },
     {
+      "auto": true,
+      "haupt": true,
       "name": "MDE-COSG",
       "ordnung": 160,
-      "auto": true,
       "stationen": [
         "Anst MDE",
         "Bf MAR",
@@ -1843,10 +1849,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "schweiz",
-  "_aid": 1590,
-  "_build": 5851,
-  "_name": "Chiasso 2025",
-  "_region": "Tessin",
-  "_version": 3
+  "zugschema": "schweiz"
 }

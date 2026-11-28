@@ -1,360 +1,1818 @@
 {
-    "_aid": 1220,
-    "_build": 5851,
-    "_name": "Milano Centrale",
-    "_region": "Italien Nord",
-    "_version": 2,
-    "anschlussgruppen": {
-        "Abstellung": {
-            "__class__": "Set",
-            "data": [
-                "Abstellung 1",
-                "Abstellung 2",
-                "Abstellung 3",
-                "Abstellung 4",
-                "Abstellung 5",
-                "Abstellung 6"
-            ]
-        },
-        "BW Abstellung": {
-            "__class__": "Set",
-            "data": [
-                "BW Abstellung"
-            ]
-        },
-        "Bivio Greco": {
-            "__class__": "Set",
-            "data": [
-                "Bivio Greco"
-            ]
-        },
-        "Certosa": {
-            "__class__": "Set",
-            "data": [
-                "Certosa"
-            ]
-        },
-        "ES BW": {
-            "__class__": "Set",
-            "data": [
-                "ES BW"
-            ]
-        },
-        "Greco Pirelli lungo": {
-            "__class__": "Set",
-            "data": [
-                "Greco Pirelli lungo"
-            ]
-        },
-        "Greco Pirelli locale": {
-            "__class__": "Set",
-            "data": [
-                "Greco Pirelli locale"
-            ]
-        },
-        "Lambrate lungo": {
-            "__class__": "Set",
-            "data": [
-                "Lambrate lungo"
-            ]
-        },
-        "Lambrate locale": {
-            "__class__": "Set",
-            "data": [
-                "Lambrate locale"
-            ]
-        },
-        "Porta Garibaldi": {
-            "__class__": "Set",
-            "data": [
-                "Porta Garibaldi"
-            ]
-        }
+  "_aid": 1220,
+  "_build": 5851,
+  "_name": "Milano Centrale",
+  "_region": "Lombardia",
+  "_version": 3,
+  "default": true,
+  "elemente": [
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "Milano": {
-            "__class__": "Set",
-            "data": [
-                "5",
-                "9",
-                "16",
-                "7",
-                "11",
-                "20",
-                "1",
-                "3",
-                "22",
-                "21",
-                "8",
-                "15",
-                "23",
-                "10",
-                "2",
-                "6",
-                "14",
-                "24",
-                "4",
-                "13",
-                "12",
-                "17",
-                "18",
-                "19"
-            ]
-        },
-        "Milano 100": {
-            "__class__": "Set",
-            "data": [
-                "84",
-                "112a",
-                "115a",
-                "115b",
-                "113b",
-                "116a",
-                "119",
-                "75",
-                "135",
-                "116b",
-                "180",
-                "139b",
-                "140a",
-                "303",
-                "114b",
-                "112c",
-                "120",
-                "83",
-                "140b",
-                "113a",
-                "117b",
-                "138",
-                "76",
-                "117a",
-                "112b",
-                "80",
-                "82",
-                "118a",
-                "136",
-                "81",
-                "118b",
-                "137",
-                "139a",
-                "114a"
-            ]
-        },
-        "Milano 200": {
-            "__class__": "Set",
-            "data": [
-                "250",
-                "208b",
-                "221",
-                "206b",
-                "210a",
-                "231a",
-                "205a",
-                "205b",
-                "209b",
-                "209a",
-                "211c",
-                "230a",
-                "207a",
-                "233",
-                "229",
-                "52a",
-                "52b",
-                "207b",
-                "208a",
-                "51a",
-                "210b",
-                "232a",
-                "50b",
-                "251",
-                "211a",
-                "232b",
-                "252",
-                "51b",
-                "231b",
-                "50a",
-                "230b",
-                "211b",
-                "206a"
-            ]
-        },
-        "Milano 300": {
-            "__class__": "Set",
-            "data": [
-                "302"
-            ]
-        }
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Gl"
     },
-    "hauptstrecke": "Milano-Lambrate",
-    "sektoren": {
-        "112": {
-            "__class__": "Set",
-            "data": [
-                "112c",
-                "112a",
-                "112b"
-            ]
-        },
-        "113": {
-            "__class__": "Set",
-            "data": [
-                "113b",
-                "113a"
-            ]
-        },
-        "114": {
-            "__class__": "Set",
-            "data": [
-                "114a",
-                "114b"
-            ]
-        },
-        "115": {
-            "__class__": "Set",
-            "data": [
-                "115b",
-                "115a"
-            ]
-        },
-        "116": {
-            "__class__": "Set",
-            "data": [
-                "116b",
-                "116a"
-            ]
-        },
-        "117": {
-            "__class__": "Set",
-            "data": [
-                "117a",
-                "117b"
-            ]
-        },
-        "118": {
-            "__class__": "Set",
-            "data": [
-                "118b",
-                "118a"
-            ]
-        },
-        "139": {
-            "__class__": "Set",
-            "data": [
-                "139b",
-                "139a"
-            ]
-        },
-        "140": {
-            "__class__": "Set",
-            "data": [
-                "140a",
-                "140b"
-            ]
-        },
-        "205": {
-            "__class__": "Set",
-            "data": [
-                "205a",
-                "205b"
-            ]
-        },
-        "206": {
-            "__class__": "Set",
-            "data": [
-                "206a",
-                "206b"
-            ]
-        },
-        "207": {
-            "__class__": "Set",
-            "data": [
-                "207b",
-                "207a"
-            ]
-        },
-        "208": {
-            "__class__": "Set",
-            "data": [
-                "208a",
-                "208b"
-            ]
-        },
-        "209": {
-            "__class__": "Set",
-            "data": [
-                "209a",
-                "209b"
-            ]
-        },
-        "210": {
-            "__class__": "Set",
-            "data": [
-                "210b",
-                "210a"
-            ]
-        },
-        "211": {
-            "__class__": "Set",
-            "data": [
-                "211b",
-                "211c",
-                "211a"
-            ]
-        },
-        "230": {
-            "__class__": "Set",
-            "data": [
-                "230a",
-                "230b"
-            ]
-        },
-        "231": {
-            "__class__": "Set",
-            "data": [
-                "231a",
-                "231b"
-            ]
-        },
-        "232": {
-            "__class__": "Set",
-            "data": [
-                "232b",
-                "232a"
-            ]
-        },
-        "50": {
-            "__class__": "Set",
-            "data": [
-                "50b",
-                "50a"
-            ]
-        },
-        "51": {
-            "__class__": "Set",
-            "data": [
-                "51b",
-                "51a"
-            ]
-        },
-        "52": {
-            "__class__": "Set",
-            "data": [
-                "52a",
-                "52b"
-            ]
-        }
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "10",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
     },
-    "strecken": {
-        "Milano-Greco Pirelli": [
-            "Milano",
-            "Greco Pirelli lungo"
-        ],
-        "Milano-Lambrate": [
-            "Milano",
-            "Lambrate lungo"
-        ]
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "10",
+      "sichtbar": true,
+      "stamm": "10",
+      "typ": "Gl"
     },
-    "streckenmarkierung": [],
-    "zugschema": "italien"
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "110",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "110",
+      "sichtbar": true,
+      "stamm": "110",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "111",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "111",
+      "sichtbar": true,
+      "stamm": "111",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "120",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "120",
+      "sichtbar": true,
+      "stamm": "120",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "13",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "13",
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "14",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "14",
+      "sichtbar": true,
+      "stamm": "14",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "15",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "15",
+      "sichtbar": true,
+      "stamm": "15",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "16",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "16",
+      "sichtbar": true,
+      "stamm": "16",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "17",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "17",
+      "sichtbar": true,
+      "stamm": "17",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "18",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "18",
+      "sichtbar": true,
+      "stamm": "18",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "19",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "19",
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "1D",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "20",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "20",
+      "sichtbar": true,
+      "stamm": "20",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "21",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "21",
+      "sichtbar": true,
+      "stamm": "21",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "22",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "22",
+      "sichtbar": true,
+      "stamm": "22",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "23",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "23",
+      "sichtbar": true,
+      "stamm": "23",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "24",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "24",
+      "sichtbar": true,
+      "stamm": "24",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "2D",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "4D",
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "5",
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "50",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "50",
+      "sichtbar": true,
+      "stamm": "50",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "50a",
+      "sichtbar": true,
+      "stamm": "50",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "50b",
+      "sichtbar": true,
+      "stamm": "50",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "51",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "51",
+      "sichtbar": true,
+      "stamm": "51",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "51a",
+      "sichtbar": true,
+      "stamm": "51",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "51b",
+      "sichtbar": true,
+      "stamm": "51",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "52",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "52",
+      "sichtbar": true,
+      "stamm": "52",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "52a",
+      "sichtbar": true,
+      "stamm": "52",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "52b",
+      "sichtbar": true,
+      "stamm": "52",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "53",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "53",
+      "sichtbar": true,
+      "stamm": "53",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "53a",
+      "sichtbar": true,
+      "stamm": "53",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "53b",
+      "sichtbar": true,
+      "stamm": "53",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "54",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "54",
+      "sichtbar": true,
+      "stamm": "54",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "54a",
+      "sichtbar": true,
+      "stamm": "54",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "54b",
+      "sichtbar": true,
+      "stamm": "54",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "55",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "55",
+      "sichtbar": true,
+      "stamm": "55",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "55a",
+      "sichtbar": true,
+      "stamm": "55",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "55b",
+      "sichtbar": true,
+      "stamm": "55",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "56",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "56",
+      "sichtbar": true,
+      "stamm": "56",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "56a",
+      "sichtbar": true,
+      "stamm": "56",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "56b",
+      "sichtbar": true,
+      "stamm": "56",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "57",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "57",
+      "sichtbar": true,
+      "stamm": "57",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "57a",
+      "sichtbar": true,
+      "stamm": "57",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "57b",
+      "sichtbar": true,
+      "stamm": "57",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "58",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "58",
+      "sichtbar": true,
+      "stamm": "58",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "58a",
+      "sichtbar": true,
+      "stamm": "58",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "58b",
+      "sichtbar": true,
+      "stamm": "58",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "59",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "59",
+      "sichtbar": true,
+      "stamm": "59",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "5D",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "sichtbar": true,
+      "stamm": "6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "60",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "60",
+      "sichtbar": true,
+      "stamm": "60",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "61",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "61",
+      "sichtbar": true,
+      "stamm": "61",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "65",
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "65",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "65",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "66",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "66",
+      "sichtbar": true,
+      "stamm": "66",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "67",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "67",
+      "sichtbar": true,
+      "stamm": "67",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "68",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "68",
+      "sichtbar": true,
+      "stamm": "68",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "69",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "69",
+      "sichtbar": true,
+      "stamm": "69",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "6F",
+      "sichtbar": true,
+      "stamm": "6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "70",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "70",
+      "sichtbar": true,
+      "stamm": "70",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "71",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "71",
+      "sichtbar": true,
+      "stamm": "71",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7F",
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "80",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "80",
+      "sichtbar": true,
+      "stamm": "80",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "81",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "81",
+      "sichtbar": true,
+      "stamm": "81",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "82",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "82",
+      "sichtbar": true,
+      "stamm": "82",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "83",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "83",
+      "sichtbar": true,
+      "stamm": "83",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "84",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "84",
+      "sichtbar": true,
+      "stamm": "84",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "85",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "85",
+      "sichtbar": true,
+      "stamm": "85",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "86",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "86",
+      "sichtbar": true,
+      "stamm": "86",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "87",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "87",
+      "sichtbar": true,
+      "stamm": "87",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "8F",
+      "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "90",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "90",
+      "sichtbar": true,
+      "stamm": "90",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "91",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "91",
+      "sichtbar": true,
+      "stamm": "91",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "92",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "92",
+      "sichtbar": true,
+      "stamm": "92",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "93",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "93",
+      "sichtbar": true,
+      "stamm": "93",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "94",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "94",
+      "sichtbar": true,
+      "stamm": "94",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "96",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "96",
+      "sichtbar": true,
+      "stamm": "96",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "97",
+      "sichtbar": true,
+      "stamm": "65",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "97",
+      "sichtbar": true,
+      "stamm": "97",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9F",
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Certosa",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Certosa 2",
+      "sichtbar": true,
+      "stamm": "Certosa",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Greco Pirelli",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Greco Pirelli 3",
+      "sichtbar": true,
+      "stamm": "Greco Pirelli",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Greco Pirelli 4",
+      "sichtbar": true,
+      "stamm": "Greco Pirelli",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hbf",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "IMC Martesana",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "IMC Martesana",
+      "sichtbar": true,
+      "stamm": "IMC Martesana",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "IMC Martesana",
+      "sichtbar": true,
+      "stamm": "IMC Martesana",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "IMC Martesana",
+      "sichtbar": true,
+      "stamm": "IMC Martesana",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "IMC Martesana",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "IMC Martesana 1",
+      "sichtbar": true,
+      "stamm": "IMC Martesana",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "IMC Martesana 2",
+      "sichtbar": true,
+      "stamm": "IMC Martesana",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "IMC Martesana 3",
+      "sichtbar": true,
+      "stamm": "IMC Martesana",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lambrate 1",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Lambrate 1",
+      "sichtbar": true,
+      "stamm": "Lambrate 1",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lambrate 5",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Lambrate 5",
+      "sichtbar": true,
+      "stamm": "Lambrate 5",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lambrate 6",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Lambrate 6",
+      "sichtbar": true,
+      "stamm": "Lambrate 6",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lambrate 7",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Lambrate 7",
+      "sichtbar": true,
+      "stamm": "Lambrate 7",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Parco",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Parco",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Parco 1",
+      "sichtbar": true,
+      "stamm": "Parco",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 1",
+      "sichtbar": true,
+      "stamm": "Parco 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 1-4",
+      "sichtbar": true,
+      "stamm": "Parco 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 1-4",
+      "sichtbar": true,
+      "stamm": "Parco",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 10",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 10",
+      "sichtbar": true,
+      "stamm": "Parco 10",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 11",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 11",
+      "sichtbar": true,
+      "stamm": "Parco 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 12",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 12",
+      "sichtbar": true,
+      "stamm": "Parco 12",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 5",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 5",
+      "sichtbar": true,
+      "stamm": "Parco 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Parco 6",
+      "sichtbar": true,
+      "stamm": "Parco",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 6",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 6",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 7",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 7",
+      "sichtbar": true,
+      "stamm": "Parco 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 8",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 8",
+      "sichtbar": true,
+      "stamm": "Parco 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 9",
+      "sichtbar": true,
+      "stamm": "Parco 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco 9",
+      "sichtbar": true,
+      "stamm": "Parco 9",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Squadra Rial",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Squadra Rial",
+      "sichtbar": true,
+      "stamm": "Squadra Rial",
+      "typ": "Agl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": true,
+      "name": "Certosa-Greco Pirelli",
+      "ordnung": 100,
+      "stationen": [
+        "Anst Certosa",
+        "Bf Hbf",
+        "Anst Greco Pirelli"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Certosa-IMC Martesana",
+      "ordnung": 101,
+      "stationen": [
+        "Anst Certosa",
+        "Bf Hbf",
+        "Anst IMC Martesana"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Greco Pirelli-Certosa",
+      "ordnung": 106,
+      "stationen": [
+        "Anst Greco Pirelli",
+        "Bf Hbf",
+        "Anst Certosa"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Greco Pirelli-IMC Martesana",
+      "ordnung": 107,
+      "stationen": [
+        "Anst Greco Pirelli",
+        "Bf Hbf",
+        "Anst IMC Martesana"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "IMC Martesana-Certosa",
+      "ordnung": 112,
+      "stationen": [
+        "Anst IMC Martesana",
+        "Bf Hbf",
+        "Anst Certosa"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "IMC Martesana-Greco Pirelli",
+      "ordnung": 113,
+      "stationen": [
+        "Anst IMC Martesana",
+        "Bf Hbf",
+        "Anst Greco Pirelli"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "italien"
 }

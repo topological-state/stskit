@@ -38,8 +38,8 @@
         "Gl. 130": {
             "__class__": "Set",
             "data": [
-                "Gl. 130",
-                "Gl. 131"
+                "Gl. 131",
+                "Gl. 130"
             ]
         },
         "Gl. 429": {
@@ -58,11 +58,11 @@
             "__class__": "Set",
             "data": [
                 "Gl. 601",
-                "Gl. 602",
-                "Gl. 603",
                 "Gl. 608",
+                "Gl. 611",
+                "Gl. 602",
                 "Gl. 609",
-                "Gl. 611"
+                "Gl. 603"
             ]
         },
         "Herrlingen": {
@@ -105,83 +105,83 @@
     },
     "anschlusslage": {},
     "bahnsteiggruppen": {
-        "Hbf": {
-            "__class__": "Set",
-            "data": [
-                "10",
-                "15",
-                "3N",
-                "1",
-                "70",
-                "123",
-                "6S",
-                "16",
-                "129",
-                "128",
-                "2",
-                "4",
-                "3",
-                "12",
-                "4S",
-                "21",
-                "9",
-                "410",
-                "611",
-                "610",
-                "406",
-                "34",
-                "18",
-                "11",
-                "14",
-                "1a",
-                "7",
-                "4N",
-                "6N",
-                "13",
-                "121",
-                "5a",
-                "3S",
-                "8",
-                "409",
-                "6",
-                "13.1",
-                "33",
-                "401",
-                "603",
-                "131",
-                "402",
-                "601",
-                "608",
-                "602",
-                "429",
-                "32",
-                "130",
-                "25",
-                "28",
-                "27",
-                "5b",
-                "29",
-                "W1",
-                "Wende"
-            ]
-        },
         "TBS": {
             "__class__": "Set",
             "data": [
+                "TBS 2",
                 "TBS 1",
                 "TBS 3",
-                "TBS 4",
-                "TBS 2"
+                "TBS 4"
             ]
         },
         "TWS": {
             "__class__": "Set",
             "data": [
-                "TWS",
-                "TWS 1",
-                "TWS 2",
                 "TWS 3",
-                "TWS 4"
+                "TWS 4",
+                "TWS 2",
+                "TWS 1",
+                "TWS"
+            ]
+        },
+        "Ulm": {
+            "__class__": "Set",
+            "data": [
+                "14",
+                "18",
+                "601",
+                "608",
+                "5a",
+                "429",
+                "28",
+                "123",
+                "409",
+                "9",
+                "29",
+                "131",
+                "21",
+                "406",
+                "410",
+                "25",
+                "W1",
+                "10",
+                "4N",
+                "610",
+                "128",
+                "6N",
+                "Wende",
+                "602",
+                "603",
+                "13",
+                "7",
+                "3",
+                "12",
+                "27",
+                "33",
+                "34",
+                "3S",
+                "6",
+                "5b",
+                "16",
+                "2",
+                "32",
+                "11",
+                "1a",
+                "401",
+                "13.1",
+                "8",
+                "611",
+                "4S",
+                "121",
+                "1",
+                "402",
+                "130",
+                "15",
+                "4",
+                "6S",
+                "3N",
+                "129",
+                "70"
             ]
         },
         "Ulm Nord": {
@@ -196,52 +196,39 @@
         "1": {
             "__class__": "Set",
             "data": [
-                "1a",
-                "1"
+                "1",
+                "1a"
             ]
         },
         "3": {
             "__class__": "Set",
             "data": [
-                "3N",
+                "3",
                 "3S",
-                "3"
+                "3N"
             ]
         },
         "4": {
             "__class__": "Set",
             "data": [
+                "4N",
                 "4",
-                "4S",
-                "4N"
+                "4S"
             ]
         },
         "6": {
             "__class__": "Set",
             "data": [
+                "6N",
                 "6S",
-                "6",
-                "6N"
+                "6"
             ]
         }
     },
     "strecken": {
-        "Neu-Ulm-Geislingen": [
-            "Neu-Ulm",
-            "Hbf",
-            "Ulm Nord",
-            "TBS",
-            "TWS",
-            "Geislingen"
-        ],
-        "Neu-Ulm-Herrlingen": [
-            "Neu-Ulm",
-            "Hbf",
-            "Herrlingen"
-        ],
         "Laupheim-Geislingen": [
             "Laupheim",
-            "Hbf",
+            "Ulm",
             "Ulm Nord",
             "TBS",
             "TWS",
@@ -249,13 +236,21 @@
         ],
         "Laupheim-Herrlingen": [
             "Laupheim",
-            "Hbf",
+            "Ulm",
             "Herrlingen"
         ],
-        "Laupheim-Thalfingen": [
-            "Laupheim",
-            "Hbf",
-            "Thalfingen"
+        "Neu-Ulm-Geislingen": [
+            "Neu-Ulm",
+            "Ulm",
+            "Ulm Nord",
+            "TBS",
+            "TWS",
+            "Geislingen"
+        ],
+        "Neu-Ulm-Herrlingen": [
+            "Neu-Ulm",
+            "Ulm",
+            "Herrlingen"
         ]
     },
     "streckenmarkierung": [],

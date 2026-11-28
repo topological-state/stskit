@@ -1,1179 +1,1173 @@
 {
+  "_aid": 568,
+  "_build": 5851,
+  "_name": "Venezia Santa Lucia",
+  "_region": "Triveneto",
+  "_version": 3,
   "default": true,
   "elemente": [
     {
-      "name": "A",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Einfahrt Mestre",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "P",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Porto Marghera",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "R",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "SL",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "2",
-      "gleise": 1
-    },
-    {
-      "name": "3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "7",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "7",
-      "gleise": 1
-    },
-    {
-      "name": "6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "6",
-      "gleise": 1
-    },
-    {
-      "name": "100",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "100",
-      "gleise": 1
-    },
-    {
-      "name": "8",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "8",
-      "gleise": 1
-    },
-    {
-      "name": "9",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "9",
-      "gleise": 1
-    },
-    {
-      "name": "5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "5",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "1",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "1",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "200",
-      "typ": "Gl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "200",
-      "gleise": 1
-    },
-    {
-      "name": "4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "4",
-      "gleise": 1
-    },
-    {
-      "name": "10",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "10",
-      "gleise": 1
-    },
-    {
-      "name": "13",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "11",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "11",
-      "gleise": 1
-    },
-    {
-      "name": "14",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "14",
-      "gleise": 1
-    },
-    {
-      "name": "15",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "15",
-      "gleise": 1
-    },
-    {
-      "name": "12",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "12",
-      "gleise": 1
-    },
-    {
-      "name": "23",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "23",
-      "gleise": 1
-    },
-    {
-      "name": "18",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "18",
-      "gleise": 1
-    },
-    {
-      "name": "22",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "22",
-      "gleise": 1
-    },
-    {
-      "name": "16",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "16",
-      "gleise": 1
-    },
-    {
-      "name": "17",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "17",
-      "gleise": 1
-    },
-    {
-      "name": "21",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "21",
-      "gleise": 1
-    },
-    {
-      "name": "19",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "19",
-      "gleise": 1
-    },
-    {
-      "name": "A5",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A"
-    },
-    {
-      "name": "A6",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A"
-    },
-    {
-      "name": "101",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A1",
-      "gleise": 1
-    },
-    {
-      "name": "201",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A1",
-      "gleise": 1
-    },
-    {
-      "name": "A1",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A1",
-      "gleise": 1
-    },
-    {
-      "name": "101",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "101",
-      "gleise": 1
-    },
-    {
-      "name": "201",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "201",
-      "gleise": 1
-    },
-    {
-      "name": "A1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A1",
-      "gleise": 1
-    },
-    {
-      "name": "300",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "300",
-      "gleise": 1
-    },
-    {
-      "name": "300",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "300",
-      "gleise": 1
-    },
-    {
-      "name": "A2",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A2",
-      "gleise": 1
-    },
-    {
-      "name": "A2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A2",
-      "gleise": 1
-    },
-    {
-      "name": "A5",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A5",
-      "gleise": 1
-    },
-    {
-      "name": "A3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A5",
-      "gleise": 1
-    },
-    {
-      "name": "R1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A5",
-      "gleise": 1
-    },
-    {
-      "name": "A4",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A5",
-      "gleise": 1
-    },
-    {
-      "name": "A5",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A5",
-      "gleise": 1
-    },
-    {
-      "name": "A3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A3",
-      "gleise": 1
-    },
-    {
-      "name": "R1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "R1",
-      "gleise": 1
-    },
-    {
-      "name": "A4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A4",
-      "gleise": 1
-    },
-    {
-      "name": "A6",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A6",
-      "gleise": 1
-    },
-    {
-      "name": "A6",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "A6",
-      "gleise": 1
-    },
-    {
-      "name": "Ausfahrt Mestre",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ausfahrt Mestre",
-      "gleise": 1
-    },
-    {
-      "name": "Ausfahrt Mestre",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ausfahrt Mestre",
-      "gleise": 1
-    },
-    {
-      "name": "Ausfahrt Mestre",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Einfahrt Mestre"
-    },
-    {
-      "name": "Einfahrt Mestre",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Einfahrt Mestre"
-    },
-    {
-      "name": "Einfahrt Mestre",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Einfahrt Mestre",
-      "gleise": 1
-    },
-    {
-      "name": "Einfahrt Mestre",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Einfahrt Mestre",
-      "gleise": 1
-    },
-    {
-      "name": "P1",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P"
-    },
-    {
-      "name": "P5",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P"
-    },
-    {
-      "name": "P1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P1",
-      "gleise": 1
-    },
-    {
-      "name": "P2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P1",
-      "gleise": 1
-    },
-    {
-      "name": "P3",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P1",
-      "gleise": 1
-    },
-    {
-      "name": "P4",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P1",
-      "gleise": 1
-    },
-    {
-      "name": "P1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P1",
-      "gleise": 1
-    },
-    {
-      "name": "P2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P2",
-      "gleise": 1
-    },
-    {
-      "name": "P3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P3",
-      "gleise": 1
-    },
-    {
-      "name": "P4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P4",
-      "gleise": 1
-    },
-    {
-      "name": "P5",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P5",
-      "gleise": 1
-    },
-    {
-      "name": "P6",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P5",
-      "gleise": 1
-    },
-    {
-      "name": "P5",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P5",
-      "gleise": 1
-    },
-    {
-      "name": "P6",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P6",
-      "gleise": 1
-    },
-    {
-      "name": "Porto Marghera",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Porto Marghera"
-    },
-    {
-      "name": "Porto Marghera",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Porto Marghera",
-      "gleise": 1
-    },
-    {
-      "name": "Porto Marghera",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Porto Marghera",
-      "gleise": 1
-    },
-    {
-      "name": "R5",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "R"
-    },
-    {
-      "name": "R5",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "R5",
-      "gleise": 1
-    },
-    {
-      "name": "R5",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "R5",
-      "gleise": 1
-    },
-    {
-      "name": "Venezia Mestre",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Gleis 300",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "P",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "BW",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Venezia Mestre 1",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Venezia Mestre",
-      "gleise": 2
-    },
-    {
-      "name": "Venezia Mestre 2",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Venezia Mestre",
-      "gleise": 2
-    },
-    {
-      "name": "Gleis 300",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Gleis 300",
-      "gleise": 1
-    },
-    {
-      "name": "P2",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P",
-      "gleise": 1
-    },
-    {
-      "name": "P3",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P",
-      "gleise": 1
-    },
-    {
-      "name": "P4",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "P",
-      "gleise": 1
-    },
-    {
-      "name": "BW",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "BW",
-      "gleise": 1
-    },
-    {
-      "name": "300",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SL"
-    },
-    {
-      "name": "13",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SL"
-    },
-    {
-      "name": "19",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SL"
-    },
-    {
-      "name": "3",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SL"
-    },
-    {
-      "name": "A1",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SL"
-    },
-    {
-      "name": "A2",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "SL"
-    },
-    {
-      "name": "10",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "13",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "11",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "14",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "15",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "12",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "13",
-      "gleise": 1
-    },
-    {
-      "name": "23",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "19",
-      "gleise": 1
-    },
-    {
-      "name": "18",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "19",
-      "gleise": 1
-    },
-    {
-      "name": "22",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "19",
-      "gleise": 1
-    },
-    {
-      "name": "16",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "19",
-      "gleise": 1
-    },
-    {
-      "name": "17",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "19",
-      "gleise": 1
-    },
-    {
-      "name": "21",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "19",
-      "gleise": 1
-    },
-    {
-      "name": "19",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "19",
-      "gleise": 1
-    },
-    {
-      "name": "2",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "7",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "6",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "100",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "8",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "9",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "5",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "3",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "10",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "100",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "100",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "100",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "101",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "14",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "15",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "16",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "17",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "18",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "18",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "18",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "19",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "200",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
+      "stamm": "200",
+      "typ": "Gl"
     },
     {
-      "name": "4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "200",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "3",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "201",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "21",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "22",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "22",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "22",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "23",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "23",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "23",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "19",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "300",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "300",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "300",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "300",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "300",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "A1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "A2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SL",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "A5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "A6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A6",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ausfahrt Mestre",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ausfahrt Mestre",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ausfahrt Mestre",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ausfahrt Mestre",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ausfahrt Mestre",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Einfahrt Mestre",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "BW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "BW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BW",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Einfahrt Mestre",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Einfahrt Mestre",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Einfahrt Mestre",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Einfahrt Mestre",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Einfahrt Mestre",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Einfahrt Mestre",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Einfahrt Mestre",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Gleis 300",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Gleis 300",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Gleis 300",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "P",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "P",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "P1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "P5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "P6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "P6",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Porto Marghera",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Porto Marghera",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Porto Marghera",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Porto Marghera",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Porto Marghera",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Porto Marghera",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Porto Marghera",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "R",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "R1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "R1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "R1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "R5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "R",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "R5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "R5",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "R5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "R5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Venezia Mestre",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Venezia Mestre 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Venezia Mestre",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Venezia Mestre 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Venezia Mestre",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
-      "name": "Venezia Mestre-BW",
-      "ordnung": 2,
-      "auto": false,
-      "stationen": [
-        "Anst Venezia Mestre",
-        "Bf Einfahrt Mestre",
-        "Bf Porto Marghera",
-        "Bf SL"
-      ]
-    },
-    {
+      "auto": true,
       "name": "BW-Venezia Mestre",
       "ordnung": 102,
-      "auto": true,
       "stationen": [
         "Anst BW",
         "Bf A",
@@ -1181,13 +1175,20 @@
         "Bf Porto Marghera",
         "Anst Venezia Mestre"
       ]
+    },
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "Venezia Mestre-BW",
+      "ordnung": 2,
+      "stationen": [
+        "Anst Venezia Mestre",
+        "Bf Einfahrt Mestre",
+        "Bf Porto Marghera",
+        "Bf SL"
+      ]
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "italien",
-  "_aid": 568,
-  "_build": 5851,
-  "_name": "Venezia Santa Lucia",
-  "_region": "Triveneto",
-  "_version": 3
+  "zugschema": "italien"
 }

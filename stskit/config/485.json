@@ -1,726 +1,731 @@
 {
+  "_aid": 485,
+  "_build": 5851,
+  "_name": "Zürich HB",
+  "_region": "Zürich und Umgebung",
+  "_version": 3,
   "default": true,
   "elemente": [
     {
-      "name": "ZUE",
-      "typ": "Bf",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "ZUE 6",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "ZUE"
-    },
-    {
-      "name": "ZLOE32",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 6",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 17",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZLOE33",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 18",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 4",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZLOE34",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZLOE31",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 9",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 12",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 15",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 13",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 5",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 14",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 10",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 16",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 11",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 7",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 8",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZLOE32",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZLOE32",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 6",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 17",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 17",
-      "gleise": 1
-    },
-    {
-      "name": "ZLOE33",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZLOE33",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 18",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 18",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 4",
-      "gleise": 1
-    },
-    {
-      "name": "ZLOE34",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZLOE34",
-      "gleise": 1
-    },
-    {
-      "name": "ZLOE31",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZLOE31",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 9",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 9",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 12",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 12",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 15",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 15",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 13",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 13",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 5",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 14",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 14",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 10",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 10",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 16",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 16",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 11",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 11",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 7",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 7",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 3",
-      "gleise": 1
-    },
-    {
-      "name": "ZUE 8",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZUE 8",
-      "gleise": 1
-    },
-    {
-      "name": "F",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "ZWIP",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "ZAU",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "691",
-      "typ": "Anst",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Anst"
     },
     {
-      "name": "791",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Feld M",
-      "typ": "Anst",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "ZHDB",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "ZHDB L",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Depot F",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Feld O",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "P",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "ZOER",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "F16",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "F",
-      "gleise": 1
-    },
-    {
-      "name": "ZWIP 302",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZWIP",
-      "gleise": 1
-    },
-    {
-      "name": "ZWIP 402",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZWIP",
-      "gleise": 1
-    },
-    {
-      "name": "ZAU 101",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZAU",
-      "gleise": 1
-    },
-    {
-      "name": "ZAU 201",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZAU",
-      "gleise": 1
-    },
-    {
-      "name": "ZAU 151",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZAU",
-      "gleise": 1
-    },
-    {
-      "name": "ZAU 251",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZAU",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "691",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "691",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
+      "auto": true,
+      "flags": "",
       "name": "791",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "791",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "791",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "Feld M",
-      "typ": "Agl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Feld M",
-      "gleise": 1
-    },
-    {
-      "name": "ZHDB 600",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZHDB",
-      "gleise": 1
-    },
-    {
-      "name": "ZHDB 700",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZHDB",
-      "gleise": 1
-    },
-    {
-      "name": "ZHDB L12",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZHDB L",
-      "gleise": 1
-    },
-    {
-      "name": "ZHDB L11",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ZHDB L",
-      "gleise": 1
-    },
-    {
       "name": "Depot F",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Depot F",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Depot F",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "F",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "F16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "F",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Feld M",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Feld M",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Feld M",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
       "name": "Feld O",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Feld O",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Feld O",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "P24",
-      "typ": "Agl",
       "auto": false,
+      "flags": "",
+      "name": "P",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "P",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "P11",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "P",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "ZOER 231",
-      "typ": "Agl",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "P24",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "ZOER",
-      "gleise": 1
+      "stamm": "P",
+      "typ": "Agl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "ZAU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZAU 101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZAU",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZAU 151",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZAU",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZAU 201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZAU",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZAU 251",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZAU",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ZHDB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZHDB 600",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZHDB",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZHDB 700",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZHDB",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ZHDB L",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZHDB L11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZHDB L",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZHDB L12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZHDB L",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZLOE31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZLOE31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZLOE31",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZLOE32",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZLOE32",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZLOE32",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZLOE33",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZLOE33",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZLOE33",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZLOE34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZLOE34",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZLOE34",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ZOER",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "ZOER 131",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "ZOER",
-      "gleise": 1
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZOER 231",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZOER",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ZUE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 10",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 10",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 13",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 14",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 15",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 15",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 16",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 17",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 18",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 18",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 18",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "ZUE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 6",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUE 9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUE 9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ZWIP",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZWIP 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZWIP",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZWIP 402",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZWIP",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
-      "name": "ZOER-P",
-      "haupt": false,
-      "ordnung": 216,
       "auto": true,
+      "haupt": false,
+      "name": "ZOER-P",
+      "ordnung": 216,
       "stationen": [
         "Anst ZOER",
         "Bf ZUE",
@@ -729,10 +734,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "schweiz",
-  "_aid": 485,
-  "_build": 5851,
-  "_name": "Zürich HB",
-  "_region": "Zürich und Umgebung",
-  "_version": 3
+  "zugschema": "schweiz"
 }

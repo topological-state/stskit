@@ -1,1764 +1,1769 @@
 {
+  "_aid": 928,
+  "_build": 5851,
+  "_name": "Rovato",
+  "_region": "Lombardia",
+  "_version": 3,
   "default": true,
   "elemente": [
     {
-      "name": "Bergamo",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Borgo S.Giovanni",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bornato",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Brescia",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Brescia Violino",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Castegnato",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Cazzago S.Martino",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Chiari",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Chiuduno",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Cividate-Calcio",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Coccaglio",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Cologne",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Grumello",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Morgengo-Bariano",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ospitaletto",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Paderno",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Palazzolo",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Passirano",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "PM Brescia Ovest",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Romano",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Rovato",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Rovato Centro",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Treviglio",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Vidalengo",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Asta BS",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "ma 31",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "ma 31",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "ma 31",
-      "gleise": 1
-    },
-    {
-      "name": "ma 21",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ma 31",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Asta BS",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Asta BS",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "ma 31",
-      "typ": "Gl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "ma 31",
-      "gleise": 1
-    },
-    {
-      "name": "ma 21",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "ma 21",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Asta MI",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Asta MI",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Asta MI",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Asta MI",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "Bergamo",
-      "typ": "Bft",
-      "auto": true,
+      "auto": false,
+      "flags": "",
+      "name": "Asta MI",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Bergamo"
+      "stamm": "Rovato",
+      "typ": "Bft"
     },
     {
-      "name": "Bergamo",
-      "typ": "Bs",
       "auto": true,
+      "flags": "",
+      "name": "Bergamo",
       "ordnung": 0,
       "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
       "flags": "",
+      "name": "Bergamo",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Bergamo",
-      "gleise": 1
+      "typ": "Bft"
     },
     {
-      "name": "Bergamo",
-      "typ": "Gl",
       "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bergamo",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Bergamo",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bergamo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bergamo",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bergamo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bergamo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bergamo",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
       "name": "Borgo S.Giovanni",
-      "typ": "Bft",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Borgo S.Giovanni"
+      "typ": "Bf"
     },
     {
-      "name": "Borgo S.Giovanni 2",
-      "typ": "Gl",
       "auto": false,
+      "flags": "",
+      "name": "Borgo S.Giovanni",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Borgo S.Giovanni 2",
-      "gleise": 1
+      "stamm": "Borgo S.Giovanni",
+      "typ": "Bft"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Borgo S.Giovanni 1",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Borgo S.Giovanni 1",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "Bornato",
-      "typ": "Bft",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Bornato"
-    },
-    {
-      "name": "Bornato 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bornato 1",
-      "gleise": 1
-    },
-    {
-      "name": "Ospitaletto Asta",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto Asta",
-      "gleise": 1
-    },
-    {
-      "name": "Bornato 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bornato 2",
-      "gleise": 1
-    },
-    {
-      "name": "Bornato 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bornato 3",
-      "gleise": 1
-    },
-    {
-      "name": "Ospitaletto m",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto m",
-      "gleise": 1
-    },
-    {
-      "name": "Brescia",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia"
-    },
-    {
-      "name": "Brescia",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia",
-      "gleise": 1
-    },
-    {
-      "name": "Brescia",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia",
-      "gleise": 1
-    },
-    {
-      "name": "Brescia Violino",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia Violino"
-    },
-    {
-      "name": "Brescia Violino",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia Violino",
-      "gleise": 1
-    },
-    {
-      "name": "Brescia Violino",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia Violino",
-      "gleise": 1
-    },
-    {
-      "name": "Castegnato 2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Castegnato"
-    },
-    {
-      "name": "Castegnato 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Castegnato 2",
-      "gleise": 1
-    },
-    {
-      "name": "Castegnato 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Castegnato 2",
-      "gleise": 1
-    },
-    {
-      "name": "Castegnato 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Castegnato 2",
-      "gleise": 1
-    },
-    {
-      "name": "Castegnato 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Castegnato 1",
-      "gleise": 1
-    },
-    {
-      "name": "Cazzago S.Martino",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cazzago S.Martino"
-    },
-    {
-      "name": "Cazzago S.Martino",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cazzago S.Martino",
-      "gleise": 1
-    },
-    {
-      "name": "Cazzago S.Martino",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cazzago S.Martino",
-      "gleise": 1
-    },
-    {
-      "name": "Chiari",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Chiari"
-    },
-    {
-      "name": "Chiari",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Chiari",
-      "gleise": 1
-    },
-    {
-      "name": "Chiari",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Chiari",
-      "gleise": 1
-    },
-    {
-      "name": "Chiuduno",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Chiuduno"
-    },
-    {
-      "name": "Chiuduno",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Chiuduno",
-      "gleise": 1
-    },
-    {
-      "name": "Chiuduno",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Chiuduno",
-      "gleise": 1
-    },
-    {
-      "name": "Cividate-Calcio",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cividate-Calcio"
-    },
-    {
-      "name": "Cividate-Calcio",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cividate-Calcio",
-      "gleise": 1
-    },
-    {
-      "name": "Cividate-Calcio",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cividate-Calcio",
-      "gleise": 1
-    },
-    {
-      "name": "Coccaglio",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Coccaglio"
-    },
-    {
-      "name": "Coccaglio 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Coccaglio 1",
-      "gleise": 1
-    },
-    {
-      "name": "Coccaglio 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Coccaglio 2",
-      "gleise": 1
-    },
-    {
-      "name": "Cologne",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cologne"
-    },
-    {
-      "name": "Cologne",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cologne",
-      "gleise": 1
-    },
-    {
-      "name": "Cologne",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cologne",
-      "gleise": 1
-    },
-    {
-      "name": "Grumello",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Grumello"
-    },
-    {
-      "name": "Grumello 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Grumello 2",
-      "gleise": 1
-    },
-    {
-      "name": "Grumello 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Grumello 1",
-      "gleise": 1
-    },
-    {
-      "name": "Morgengo-Bariano",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Morgengo-Bariano"
-    },
-    {
-      "name": "Morgengo-Bariano",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Morgengo-Bariano",
-      "gleise": 1
-    },
-    {
-      "name": "Morgengo-Bariano",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Morgengo-Bariano",
-      "gleise": 1
-    },
-    {
-      "name": "Ospitaletto",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto"
-    },
-    {
-      "name": "Ospitaletto 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto 1",
-      "gleise": 1
-    },
-    {
-      "name": "Ospitaletto 1E",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto 1",
-      "gleise": 1
-    },
-    {
-      "name": "Ospitaletto 1w",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto 1",
-      "gleise": 1
-    },
-    {
-      "name": "Ospitaletto 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto 2",
-      "gleise": 1
-    },
-    {
-      "name": "Ospitaletto 2w",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto 2",
-      "gleise": 1
-    },
-    {
-      "name": "Ospitaletto Asta BS",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto Asta BS",
-      "gleise": 1
-    },
-    {
-      "name": "Paderno",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Paderno"
-    },
-    {
-      "name": "Paderno",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Paderno",
-      "gleise": 1
-    },
-    {
-      "name": "Paderno",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Paderno",
-      "gleise": 1
-    },
-    {
-      "name": "Palazzolo",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Palazzolo"
-    },
-    {
-      "name": "Palazzolo 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Palazzolo 1",
-      "gleise": 1
-    },
-    {
-      "name": "Palazzolo 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Palazzolo 2",
-      "gleise": 1
-    },
-    {
-      "name": "Passirano",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Passirano"
-    },
-    {
-      "name": "Passirano 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Passirano 2",
-      "gleise": 1
-    },
-    {
-      "name": "Passirano 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Passirano 1",
-      "gleise": 1
-    },
-    {
-      "name": "PM Brescia Ovest",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM Brescia Ovest"
-    },
-    {
-      "name": "PM Brescia Ovest",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM Brescia Ovest",
-      "gleise": 1
-    },
-    {
-      "name": "PM Brescia Ovest",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "PM Brescia Ovest",
-      "gleise": 1
-    },
-    {
-      "name": "Romano",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano"
-    },
-    {
-      "name": "Romano 3 G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano 3",
-      "gleise": 1
-    },
-    {
-      "name": "Romano 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano 3",
-      "gleise": 1
-    },
-    {
-      "name": "Romano P corsa",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano P corsa",
-      "gleise": 1
-    },
-    {
-      "name": "Romano 1p",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano 1",
-      "gleise": 1
-    },
-    {
-      "name": "Romano 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano 1",
-      "gleise": 1
-    },
-    {
-      "name": "Romano 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano 2",
-      "gleise": 1
-    },
-    {
-      "name": "ma 31",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato"
-    },
-    {
-      "name": "Asta MI",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato"
-    },
-    {
-      "name": "Rovato",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato"
-    },
-    {
-      "name": "Rovato 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato 5",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 7",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato 7",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato 3",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato FN 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato FN 2",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato FN W",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato FN W",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato FN 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato FN 1",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 8",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato 8",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato 2",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato 4",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato 6",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato 1",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato Centro",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato Centro"
-    },
-    {
-      "name": "Rovato Centro",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato Centro",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato Centro",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato Centro",
-      "gleise": 1
-    },
-    {
-      "name": "Treviglio",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Treviglio"
-    },
-    {
-      "name": "Treviglio",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Treviglio",
-      "gleise": 1
-    },
-    {
-      "name": "Treviglio",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Treviglio",
-      "gleise": 1
-    },
-    {
-      "name": "Vidalengo",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Vidalengo"
-    },
-    {
-      "name": "Vidalengo",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Vidalengo",
-      "gleise": 1
-    },
-    {
-      "name": "Vidalengo",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Vidalengo",
-      "gleise": 1
-    },
-    {
-      "name": "Brescia LL",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Brescia AV/AC",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bergamo",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Treviglio AV/AC",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Treviglio",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Brescia FN",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Paratico",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Parco Rovato",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Merci FN",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Merci FS",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Mercitalia",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Iseo",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Brescia LL",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia LL",
-      "gleise": 2
-    },
-    {
-      "name": "Brescia AV/AC",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia AV/AC",
-      "gleise": 2
-    },
-    {
-      "name": "Bergamo",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bergamo",
-      "gleise": 1
-    },
-    {
-      "name": "Treviglio AV/AC",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Treviglio AV/AC",
-      "gleise": 2
-    },
-    {
-      "name": "Treviglio",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Treviglio",
-      "gleise": 2
-    },
-    {
-      "name": "Brescia FN",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brescia FN",
-      "gleise": 1
-    },
-    {
-      "name": "Paratico",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Paratico",
-      "gleise": 1
-    },
-    {
-      "name": "Parco Rovato",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Parco Rovato",
-      "gleise": 1
-    },
-    {
-      "name": "Merci FN",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Merci FN",
-      "gleise": 1
-    },
-    {
-      "name": "Merci FS",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Merci FS",
-      "gleise": 1
-    },
-    {
-      "name": "Mercitalia",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mercitalia",
-      "gleise": 1
-    },
-    {
-      "name": "Iseo",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Iseo",
-      "gleise": 1
-    },
-    {
-      "name": "Borgo S.Giovanni 2",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Borgo S.Giovanni",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Borgo S.Giovanni 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Borgo S.Giovanni",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Borgo S.Giovanni 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Borgo S.Giovanni 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Borgo S.Giovanni 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Borgo S.Giovanni",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bornato",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bornato",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bornato",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Bornato 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Bornato",
-      "gleise": 1
+      "stamm": "Bornato 1",
+      "typ": "Gl"
     },
     {
-      "name": "Ospitaletto Asta",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bornato 1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Bornato",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Bornato 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Bornato",
-      "gleise": 1
+      "stamm": "Bornato 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bornato 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bornato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Bornato 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Bornato",
-      "gleise": 1
+      "stamm": "Bornato 3",
+      "typ": "Gl"
     },
     {
-      "name": "Ospitaletto m",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bornato 3",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Bornato",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "Brescia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brescia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brescia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brescia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brescia AV/AC",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Brescia AV/AC",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia AV/AC",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brescia FN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brescia FN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia FN",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brescia LL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Brescia LL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia LL",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brescia Violino",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brescia Violino",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia Violino",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brescia Violino",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia Violino",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brescia Violino",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brescia Violino",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Castegnato",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castegnato 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castegnato 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castegnato 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castegnato 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Castegnato 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castegnato",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castegnato 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castegnato 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Castegnato 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Castegnato 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cazzago S.Martino",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cazzago S.Martino",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cazzago S.Martino",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cazzago S.Martino",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cazzago S.Martino",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cazzago S.Martino",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cazzago S.Martino",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Chiari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Chiari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Chiari",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Chiari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Chiari",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Chiari",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Chiari",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Chiuduno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Chiuduno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Chiuduno",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Chiuduno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Chiuduno",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Chiuduno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Chiuduno",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cividate-Calcio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cividate-Calcio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cividate-Calcio",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cividate-Calcio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cividate-Calcio",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cividate-Calcio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cividate-Calcio",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Coccaglio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Coccaglio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Coccaglio",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Coccaglio 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Coccaglio",
-      "gleise": 1
+      "stamm": "Coccaglio 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Coccaglio 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Coccaglio",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Coccaglio 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Coccaglio 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Coccaglio 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Coccaglio",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Grumello 2",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "Cologne",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Grumello",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "Cologne",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cologne",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cologne",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cologne",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cologne",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cologne",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Grumello",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Grumello",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Grumello",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Grumello 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Grumello 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Grumello 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Grumello",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Grumello 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Grumello 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Grumello 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Grumello",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Iseo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Iseo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Iseo",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Merci FN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Merci FN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Merci FN",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Merci FS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Merci FS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Merci FS",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Mercitalia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mercitalia",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mercitalia",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Morgengo-Bariano",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Morgengo-Bariano",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Morgengo-Bariano",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Morgengo-Bariano",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Morgengo-Bariano",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Morgengo-Bariano",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Morgengo-Bariano",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ospitaletto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ospitaletto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ospitaletto",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Ospitaletto 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto",
-      "gleise": 1
+      "stamm": "Ospitaletto 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ospitaletto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto 1E",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ospitaletto 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto 1w",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ospitaletto 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Ospitaletto 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Ospitaletto",
-      "gleise": 1
+      "stamm": "Ospitaletto 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ospitaletto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto 2w",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ospitaletto 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto Asta",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ospitaletto Asta",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto Asta",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bornato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Ospitaletto Asta BS",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Ospitaletto Asta BS",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto Asta BS",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Ospitaletto",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto m",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ospitaletto m",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ospitaletto m",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bornato",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "PM Brescia Ovest",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "PM Brescia Ovest",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM Brescia Ovest",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM Brescia Ovest",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM Brescia Ovest",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "PM Brescia Ovest",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PM Brescia Ovest",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Paderno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Paderno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Paderno",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Paderno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Paderno",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Paderno",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Paderno",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Palazzolo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Palazzolo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Palazzolo",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Palazzolo 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Palazzolo",
-      "gleise": 1
+      "stamm": "Palazzolo 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Palazzolo 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Palazzolo",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Palazzolo 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Palazzolo 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Palazzolo 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Palazzolo",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Passirano 2",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "Paratico",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Passirano",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Paratico",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Paratico",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Parco Rovato",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parco Rovato",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Parco Rovato",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Passirano",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Passirano",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Passirano",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Passirano 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Passirano 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Passirano 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Passirano",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Romano 3",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Passirano 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano",
-      "gleise": 1
+      "stamm": "Passirano 2",
+      "typ": "Gl"
     },
     {
-      "name": "Romano P corsa",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Passirano 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano",
-      "gleise": 1
+      "stamm": "Passirano",
+      "typ": "Bs"
     },
     {
+      "auto": true,
+      "flags": "",
+      "name": "Romano",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Romano",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Romano",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Romano 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Romano",
-      "gleise": 1
+      "stamm": "Romano 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Romano 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Romano",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Romano 1p",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Romano 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Romano 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Romano 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Romano 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Romano",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Rovato 5",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Romano 3",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
+      "stamm": "Romano 3",
+      "typ": "Gl"
     },
     {
-      "name": "Rovato 7",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Romano 3",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
+      "stamm": "Romano",
+      "typ": "Bs"
     },
     {
-      "name": "Rovato 3",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Romano 3 G",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
+      "stamm": "Romano 3",
+      "typ": "Gl"
     },
     {
-      "name": "Rovato FN 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Romano P corsa",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
+      "stamm": "Romano P corsa",
+      "typ": "Gl"
     },
     {
-      "name": "Rovato FN W",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Romano P corsa",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
+      "stamm": "Romano",
+      "typ": "Bs"
     },
     {
-      "name": "Rovato FN 1",
-      "typ": "Bs",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "name": "Rovato",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
-      "name": "Rovato 8",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "Rovato",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Rovato",
-      "gleise": 1
+      "typ": "Bft"
     },
     {
-      "name": "Rovato 2",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 4",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
-    },
-    {
-      "name": "Rovato 6",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovato",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Rovato 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Rovato 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Rovato 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Rovato",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Rovato Centro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Rovato Centro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato Centro",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato Centro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato Centro",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato Centro",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato Centro",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato FN 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato FN 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato FN 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato FN 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato FN 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato FN 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato FN W",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato FN W",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovato FN W",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Treviglio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Treviglio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Treviglio",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Treviglio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Treviglio",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Treviglio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Treviglio",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Treviglio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Treviglio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Treviglio",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Treviglio AV/AC",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Treviglio AV/AC",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Treviglio AV/AC",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Vidalengo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Vidalengo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Vidalengo",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Vidalengo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Vidalengo",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Vidalengo",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Vidalengo",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ma 21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ma 31",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ma 21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ma 21",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ma 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ma 31",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ma 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ma 31",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ma 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovato",
+      "typ": "Bft"
     }
   ],
   "strecken": [
     {
+      "auto": false,
       "name": "Bergamo-Brescia",
       "ordnung": 4,
-      "auto": false,
       "stationen": [
         "Anst Bergamo",
         "Bf Grumello",
@@ -1770,9 +1775,9 @@
       ]
     },
     {
+      "auto": true,
       "name": "Iseo-Brescia FN",
       "ordnung": 113,
-      "auto": true,
       "stationen": [
         "Anst Iseo",
         "Bf Bornato",
@@ -1785,9 +1790,9 @@
       ]
     },
     {
+      "auto": true,
       "name": "Treviglio-Brescia LL",
       "ordnung": 120,
-      "auto": true,
       "stationen": [
         "Anst Treviglio",
         "Bf Vidalengo",
@@ -1802,10 +1807,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "italien",
-  "_aid": 928,
-  "_build": 5851,
-  "_name": "Rovato",
-  "_region": "Lombardia",
-  "_version": 3
+  "zugschema": "italien"
 }

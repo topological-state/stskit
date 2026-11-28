@@ -1,253 +1,1243 @@
 {
-    "_aid": 570,
-    "_build": 5840,
-    "_name": "RhB / Thusis",
-    "_region": "Ostschweiz",
-    "_version": 2,
-    "zugschema": "schweiz-rhb",
-    "anschlussgruppen": {
-        "Abstellung": {
-            "__class__": "Set",
-            "data": [
-                "Abstellung"
-            ]
-        },
-        "Berg\u00fcn": {
-            "__class__": "Set",
-            "data": [
-                "Berg\u00fcn"
-            ]
-        },
-        "CH": {
-            "__class__": "Set",
-            "data": [
-                "CH 215",
-                "CH 115"
-            ]
-        },
-        "Davos": {
-            "__class__": "Set",
-            "data": [
-                "Davos Wiesen"
-            ]
-        },
-        "Ems": {
-            "__class__": "Set",
-            "data": [
-                "Ems Chemie"
-            ]
-        },
-        "Heineken": {
-            "__class__": "Set",
-            "data": [
-                "Heineken"
-            ]
-        },
-        "Kuoni": {
-            "__class__": "Set",
-            "data": [
-                "Kuoni"
-            ]
-        },
-        "Trin": {
-            "__class__": "Set",
-            "data": [
-                "Trin"
-            ]
-        },
-        "Verlad": {
-            "__class__": "Set",
-            "data": [
-                "Verlad"
-            ]
-        }
+  "_aid": 570,
+  "_build": 5851,
+  "_name": "RhB / Thusis",
+  "_region": "Ostschweiz",
+  "_version": 3,
+  "default": true,
+  "elemente": [
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ALV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "ALV": {
-            "__class__": "Set",
-            "data": [
-                "ALV"
-            ]
-        },
-        "BONA": {
-            "__class__": "Set",
-            "data": [
-                "BONA 2",
-                "BONA 1"
-            ]
-        },
-        "CAZI": {
-            "__class__": "Set",
-            "data": [
-                "CAZI",
-                "CAZI lang"
-            ]
-        },
-        "DE": {
-            "__class__": "Set",
-            "data": [
-                "DE 2",
-                "DE 1"
-            ]
-        },
-        "EMSW": {
-            "__class__": "Set",
-            "data": [
-                "EMSW"
-            ]
-        },
-        "FBG": {
-            "__class__": "Set",
-            "data": [
-                "FBG 3",
-                "FBG 4",
-                "FBG 2",
-                "FBG 2 lang",
-                "FBG 3 lang"
-            ]
-        },
-        "FILI": {
-            "__class__": "Set",
-            "data": [
-                "FILI 3",
-                "FILI 1",
-                "FILI 4",
-                "FILI 2"
-            ]
-        },
-        "REIT": {
-            "__class__": "Set",
-            "data": [
-                "REIT 3",
-                "REIT 2",
-                "REIT 5",
-                "REIT 4"
-            ]
-        },
-        "RHAE": {
-            "__class__": "Set",
-            "data": [
-                "RHAE 1",
-                "RHAE 2"
-            ]
-        },
-        "RORE": {
-            "__class__": "Set",
-            "data": [
-                "RORE",
-                "RORE lang"
-            ]
-        },
-        "ROTH": {
-            "__class__": "Set",
-            "data": [
-                "ROTH",
-                "ROTH lang"
-            ]
-        },
-        "SOLI": {
-            "__class__": "Set",
-            "data": [
-                "SOLI"
-            ]
-        },
-        "STGL": {
-            "__class__": "Set",
-            "data": [
-                "STGL"
-            ]
-        },
-        "SURA": {
-            "__class__": "Set",
-            "data": [
-                "SURA 2",
-                "SURA 1"
-            ]
-        },
-        "THS": {
-            "__class__": "Set",
-            "data": [
-                "THS 4",
-                "THS 1 lang",
-                "THS 2",
-                "THS 1",
-                "THS 5",
-                "THS 3"
-            ]
-        },
-        "TICA": {
-            "__class__": "Set",
-            "data": [
-                "TICA"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ALV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ALV",
+      "typ": "Bft"
     },
-    "sektoren": {
-        "CAZI": {
-            "__class__": "Set",
-            "data": [
-                "CAZI",
-                "CAZI lang"
-            ]
-        },
-        "FBG2": {
-            "__class__": "Set",
-            "data": [
-                "FBG 2",
-                "FBG 2 lang"
-            ]
-        },
-        "FBG3": {
-            "__class__": "Set",
-            "data": [
-                "FBG 3",
-                "FBG 3 lang"
-            ]
-        },
-        "RORE": {
-            "__class__": "Set",
-            "data": [
-                "RORE",
-                "RORE lang"
-            ]
-        },
-        "ROTH": {
-            "__class__": "Set",
-            "data": [
-                "ROTH",
-                "ROTH lang"
-            ]
-        },
-        "THS1": {
-            "__class__": "Set",
-            "data": [
-                "THS 1",
-                "THS 1 lang"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALV 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ALV 1",
+      "typ": "Gl"
     },
-    "hauptstrecke": "CH-Bergün",
-    "strecken": {
-        "CH-Bergün": [
-            "CH",
-            "FBG",
-            "DE",
-            "EMSW",
-            "REIT",
-            "BONA",
-            "RHAE",
-            "ROTH",
-            "RORE",
-            "CAZI",
-            "THS",
-            "SOLI",
-            "TICA",
-            "SURA",
-            "ALV",
-            "FILI",
-            "STGL",
-            "Berg\u00fcn"
-        ]
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALV 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ALV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALV 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ALV 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ALV 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ALV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Abstellung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abstellung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abstellung",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "BONA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "BONA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BONA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BONA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BONA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BONA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BONA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BONA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BONA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BONA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BONA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bergün",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bergün",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bergün",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CAZI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CAZI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CAZI",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAZI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CAZI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAZI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CAZI",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CAZI lang",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CAZI",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CH 115",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CH",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CH 215",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CH",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "DE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DE 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DE 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "DE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Davos",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Davos Wiesen",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Davos",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EMSW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EMSW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EMSW",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "EMSW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EMSW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "EMSW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EMSW",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ems",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ems Chemie",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ems",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FBG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FBG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBG",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBG 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBG2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBG 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBG3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBG 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBG 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBG 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBG2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBG3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FILI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FILI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FILI 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FILI 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FILI 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FILI 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FILI 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FILI 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FILI 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FILI 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FILI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Heineken",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Heineken",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Heineken",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Kuoni",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Kuoni",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Kuoni",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "REIT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "REIT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REIT 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REIT 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REIT 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REIT 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REIT 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REIT 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REIT 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "REIT 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "REIT",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RHAE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RHAE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHAE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHAE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHAE 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHAE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHAE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHAE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHAE 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHAE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHAE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RORE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RORE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RORE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RORE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RORE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RORE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RORE",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RORE lang",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RORE",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ROTH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ROTH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ROTH",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ROTH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ROTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ROTH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ROTH",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ROTH lang",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ROTH",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "SCGR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "SCGR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCGR",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCGR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCGR",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCGR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCGR",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SOLI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SOLI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SOLI",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SOLI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SOLI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SOLI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SOLI",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "STGL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "STGL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STGL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "STGL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STGL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "STGL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "STGL",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SURA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SURA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SURA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SURA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SURA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SURA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SURA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SURA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SURA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SURA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SURA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "THS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "THS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 1 lang",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "THS1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "THS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "TICA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "TICA",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TICA",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TICA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TICA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TICA 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TICA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TICA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TICA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "TICA 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "TICA",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Trin",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Trin",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Trin",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Verlad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verlad",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verlad",
+      "typ": "Agl"
     }
+  ],
+  "strecken": [
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "CH-Bergün",
+      "ordnung": 1,
+      "stationen": [
+        "Anst CH",
+        "Bf FBG",
+        "Bf DE",
+        "Bf EMSW",
+        "Bf REIT",
+        "Anst Trin",
+        "Bf BONA",
+        "Bf RHAE",
+        "Bf ROTH",
+        "Bf RORE",
+        "Bf CAZI",
+        "Bf THS",
+        "Bf SOLI",
+        "Bf TICA",
+        "Bf SURA",
+        "Bf ALV",
+        "Bf SCGR",
+        "Bf FILI",
+        "Bf STGL",
+        "Anst Bergün"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "schweiz-rhb"
 }

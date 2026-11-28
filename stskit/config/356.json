@@ -1,283 +1,957 @@
 {
-    "_aid": 356,
-    "_build": 5847,
-    "_name": "Hannover Hbf",
-    "_region": "Bremen-Niedersachsen",
-    "_version": 2,
-    "anschlussgruppen": {
-        "441-443": {
-            "__class__": "Set",
-            "data": [
-                "441-443"
-            ]
-        },
-        "475-478": {
-            "__class__": "Set",
-            "data": [
-                "475-478"
-            ]
-        },
-        "Celle Fern": {
-            "__class__": "Set",
-            "data": [
-                "Celle Fern"
-            ]
-        },
-        "Celle Nah": {
-            "__class__": "Set",
-            "data": [
-                "Celle Nah"
-            ]
-        },
-        "Hainholz": {
-            "__class__": "Set",
-            "data": [
-                "Hainholz"
-            ]
-        },
-        "Laatzen 1": {
-            "__class__": "Set",
-            "data": [
-                "Laatzen 1"
-            ]
-        },
-        "Laatzen 2": {
-            "__class__": "Set",
-            "data": [
-                "Laatzen 2"
-            ]
-        },
-        "Lehrte Fern": {
-            "__class__": "Set",
-            "data": [
-                "Lehrte Fern"
-            ]
-        },
-        "Lehrte Nah": {
-            "__class__": "Set",
-            "data": [
-                "Lehrte Nah"
-            ]
-        },
-        "Nordhafen": {
-            "__class__": "Set",
-            "data": [
-                "Nordhafen"
-            ]
-        },
-        "Pferdeturm": {
-            "__class__": "Set",
-            "data": [
-                "Pferdeturm"
-            ]
-        },
-        "Seelze": {
-            "__class__": "Set",
-            "data": [
-                "Seelze"
-            ]
-        },
-        "Wunstorf Nah": {
-            "__class__": "Set",
-            "data": [
-                "Wunstorf Nah"
-            ]
-        },
-        "Wunstorf Fern": {
-            "__class__": "Set",
-            "data": [
-                "Wunstorf Fern"
-            ]
-        }
+  "_aid": 356,
+  "_build": 5851,
+  "_name": "Hannover Hbf",
+  "_region": "Bremen-Niedersachsen",
+  "_version": 3,
+  "default": false,
+  "elemente": [
+    {
+      "auto": true,
+      "flags": "",
+      "name": "1",
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bft"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "Hbf": {
-            "__class__": "Set",
-            "data": [
-                "8B",
-                "9A",
-                "1",
-                "4A",
-                "8A",
-                "13B",
-                "9B",
-                "12B",
-                "11B",
-                "14A",
-                "14B",
-                "3A",
-                "10B",
-                "12A",
-                "2",
-                "10A",
-                "7A",
-                "40",
-                "80",
-                "13A",
-                "11A",
-                "7B",
-                "4B",
-                "3B",
-                "101",
-                "401"
-            ]
-        },
-        "801/802": {
-            "__class__": "Set",
-            "data": [
-                "802",
-                "801"
-            ]
-        },
-        "Karl-Wiechert-Allee": {
-            "__class__": "Set",
-            "data": [
-                "K1",
-                "K2"
-            ]
-        },
-        "Kleefeld": {
-            "__class__": "Set",
-            "data": [
-                "Kleefeld"
-            ]
-        },
-        "Ledeburg": {
-            "__class__": "Set",
-            "data": [
-                "Lb3",
-                "Lb2",
-                "Lb1"
-            ]
-        },
-        "Leinhausen": {
-            "__class__": "Set",
-            "data": [
-                "Le1",
-                "Le2"
-            ]
-        },
-        "Nordstadt": {
-            "__class__": "Set",
-            "data": [
-                "Nordstadt"
-            ]
-        }
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
     },
-    "sektoren": {
-        "10": {
-            "__class__": "Set",
-            "data": [
-                "10B",
-                "10A"
-            ]
-        },
-        "11": {
-            "__class__": "Set",
-            "data": [
-                "11A",
-                "11B"
-            ]
-        },
-        "12": {
-            "__class__": "Set",
-            "data": [
-                "12B",
-                "12A"
-            ]
-        },
-        "13": {
-            "__class__": "Set",
-            "data": [
-                "13B",
-                "13A"
-            ]
-        },
-        "14": {
-            "__class__": "Set",
-            "data": [
-                "14B",
-                "14A"
-            ]
-        },
-        "3": {
-            "__class__": "Set",
-            "data": [
-                "3A",
-                "3B"
-            ]
-        },
-        "4": {
-            "__class__": "Set",
-            "data": [
-                "4A",
-                "4B"
-            ]
-        },
-        "7": {
-            "__class__": "Set",
-            "data": [
-                "7B",
-                "7A"
-            ]
-        },
-        "8": {
-            "__class__": "Set",
-            "data": [
-                "8B",
-                "8A"
-            ]
-        },
-        "9": {
-            "__class__": "Set",
-            "data": [
-                "9B",
-                "9A"
-            ]
-        }
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Gl"
     },
-    "hauptstrecke": "Laatzen 1-Celle Nah",
-    "strecken": {
-        "Laatzen 2-Celle Fern": [
-            "Laatzen 2",
-            "Hbf",
-            "Celle Fern"
-        ],
-        "Laatzen 2-Wunstorf Fern": [
-            "Laatzen 2",
-            "Hbf",
-            "Wunstorf Fern"
-        ],
-        "Lehrte Fern-Celle Fern": [
-            "Lehrte Fern",
-            "Hbf",
-            "Celle Fern"
-        ],
-        "Lehrte Fern-Wunstorf Fern": [
-            "Lehrte Fern",
-            "Hbf",
-            "Wunstorf Fern"
-        ],
-        "Laatzen 1-Celle Nah": [
-            "Laatzen 1",
-            "Hbf",
-            "Nordstadt",
-            "Ledeburg",
-            "Celle Nah"
-        ],
-        "Laatzen 1-Wunstorf Nah": [
-            "Laatzen 1",
-            "Hbf",
-            "Nordstadt",
-            "Leinhausen",
-            "Wunstorf Nah"
-        ],
-        "Lehrte Nah-Hbf": [
-            "Lehrte Nah",
-            "Karl-Wiechert-Allee",
-            "Kleefeld",
-            "Hbf"
-        ]
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "10",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "101",
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "101",
+      "sichtbar": true,
+      "stamm": "101",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "101",
+      "sichtbar": true,
+      "stamm": "101",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "10A",
+      "sichtbar": true,
+      "stamm": "10",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "10B",
+      "sichtbar": true,
+      "stamm": "10",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "11",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "11A",
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "11B",
+      "sichtbar": true,
+      "stamm": "11",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "12",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "12A",
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "12B",
+      "sichtbar": true,
+      "stamm": "12",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "13",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "13A",
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "13B",
+      "sichtbar": true,
+      "stamm": "13",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "14",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "14A",
+      "sichtbar": true,
+      "stamm": "14",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "14B",
+      "sichtbar": true,
+      "stamm": "14",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "3A",
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "3B",
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "40",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "40",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "401",
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "401",
+      "sichtbar": true,
+      "stamm": "401",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "401",
+      "sichtbar": true,
+      "stamm": "401",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "441-443",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "441-443",
+      "sichtbar": true,
+      "stamm": "441-443",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "475-478",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "475-478",
+      "sichtbar": true,
+      "stamm": "475-478",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "4A",
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "4B",
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7A",
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7B",
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "80",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "80",
+      "sichtbar": true,
+      "stamm": "80",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "801",
+      "sichtbar": true,
+      "stamm": "Hbf",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "801",
+      "sichtbar": true,
+      "stamm": "801",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "801",
+      "sichtbar": true,
+      "stamm": "801",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "802",
+      "sichtbar": true,
+      "stamm": "801",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "802",
+      "sichtbar": true,
+      "stamm": "802",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "8A",
+      "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8B",
+      "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9A",
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9B",
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Celle Fern",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Celle Fern",
+      "sichtbar": true,
+      "stamm": "Celle Fern",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Celle Nah",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Celle Nah",
+      "sichtbar": true,
+      "stamm": "Celle Nah",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hainholz",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hainholz",
+      "sichtbar": true,
+      "stamm": "Hainholz",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Hbf",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "K",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "K1",
+      "sichtbar": true,
+      "stamm": "K",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "K1",
+      "sichtbar": true,
+      "stamm": "K1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "K1",
+      "sichtbar": true,
+      "stamm": "K1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "K2",
+      "sichtbar": true,
+      "stamm": "K",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "K2",
+      "sichtbar": true,
+      "stamm": "K2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "K2",
+      "sichtbar": true,
+      "stamm": "K2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Kleefeld",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Kleefeld",
+      "sichtbar": true,
+      "stamm": "Kleefeld",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Kleefeld",
+      "sichtbar": true,
+      "stamm": "Kleefeld",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Kleefeld",
+      "sichtbar": true,
+      "stamm": "Kleefeld",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Laatzen",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Laatzen 1",
+      "sichtbar": true,
+      "stamm": "Laatzen",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Laatzen 2",
+      "sichtbar": true,
+      "stamm": "Laatzen",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lb",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lb1",
+      "sichtbar": true,
+      "stamm": "Lb1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lb1",
+      "sichtbar": true,
+      "stamm": "Lb3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lb2",
+      "sichtbar": true,
+      "stamm": "Lb2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lb2",
+      "sichtbar": true,
+      "stamm": "Lb3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lb3",
+      "sichtbar": true,
+      "stamm": "Lb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lb3",
+      "sichtbar": true,
+      "stamm": "Lb3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lb3",
+      "sichtbar": true,
+      "stamm": "Lb3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Le",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Le1",
+      "sichtbar": true,
+      "stamm": "Le",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le1",
+      "sichtbar": true,
+      "stamm": "Le1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le1",
+      "sichtbar": true,
+      "stamm": "Le1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Le2",
+      "sichtbar": true,
+      "stamm": "Le",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le2",
+      "sichtbar": true,
+      "stamm": "Le2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le2",
+      "sichtbar": true,
+      "stamm": "Le2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lehrte Fern",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Lehrte Fern",
+      "sichtbar": true,
+      "stamm": "Lehrte Fern",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lehrte Nah",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Lehrte Nah",
+      "sichtbar": true,
+      "stamm": "Lehrte Nah",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Nordhafen",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nordhafen",
+      "sichtbar": true,
+      "stamm": "Nordhafen",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Nordstadt",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Nordstadt",
+      "sichtbar": true,
+      "stamm": "Nordstadt",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nordstadt",
+      "sichtbar": true,
+      "stamm": "Nordstadt",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Nordstadt",
+      "sichtbar": true,
+      "stamm": "Nordstadt",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Pferdeturm",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Pferdeturm",
+      "sichtbar": true,
+      "stamm": "Pferdeturm",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Seelze",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Seelze",
+      "sichtbar": true,
+      "stamm": "Seelze",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Wunstorf Fern",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Wunstorf Fern",
+      "sichtbar": true,
+      "stamm": "Wunstorf Fern",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Wunstorf Nah",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Wunstorf Nah",
+      "sichtbar": true,
+      "stamm": "Wunstorf Nah",
+      "typ": "Agl"
     }
+  ],
+  "strecken": [
+    {
+      "auto": true,
+      "name": "Lehrte Fern-Celle Fern",
+      "ordnung": 168,
+      "stationen": [
+        "Anst Lehrte Fern",
+        "Bf Hbf",
+        "Anst Celle Fern"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Lehrte Fern-Wunstorf Fern",
+      "ordnung": 175,
+      "stationen": [
+        "Anst Lehrte Fern",
+        "Bf Hbf",
+        "Anst Wunstorf Fern"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "deutschland"
 }

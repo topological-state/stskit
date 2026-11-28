@@ -1,1434 +1,1439 @@
 {
+  "_aid": 67,
+  "_build": 5851,
+  "_name": "Bergstraße 2024",
+  "_region": "Baden-Württemberg 2024",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
-      "name": "FBAU",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FBI",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FBI N",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FHP N",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FZW",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Heppenheim",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Hähnlein-Alsbach",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Laudenbach",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Lützelsachsen",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "RGCH",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "RHCH",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "RLD",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Sulzbach",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FBH",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "RWE",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "FBAU",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBAU"
-    },
-    {
-      "name": "FBAU 202",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBAU 202",
-      "gleise": 1
-    },
-    {
-      "name": "FBAU 103",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBAU 103",
-      "gleise": 1
-    },
-    {
-      "name": "FBAU 301",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBAU 301",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 12",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 12",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 17",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 17",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 16",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 16",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 11",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 11",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 502",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 502",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 503",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 503",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 504",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 504",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 501",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 501",
-      "gleise": 1
-    },
-    {
-      "name": "FBI",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI"
-    },
-    {
-      "name": "FBI 502",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI 502",
-      "gleise": 1
-    },
-    {
-      "name": "FBI 303",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI 303",
-      "gleise": 1
-    },
-    {
-      "name": "FBI 401",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI 401",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N"
-    },
-    {
-      "name": "FBI N 115",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N 115",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 104",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N 104",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 103",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N 103",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 301",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N 301",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 302",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N 302",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 116",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N 116",
-      "gleise": 1
-    },
-    {
-      "name": "FHP N",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N"
-    },
-    {
-      "name": "FHP N 204",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N 204",
-      "gleise": 1
-    },
-    {
-      "name": "FHP N 213",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N 213",
-      "gleise": 1
-    },
-    {
-      "name": "FHP N 211",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N 211",
-      "gleise": 1
-    },
-    {
-      "name": "FHP N 312",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N 312",
-      "gleise": 1
-    },
-    {
-      "name": "FZW",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FZW"
-    },
-    {
-      "name": "FZW 201",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FZW 201",
-      "gleise": 1
-    },
-    {
-      "name": "FZW 884",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FZW 884",
-      "gleise": 1
-    },
-    {
-      "name": "Heppenheim",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Heppenheim"
-    },
-    {
-      "name": "Heppenheim",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Heppenheim",
-      "gleise": 1
-    },
-    {
-      "name": "Heppenheim",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Heppenheim",
-      "gleise": 1
-    },
-    {
-      "name": "Hähnlein-Alsbach",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hähnlein-Alsbach"
-    },
-    {
-      "name": "Hähnlein-Alsbach",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hähnlein-Alsbach",
-      "gleise": 1
-    },
-    {
-      "name": "Hähnlein-Alsbach",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Hähnlein-Alsbach",
-      "gleise": 1
-    },
-    {
-      "name": "Laudenbach",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Laudenbach"
-    },
-    {
-      "name": "Laudenbach",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Laudenbach",
-      "gleise": 1
-    },
-    {
-      "name": "Laudenbach",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Laudenbach",
-      "gleise": 1
-    },
-    {
-      "name": "Lützelsachsen",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lützelsachsen"
-    },
-    {
-      "name": "Lützelsachsen",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lützelsachsen",
-      "gleise": 1
-    },
-    {
-      "name": "Lützelsachsen",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lützelsachsen",
-      "gleise": 1
-    },
-    {
-      "name": "RGCH",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RGCH"
-    },
-    {
-      "name": "RGCH 303",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RGCH 303",
-      "gleise": 1
-    },
-    {
-      "name": "RGCH 302",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RGCH 302",
-      "gleise": 1
-    },
-    {
-      "name": "RGCH 301",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RGCH 301",
-      "gleise": 1
-    },
-    {
-      "name": "RHCH",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RHCH"
-    },
-    {
-      "name": "RHCH 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RHCH 1",
-      "gleise": 1
-    },
-    {
-      "name": "RHCH 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RHCH 2",
-      "gleise": 1
-    },
-    {
-      "name": "RHCH 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RHCH 3",
-      "gleise": 1
-    },
-    {
-      "name": "RLD",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RLD"
-    },
-    {
-      "name": "RLD 403",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RLD 403",
-      "gleise": 1
-    },
-    {
-      "name": "RLD 401",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RLD 401",
-      "gleise": 1
-    },
-    {
-      "name": "RLD 402",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RLD 402",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 4",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 6",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 11",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 11",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 2",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 5",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "RWE 1",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 3",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 110",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 110",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 108",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 108",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 103",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 103",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 101",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 101",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 102",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 102",
-      "gleise": 1
-    },
-    {
-      "name": "Sulzbach",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Sulzbach"
-    },
-    {
-      "name": "Sulzbach",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Sulzbach",
-      "gleise": 1
-    },
-    {
-      "name": "Sulzbach",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Sulzbach",
-      "gleise": 1
-    },
-    {
-      "name": "MA-Friedrichsfeld",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Viernheim",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Fürth (Odenwald)",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Bürstadt",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Darmstadt Hbf",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "Bundeswehr",
-      "typ": "Anst",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Anst"
     },
     {
-      "name": "MA-Friedrichsfeld",
-      "typ": "Agl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "MA-Friedrichsfeld",
-      "gleise": 2
-    },
-    {
-      "name": "Viernheim",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Viernheim",
-      "gleise": 1
-    },
-    {
-      "name": "Fürth (Odenwald)",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Fürth (Odenwald)",
-      "gleise": 1
-    },
-    {
-      "name": "Bürstadt",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bürstadt",
-      "gleise": 1
-    },
-    {
-      "name": "Darmstadt Hbf",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Darmstadt Hbf",
-      "gleise": 2
-    },
-    {
+      "gleise": 1,
       "name": "Bundeswehr",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Bundeswehr",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "FBAU 202",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "Bürstadt",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "FBAU",
-      "gleise": 1
+      "typ": "Anst"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bürstadt",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bürstadt",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Darmstadt Hbf",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Darmstadt Hbf",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Darmstadt Hbf",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FBAU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FBAU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBAU",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "FBAU 103",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "FBAU",
-      "gleise": 1
+      "stamm": "FBAU 103",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBAU 103",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBAU",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBAU 202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBAU 202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBAU 202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBAU",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "FBAU 301",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "FBAU 301",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "FBAU 301",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "FBAU",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "FBH 12",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "FBH 11",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 17",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 11",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 16",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 11",
-      "gleise": 1
-    },
-    {
-      "name": "FBH 11",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH 11",
-      "gleise": 1
-    },
-    {
-      "name": "FBI 502",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI",
-      "gleise": 1
-    },
-    {
-      "name": "FBI 303",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI",
-      "gleise": 1
-    },
-    {
-      "name": "FBI 401",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 115",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 104",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 103",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 301",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 302",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N",
-      "gleise": 1
-    },
-    {
-      "name": "FBI N 116",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FBI N",
-      "gleise": 1
-    },
-    {
-      "name": "FHP N 204",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N",
-      "gleise": 1
-    },
-    {
-      "name": "FHP N 213",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N",
-      "gleise": 1
-    },
-    {
-      "name": "FHP N 211",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N",
-      "gleise": 1
-    },
-    {
-      "name": "FHP N 312",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FHP N",
-      "gleise": 1
-    },
-    {
-      "name": "FZW 201",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FZW",
-      "gleise": 1
-    },
-    {
-      "name": "FZW 884",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "FZW",
-      "gleise": 1
-    },
-    {
-      "name": "RGCH 303",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RGCH",
-      "gleise": 1
-    },
-    {
-      "name": "RGCH 302",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RGCH",
-      "gleise": 1
-    },
-    {
-      "name": "RGCH 301",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RGCH",
-      "gleise": 1
-    },
-    {
-      "name": "RHCH 1",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RHCH",
-      "gleise": 1
-    },
-    {
-      "name": "RHCH 2",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RHCH",
-      "gleise": 1
-    },
-    {
-      "name": "RHCH 3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RHCH",
-      "gleise": 1
-    },
-    {
-      "name": "RLD 403",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RLD",
-      "gleise": 1
-    },
-    {
-      "name": "RLD 401",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RLD",
-      "gleise": 1
-    },
-    {
-      "name": "RLD 402",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RLD",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 110",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 101",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 108",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 101",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 103",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 101",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 101",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 101",
-      "gleise": 1
-    },
-    {
-      "name": "RWE 102",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE 101",
-      "gleise": 1
-    },
-    {
       "name": "FBH",
-      "typ": "Bft",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH"
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "FBH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBH",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "FBH 11",
-      "typ": "Bft",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH"
+      "stamm": "FBH 11",
+      "typ": "Gl"
     },
     {
-      "name": "FBH 502",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 11",
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "FBH 11",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "name": "FBH 11",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "FBH",
-      "gleise": 1
+      "typ": "Bft"
     },
     {
-      "name": "FBH 503",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 12",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH",
-      "gleise": 1
+      "stamm": "FBH 12",
+      "typ": "Gl"
     },
     {
-      "name": "FBH 504",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 12",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "FBH",
-      "gleise": 1
+      "stamm": "FBH 11",
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBH 16",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBH 11",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBH 17",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBH 11",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "FBH 501",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "FBH 501",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "FBH 501",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "FBH",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "RWE 4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 502",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE",
-      "gleise": 1
+      "stamm": "FBH 502",
+      "typ": "Gl"
     },
     {
-      "name": "RWE 6",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 502",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE",
-      "gleise": 1
+      "stamm": "FBH",
+      "typ": "Bs"
     },
     {
-      "name": "RWE 11",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 503",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE",
-      "gleise": 1
+      "stamm": "FBH 503",
+      "typ": "Gl"
     },
     {
-      "name": "RWE 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 503",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE",
-      "gleise": 1
+      "stamm": "FBH",
+      "typ": "Bs"
     },
     {
-      "name": "RWE 5",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 504",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE",
-      "gleise": 1
+      "stamm": "FBH 504",
+      "typ": "Gl"
     },
     {
-      "name": "RWE 1",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBH 504",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE",
-      "gleise": 1
+      "stamm": "FBH",
+      "typ": "Bs"
     },
     {
-      "name": "RWE 3",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "FBI",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "FBI",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI 303",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI 303",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI 303",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI 401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI 401",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI 401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI 502",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI 502",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI 502",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FBI N",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FBI N",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 103",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N 103",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 103",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 104",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N 104",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 104",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 115",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N 115",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 115",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 116",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N 116",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 116",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 301",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N 301",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 301",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N 302",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FBI N 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FBI N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FHP N",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FHP N",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FHP N 204",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N 204",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FHP N 204",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FHP N 211",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N 211",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FHP N 211",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FHP N 213",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N 213",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FHP N 213",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FHP N 312",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N 312",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FHP N 312",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FHP N",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FZW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "FZW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FZW",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FZW 201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FZW 201",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FZW 201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FZW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FZW 884",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FZW 884",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "FZW 884",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "FZW",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Fürth (Odenwald)",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fürth (Odenwald)",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fürth (Odenwald)",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Heppenheim",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Heppenheim",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Heppenheim",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Heppenheim",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Heppenheim",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Heppenheim",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Heppenheim",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hähnlein-Alsbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hähnlein-Alsbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hähnlein-Alsbach",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hähnlein-Alsbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hähnlein-Alsbach",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hähnlein-Alsbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hähnlein-Alsbach",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Laudenbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Laudenbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Laudenbach",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Laudenbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Laudenbach",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Laudenbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Laudenbach",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lützelsachsen",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lützelsachsen",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lützelsachsen",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lützelsachsen",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lützelsachsen",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lützelsachsen",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lützelsachsen",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MA-Friedrichsfeld",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "MA-Friedrichsfeld",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MA-Friedrichsfeld",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RGCH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RGCH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RGCH",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RGCH 301",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RGCH 301",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RGCH 301",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RGCH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RGCH 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RGCH 302",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RGCH 302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RGCH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RGCH 303",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RGCH 303",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RGCH 303",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RGCH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RHCH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RHCH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHCH",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHCH 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHCH 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHCH 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHCH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHCH 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHCH 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHCH 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHCH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHCH 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHCH 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RHCH 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RHCH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RLD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RLD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RLD",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RLD 401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RLD 401",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RLD 401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RLD",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RLD 402",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RLD 402",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RLD 402",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RLD",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RLD 403",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RLD 403",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RLD 403",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RLD",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
       "name": "RWE",
-      "typ": "Bft",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "RWE"
+      "typ": "Bf"
     },
     {
-      "name": "RWE 101",
-      "typ": "Bft",
       "auto": false,
+      "flags": "",
+      "name": "RWE",
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
       "flags": "",
-      "stamm": "RWE"
+      "gleise": 1,
+      "name": "RWE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 101",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 101",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RWE 101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 102",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 101",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 103",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 103",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 103",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 101",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 108",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 108",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 108",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 101",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 110",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 110",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 110",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 101",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RWE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RWE",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Sulzbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Sulzbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sulzbach",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sulzbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sulzbach",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sulzbach",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sulzbach",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Viernheim",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Viernheim",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Viernheim",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
-      "name": "MA-Friedrichsfeld - Darmstadt",
-      "haupt": true,
-      "ordnung": 1,
       "auto": false,
+      "haupt": true,
+      "name": "MA-Friedrichsfeld - Darmstadt",
+      "ordnung": 1,
       "stationen": [
         "Anst MA-Friedrichsfeld",
         "Bf RLD",
@@ -1451,10 +1456,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "deutschland",
-  "_aid": 67,
-  "_build": 5851,
-  "_name": "Bergstraße 2024",
-  "_region": "Baden-Württemberg 2024",
-  "_version": 3
+  "zugschema": "deutschland"
 }

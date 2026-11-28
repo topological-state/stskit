@@ -1,10 +1,19 @@
 # Changelog
 
-## Nächstes Release
+## 2.4.0
 
 ### Features
 
 - Sortieren und Filtern im Ereignisticker
+
+### Behobene Fehler
+
+- Umgeleitete und ausfahrende Züge haben ein leeres Gleis
+
+### Beispielkonfigurationen
+
+- Verschiedene Streckendefinitionen Schweiz, Deutschland, Österreich, Skandinavien
+
 
 ## 2.3.0
 

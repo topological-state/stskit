@@ -1,0 +1,1170 @@
+{
+  "_aid": 1087,
+  "_build": 5851,
+  "_name": "Jemeppe-sur-Sambre",
+  "_region": "Belgien",
+  "_version": 3,
+  "default": true,
+  "elemente": [
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "sichtbar": true,
+      "stamm": "1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "1",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "2",
+      "sichtbar": true,
+      "stamm": "Jemeppe",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "30",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "30",
+      "sichtbar": true,
+      "stamm": "30",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "40",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "40",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "40",
+      "sichtbar": true,
+      "stamm": "Jemeppe",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "50",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "50",
+      "sichtbar": true,
+      "stamm": "50",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "60",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "60",
+      "sichtbar": true,
+      "stamm": "60",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "70",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "70",
+      "sichtbar": true,
+      "stamm": "70",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "80",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "80",
+      "sichtbar": true,
+      "stamm": "80",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "90",
+      "sichtbar": true,
+      "stamm": "40",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "90",
+      "sichtbar": true,
+      "stamm": "90",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "AU",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AU 1",
+      "sichtbar": true,
+      "stamm": "AU 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AU 1",
+      "sichtbar": true,
+      "stamm": "AU 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "AU 2",
+      "sichtbar": true,
+      "stamm": "AU",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AU 2",
+      "sichtbar": true,
+      "stamm": "AU 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AU 2",
+      "sichtbar": true,
+      "stamm": "AU 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AU 3",
+      "sichtbar": true,
+      "stamm": "AU 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "AU 3",
+      "sichtbar": true,
+      "stamm": "AU 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Aiseau",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Aiseau",
+      "sichtbar": true,
+      "stamm": "Aiseau",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Aiseau",
+      "sichtbar": true,
+      "stamm": "Aiseau",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Aiseau",
+      "sichtbar": true,
+      "stamm": "Aiseau",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Chapelle-Dieu",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Chapelle-Dieu",
+      "sichtbar": true,
+      "stamm": "Chapelle-Dieu",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Chapelle-Dieu",
+      "sichtbar": true,
+      "stamm": "Chapelle-Dieu",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Chapelle-Dieu",
+      "sichtbar": true,
+      "stamm": "Chapelle-Dieu",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Charleroi Sud",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Charleroi Sud",
+      "sichtbar": true,
+      "stamm": "Charleroi Sud",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Châtelet",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Châtelet",
+      "sichtbar": true,
+      "stamm": "Châtelet",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "FL",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "FL 1",
+      "sichtbar": true,
+      "stamm": "FL 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "FL 1",
+      "sichtbar": true,
+      "stamm": "FL 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "FL 2",
+      "sichtbar": true,
+      "stamm": "FL",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "FL 2",
+      "sichtbar": true,
+      "stamm": "FL 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "FL 2",
+      "sichtbar": true,
+      "stamm": "FL 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "FL 3",
+      "sichtbar": true,
+      "stamm": "FL 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "FL 3",
+      "sichtbar": true,
+      "stamm": "FL 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "FL 4",
+      "sichtbar": true,
+      "stamm": "FL 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "FL 4",
+      "sichtbar": true,
+      "stamm": "FL 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Farciennes",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Farciennes",
+      "sichtbar": true,
+      "stamm": "Farciennes",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Farciennes",
+      "sichtbar": true,
+      "stamm": "Farciennes",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Farciennes",
+      "sichtbar": true,
+      "stamm": "Farciennes",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Gembloux",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Gembloux",
+      "sichtbar": true,
+      "stamm": "Gembloux",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Glaceries Saint-Roch",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Glaceries Saint-Roch",
+      "sichtbar": true,
+      "stamm": "Glaceries Saint-Roch",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Inovyn Chemie",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Inovyn Chemie",
+      "sichtbar": true,
+      "stamm": "Inovyn Chemie",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Jemeppe",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Kurve Jemeppe",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Kurve Jemeppe",
+      "sichtbar": true,
+      "stamm": "Kurve Jemeppe",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Kurve Jemeppe",
+      "sichtbar": true,
+      "stamm": "Kurve Jemeppe",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Kurve Jemeppe",
+      "sichtbar": true,
+      "stamm": "Kurve Jemeppe",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LY",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LY 1",
+      "sichtbar": true,
+      "stamm": "LY",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LY 1",
+      "sichtbar": true,
+      "stamm": "LY 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LY 1",
+      "sichtbar": true,
+      "stamm": "LY 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LY 2",
+      "sichtbar": true,
+      "stamm": "LY 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LY 2",
+      "sichtbar": true,
+      "stamm": "LY 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LY 3",
+      "sichtbar": true,
+      "stamm": "LY 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LY 3",
+      "sichtbar": true,
+      "stamm": "LY 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LY 4",
+      "sichtbar": true,
+      "stamm": "LY 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LY 4",
+      "sichtbar": true,
+      "stamm": "LY 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ligny",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ligny",
+      "sichtbar": true,
+      "stamm": "Ligny",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ligny",
+      "sichtbar": true,
+      "stamm": "Ligny",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ligny",
+      "sichtbar": true,
+      "stamm": "Ligny",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lodelinsart",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lodelinsart",
+      "sichtbar": true,
+      "stamm": "Lodelinsart",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lodelinsart",
+      "sichtbar": true,
+      "stamm": "Lodelinsart",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lodelinsart",
+      "sichtbar": true,
+      "stamm": "Lodelinsart",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MT",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MT 1",
+      "sichtbar": true,
+      "stamm": "MT 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MT 1",
+      "sichtbar": true,
+      "stamm": "MT 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MT 2",
+      "sichtbar": true,
+      "stamm": "MT 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MT 2",
+      "sichtbar": true,
+      "stamm": "MT 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "MT 3",
+      "sichtbar": true,
+      "stamm": "MT",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MT 3",
+      "sichtbar": true,
+      "stamm": "MT 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MT 3",
+      "sichtbar": true,
+      "stamm": "MT 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Mazy",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Mazy",
+      "sichtbar": true,
+      "stamm": "Mazy",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mazy",
+      "sichtbar": true,
+      "stamm": "Mazy",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mazy",
+      "sichtbar": true,
+      "stamm": "Mazy",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Moustier",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Moustier",
+      "sichtbar": true,
+      "stamm": "Moustier",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Moustier",
+      "sichtbar": true,
+      "stamm": "Moustier",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Moustier",
+      "sichtbar": true,
+      "stamm": "Moustier",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ottignies",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Ottignies",
+      "sichtbar": true,
+      "stamm": "Ottignies",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ronet",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 2,
+      "name": "Ronet",
+      "sichtbar": true,
+      "stamm": "Ronet",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Solvay Chemie",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Solvay Chemie 1",
+      "sichtbar": true,
+      "stamm": "Solvay Chemie",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Solvay Chemie 2",
+      "sichtbar": true,
+      "stamm": "Solvay Chemie",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Steinbruch",
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Steinbruch",
+      "sichtbar": true,
+      "stamm": "Steinbruch",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "TA",
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 1",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 1",
+      "sichtbar": true,
+      "stamm": "TA 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 2",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 2",
+      "sichtbar": true,
+      "stamm": "TA 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 3",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 3",
+      "sichtbar": true,
+      "stamm": "TA 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "TA 4",
+      "sichtbar": true,
+      "stamm": "TA",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 4",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 4",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 4G",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 4a",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 5",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 5a",
+      "sichtbar": true,
+      "stamm": "TA 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 6",
+      "sichtbar": true,
+      "stamm": "TA 4",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "TA 6a",
+      "sichtbar": true,
+      "stamm": "TA 6",
+      "typ": "Gl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "Chatelet-Ronet",
+      "ordnung": 1,
+      "stationen": [
+        "Anst Châtelet",
+        "Bf Farciennes",
+        "Bf Aiseau",
+        "Bf TA",
+        "Bf AU",
+        "Bf Jemeppe",
+        "Bf MT",
+        "Bf Moustier",
+        "Anst Ronet"
+      ]
+    },
+    {
+      "auto": false,
+      "name": "Gembloux-Ronet",
+      "ordnung": 3,
+      "stationen": [
+        "Anst Gembloux",
+        "Bf Chapelle-Dieu",
+        "Bf Mazy",
+        "Bf Kurve Jemeppe",
+        "Bf MT",
+        "Bf Moustier",
+        "Anst Ronet"
+      ]
+    },
+    {
+      "auto": false,
+      "name": "Ottignies-Ronet",
+      "ordnung": 2,
+      "stationen": [
+        "Anst Ottignies",
+        "Bf LY",
+        "Bf Ligny",
+        "Bf FL",
+        "Bf AU",
+        "Bf Jemeppe",
+        "Bf MT",
+        "Bf Moustier",
+        "Anst Ronet"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "benelux"
+}

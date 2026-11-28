@@ -1,1514 +1,1519 @@
 {
+  "_aid": 1661,
+  "_build": 5851,
+  "_name": "Melun",
+  "_region": "Île-de-France",
+  "_version": 3,
   "default": true,
   "elemente": [
     {
-      "name": "Bois le Roi",
-      "typ": "Bf",
       "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Boissise-le-Roi",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Boussy-st-Antoine",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Brunoy",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Cesson",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Coudray-Montceaux",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DHL Nord",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DHL Sud",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Fontainebleau-Forêt",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Garage CBV",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Héricy",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Le Mée",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Le Plessis-Chenet",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "LGV",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Lieusaint-Moissy",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Moret",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ponthierry-Pringy",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Savigny-le-Temple",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "St-Fargeau",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Voves",
-      "typ": "Bf",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Garage Melun",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Melun",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "CBV",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "A",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "A",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "1",
-      "typ": "Gl",
-      "auto": true,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "1",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
-      "name": "2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "2",
-      "gleise": 1
-    },
-    {
-      "name": "9",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "9",
-      "gleise": 1
-    },
-    {
-      "name": "3",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3",
-      "gleise": 1
-    },
-    {
-      "name": "4",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "4",
-      "gleise": 1
-    },
-    {
-      "name": "5",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "5",
-      "gleise": 1
-    },
-    {
-      "name": "7",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "7",
-      "gleise": 1
-    },
-    {
-      "name": "6",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "6",
-      "gleise": 1
-    },
-    {
-      "name": "8",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "8",
-      "gleise": 1
-    },
-    {
-      "name": "12-16",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "12",
-      "gleise": 1
-    },
-    {
-      "name": "Bois le Roi",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bois le Roi"
-    },
-    {
-      "name": "Bois le Roi",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bois le Roi",
-      "gleise": 1
-    },
-    {
-      "name": "Bois le Roi",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Bois le Roi",
-      "gleise": 1
-    },
-    {
-      "name": "Boissise-le-Roi",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Boissise-le-Roi"
-    },
-    {
-      "name": "Boissise-le-Roi",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Boissise-le-Roi",
-      "gleise": 1
-    },
-    {
-      "name": "Boissise-le-Roi",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Boissise-le-Roi",
-      "gleise": 1
-    },
-    {
-      "name": "Boussy-st-Antoine",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Boussy-st-Antoine"
-    },
-    {
-      "name": "Boussy-st-Antoine",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Boussy-st-Antoine",
-      "gleise": 1
-    },
-    {
-      "name": "Boussy-st-Antoine",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Boussy-st-Antoine",
-      "gleise": 1
-    },
-    {
-      "name": "Brunoy",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brunoy"
-    },
-    {
-      "name": "Brunoy",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brunoy",
-      "gleise": 1
-    },
-    {
-      "name": "Brunoy",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Brunoy",
-      "gleise": 1
-    },
-    {
-      "name": "CBV A",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV A",
-      "gleise": 1
-    },
-    {
-      "name": "CBV 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV 2",
-      "gleise": 1
-    },
-    {
-      "name": "CBV 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV 1",
-      "gleise": 1
-    },
-    {
-      "name": "Cesson",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesson"
-    },
-    {
-      "name": "Cesson",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesson",
-      "gleise": 1
-    },
-    {
-      "name": "Cesson",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Cesson",
-      "gleise": 1
-    },
-    {
-      "name": "Coudray-Montceaux",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Coudray-Montceaux"
-    },
-    {
-      "name": "Coudray-Montceaux",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Coudray-Montceaux",
-      "gleise": 1
-    },
-    {
-      "name": "Coudray-Montceaux",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Coudray-Montceaux",
-      "gleise": 1
-    },
-    {
-      "name": "DHL Nord",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DHL Nord"
-    },
-    {
-      "name": "DHL Nord",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DHL Nord",
-      "gleise": 1
-    },
-    {
-      "name": "DHL Nord",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DHL Nord",
-      "gleise": 1
-    },
-    {
-      "name": "DHL Sud",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DHL Sud"
-    },
-    {
-      "name": "DHL Sud",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DHL Sud",
-      "gleise": 1
-    },
-    {
-      "name": "DHL Sud",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DHL Sud",
-      "gleise": 1
-    },
-    {
-      "name": "Fontainebleau-Forêt",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Fontainebleau-Forêt"
-    },
-    {
-      "name": "Fontainebleau-Forêt",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Fontainebleau-Forêt",
-      "gleise": 1
-    },
-    {
-      "name": "Fontainebleau-Forêt",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Fontainebleau-Forêt",
-      "gleise": 1
-    },
-    {
-      "name": "Garage CBV",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage CBV"
-    },
-    {
-      "name": "Garage CBV",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage CBV",
-      "gleise": 1
-    },
-    {
-      "name": "Garage CBV",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage CBV",
-      "gleise": 1
-    },
-    {
-      "name": "Héricy",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Héricy"
-    },
-    {
-      "name": "Héricy",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Héricy",
-      "gleise": 1
-    },
-    {
-      "name": "Héricy",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Héricy",
-      "gleise": 1
-    },
-    {
-      "name": "Le Mée 1",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée"
-    },
-    {
-      "name": "Le Mée 2",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée"
-    },
-    {
-      "name": "Le Mée 1",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée 1",
-      "gleise": 1
-    },
-    {
-      "name": "Le Mée 1Bis",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée 1",
-      "gleise": 1
-    },
-    {
-      "name": "Le Mée 1",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée 1",
-      "gleise": 1
-    },
-    {
-      "name": "Le Mée 2",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée 2",
-      "gleise": 1
-    },
-    {
-      "name": "Le Mée 2Bis",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée 2",
-      "gleise": 1
-    },
-    {
-      "name": "Le Mée 2",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée 2",
-      "gleise": 1
-    },
-    {
-      "name": "Le Plessis-Chenet",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Plessis-Chenet"
-    },
-    {
-      "name": "Le Plessis-Chenet",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Plessis-Chenet",
-      "gleise": 1
-    },
-    {
-      "name": "Le Plessis-Chenet",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Plessis-Chenet",
-      "gleise": 1
-    },
-    {
-      "name": "LGV",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LGV"
-    },
-    {
-      "name": "LGV",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LGV",
-      "gleise": 1
-    },
-    {
-      "name": "LGV",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LGV",
-      "gleise": 1
-    },
-    {
-      "name": "Lieusaint-Moissy",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lieusaint-Moissy"
-    },
-    {
-      "name": "Lieusaint-Moissy",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lieusaint-Moissy",
-      "gleise": 1
-    },
-    {
-      "name": "Lieusaint-Moissy",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Lieusaint-Moissy",
-      "gleise": 1
-    },
-    {
-      "name": "Moret",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Moret"
-    },
-    {
-      "name": "Moret",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Moret",
-      "gleise": 1
-    },
-    {
-      "name": "Moret",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Moret",
-      "gleise": 1
-    },
-    {
-      "name": "Ponthierry-Pringy",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ponthierry-Pringy"
-    },
-    {
-      "name": "Ponthierry-Pringy",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ponthierry-Pringy",
-      "gleise": 1
-    },
-    {
-      "name": "Ponthierry-Pringy",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ponthierry-Pringy",
-      "gleise": 1
-    },
-    {
-      "name": "Savigny-le-Temple",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Savigny-le-Temple"
-    },
-    {
-      "name": "Savigny-le-Temple",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Savigny-le-Temple",
-      "gleise": 1
-    },
-    {
-      "name": "Savigny-le-Temple",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Savigny-le-Temple",
-      "gleise": 1
-    },
-    {
-      "name": "St-Fargeau",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "St-Fargeau"
-    },
-    {
-      "name": "St-Fargeau",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "St-Fargeau",
-      "gleise": 1
-    },
-    {
-      "name": "St-Fargeau",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "St-Fargeau",
-      "gleise": 1
-    },
-    {
-      "name": "Voves",
-      "typ": "Bft",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Voves"
-    },
-    {
-      "name": "Voves",
-      "typ": "Bs",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Voves",
-      "gleise": 1
-    },
-    {
-      "name": "Voves",
-      "typ": "Gl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Voves",
-      "gleise": 1
-    },
-    {
-      "name": "Garage CBV",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "LGV Sud-Est",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Garage",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Moret",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "VSG",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DHL Sud",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "DHL Nord",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Corbeil Essonnes",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Héricy",
-      "typ": "Anst",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Garage CBV",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage CBV",
-      "gleise": 1
-    },
-    {
-      "name": "LGV Sud-Est 1",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LGV Sud-Est",
-      "gleise": 1
-    },
-    {
-      "name": "LGV Sud-Est 2",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "LGV Sud-Est",
-      "gleise": 1
-    },
-    {
-      "name": "Garage 12-16",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage",
-      "gleise": 1
-    },
-    {
-      "name": "Moret 1",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Moret",
-      "gleise": 1
-    },
-    {
-      "name": "Moret 2",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Moret",
-      "gleise": 1
-    },
-    {
-      "name": "VSG 1Bis",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "VSG",
-      "gleise": 1
-    },
-    {
-      "name": "VSG 1",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "VSG",
-      "gleise": 1
-    },
-    {
-      "name": "VSG 2",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "VSG",
-      "gleise": 1
-    },
-    {
-      "name": "VSG 2Bis",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "VSG",
-      "gleise": 1
-    },
-    {
-      "name": "DHL Sud",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DHL Sud",
-      "gleise": 1
-    },
-    {
-      "name": "DHL Nord",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "DHL Nord",
-      "gleise": 1
-    },
-    {
-      "name": "Corbeil Essonnes",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Corbeil Essonnes",
-      "gleise": 1
-    },
-    {
-      "name": "Héricy",
-      "typ": "Agl",
-      "auto": true,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Héricy",
-      "gleise": 1
-    },
-    {
-      "name": "Garage Melun",
-      "typ": "Bft",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Garage Melun"
-    },
-    {
-      "name": "Garage 12",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun"
-    },
-    {
-      "name": "Melun",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Melun"
-    },
-    {
-      "name": "CBV",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV"
-    },
-    {
-      "name": "CBV A",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV",
-      "gleise": 1
-    },
-    {
-      "name": "CBV 2",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV",
-      "gleise": 1
-    },
-    {
-      "name": "CBV 1",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV",
-      "gleise": 1
-    },
-    {
-      "name": "CBV 1bis",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV",
-      "gleise": 1
-    },
-    {
-      "name": "CBV 2bis",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV",
-      "gleise": 1
-    },
-    {
-      "name": "A",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Melun",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Melun",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "2",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Melun",
-      "gleise": 1
-    },
-    {
-      "name": "1C",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Melun",
-      "gleise": 1
-    },
-    {
-      "name": "1bis",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Melun",
-      "gleise": 1
-    },
-    {
-      "name": "2C",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Melun",
-      "gleise": 1
-    },
-    {
-      "name": "2bis",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Melun",
-      "gleise": 1
-    },
-    {
-      "name": "9",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun",
-      "gleise": 1
-    },
-    {
-      "name": "3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun",
-      "gleise": 1
-    },
-    {
-      "name": "4",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun",
-      "gleise": 1
-    },
-    {
-      "name": "5",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun",
-      "gleise": 1
-    },
-    {
-      "name": "7",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun",
-      "gleise": 1
-    },
-    {
-      "name": "6",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun",
-      "gleise": 1
-    },
-    {
-      "name": "8",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun",
-      "gleise": 1
-    },
-    {
-      "name": "3 Garage",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Garage Melun",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "12",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Garage 12",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "CBV 1bis",
-      "typ": "Gl",
-      "auto": false,
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "12-16",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "CBV 1bis",
-      "gleise": 1
+      "stamm": "12",
+      "typ": "Gl"
     },
     {
-      "name": "CBV 2bis",
-      "typ": "Gl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "CBV 2bis",
-      "gleise": 1
-    },
-    {
-      "name": "3 Garage",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "3 Garage",
-      "gleise": 1
-    },
-    {
-      "name": "Le Mée 1Bis",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée 1Bis",
-      "gleise": 1
-    },
-    {
-      "name": "Le Mée 2Bis",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Le Mée 2Bis",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "1C",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "1C",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "1C",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "1bis",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "1bis",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "1bis",
-      "gleise": 1
+      "typ": "Gl"
     },
     {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "2C",
-      "typ": "Gl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "2C",
-      "gleise": 1
+      "stamm": "Melun",
+      "typ": "Bs"
     },
     {
-      "name": "2bis",
-      "typ": "Gl",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2C",
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "2C",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "2bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "2bis",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "2bis",
-      "gleise": 1
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3 Garage",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "3 Garage",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "3 Garage",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "9",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "9",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "A",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Melun",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bois le Roi",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bois le Roi",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bois le Roi",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bois le Roi",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bois le Roi",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bois le Roi",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bois le Roi",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Boissise-le-Roi",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Boissise-le-Roi",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boissise-le-Roi",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Boissise-le-Roi",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boissise-le-Roi",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Boissise-le-Roi",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boissise-le-Roi",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Boussy-st-Antoine",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Boussy-st-Antoine",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boussy-st-Antoine",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Boussy-st-Antoine",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boussy-st-Antoine",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Boussy-st-Antoine",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Boussy-st-Antoine",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brunoy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Brunoy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brunoy",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brunoy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brunoy",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Brunoy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Brunoy",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CBV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CBV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV 1bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV 1bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV 1bis",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV 2bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV 2bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV 2bis",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV A",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CBV A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CBV",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cesson",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Cesson",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesson",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cesson",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesson",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cesson",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cesson",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Corbeil Essonnes",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Corbeil Essonnes",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Corbeil Essonnes",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Coudray-Montceaux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Coudray-Montceaux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Coudray-Montceaux",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Coudray-Montceaux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Coudray-Montceaux",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Coudray-Montceaux",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Coudray-Montceaux",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DHL Nord",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DHL Nord",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DHL Nord",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DHL Nord",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DHL Nord",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DHL Nord",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DHL Nord",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DHL Nord",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DHL Nord",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DHL Nord",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DHL Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DHL Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DHL Sud",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DHL Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DHL Sud",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DHL Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DHL Sud",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DHL Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DHL Sud",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DHL Sud",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Fontainebleau-Forêt",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Fontainebleau-Forêt",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fontainebleau-Forêt",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fontainebleau-Forêt",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fontainebleau-Forêt",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fontainebleau-Forêt",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fontainebleau-Forêt",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Garage",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Garage 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Garage 12-16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Garage CBV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Garage CBV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage CBV",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Garage CBV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage CBV",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Garage CBV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage CBV",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Garage CBV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Garage CBV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage CBV",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Garage Melun",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Garage Melun",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Garage Melun",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Héricy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Héricy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Héricy",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Héricy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Héricy",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Héricy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Héricy",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Héricy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Héricy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Héricy",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LGV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LGV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LGV",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LGV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LGV",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LGV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LGV",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LGV Sud-Est",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LGV Sud-Est 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LGV Sud-Est",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LGV Sud-Est 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LGV Sud-Est",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Le Mée",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Le Mée 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Mée 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Mée 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Mée 1Bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Mée 1Bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée 1Bis",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Le Mée 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Mée 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Mée 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Mée 2Bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Mée 2Bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Mée 2Bis",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Le Plessis-Chenet",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Le Plessis-Chenet",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Plessis-Chenet",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Plessis-Chenet",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Plessis-Chenet",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Le Plessis-Chenet",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Le Plessis-Chenet",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lieusaint-Moissy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Lieusaint-Moissy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lieusaint-Moissy",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lieusaint-Moissy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lieusaint-Moissy",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lieusaint-Moissy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lieusaint-Moissy",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Melun",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Melun",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Melun",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Moret",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Moret",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Moret",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Moret",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Moret",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Moret",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Moret",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Moret",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Moret 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Moret",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Moret 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Moret",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ponthierry-Pringy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Ponthierry-Pringy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ponthierry-Pringy",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ponthierry-Pringy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ponthierry-Pringy",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ponthierry-Pringy",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ponthierry-Pringy",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Savigny-le-Temple",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Savigny-le-Temple",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Savigny-le-Temple",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Savigny-le-Temple",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Savigny-le-Temple",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Savigny-le-Temple",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Savigny-le-Temple",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "St-Fargeau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "St-Fargeau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "St-Fargeau",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "St-Fargeau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "St-Fargeau",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "St-Fargeau",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "St-Fargeau",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "VSG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "VSG 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "VSG",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "VSG 1Bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "VSG",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "VSG 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "VSG",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "VSG 2Bis",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "VSG",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Voves",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Voves",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Voves",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Voves",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Voves",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Voves",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Voves",
+      "typ": "Gl"
     }
   ],
   "strecken": [
     {
-      "name": "Corbeil Essonnes-Héricy",
-      "haupt": false,
-      "ordnung": 1,
       "auto": false,
+      "haupt": false,
+      "name": "Corbeil Essonnes-Héricy",
+      "ordnung": 1,
       "stationen": [
         "Anst Corbeil Essonnes",
         "Bf Le Plessis-Chenet",
@@ -1522,10 +1527,10 @@
       ]
     },
     {
-      "name": "Corbeil Essonnes-Moret",
-      "haupt": false,
-      "ordnung": 2,
       "auto": false,
+      "haupt": false,
+      "name": "Corbeil Essonnes-Moret",
+      "ordnung": 2,
       "stationen": [
         "Anst Corbeil Essonnes",
         "Bf Le Plessis-Chenet",
@@ -1542,10 +1547,10 @@
       ]
     },
     {
-      "name": "VSG-Héricy",
-      "haupt": false,
-      "ordnung": 3,
       "auto": false,
+      "haupt": false,
+      "name": "VSG-Héricy",
+      "ordnung": 3,
       "stationen": [
         "Anst VSG",
         "Bf Brunoy",
@@ -1561,10 +1566,10 @@
       ]
     },
     {
-      "name": "VSG-Moret",
-      "haupt": true,
-      "ordnung": 4,
       "auto": false,
+      "haupt": true,
+      "name": "VSG-Moret",
+      "ordnung": 4,
       "stationen": [
         "Anst VSG",
         "Bf Brunoy",
@@ -1583,10 +1588,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "frankreich",
-  "_aid": 1661,
-  "_build": 5851,
-  "_name": "Melun",
-  "_region": "Île-de-France",
-  "_version": 3
+  "zugschema": "frankreich"
 }

@@ -1,328 +1,1613 @@
 {
-    "_aid": 89,
-    "_build": 5851,
-    "_name": "Jenbach",
-    "_region": "\u00d6sterreich West",
-    "_version": 2,
-    "anschlussgruppen": {
-        "205": {
-            "__class__": "Set",
-            "data": [
-                "205"
-            ]
-        },
-        "Binderholz": {
-            "__class__": "Set",
-            "data": [
-                "Binderholz"
-            ]
-        },
-        "Gubert": {
-            "__class__": "Set",
-            "data": [
-                "Gubert"
-            ]
-        },
-        "Hall in Tirol": {
-            "__class__": "Set",
-            "data": [
-                "Hall in Tirol"
-            ]
-        },
-        "Holzverladung": {
-            "__class__": "Set",
-            "data": [
-                "Holzverladung"
-            ]
-        },
-        "Rundholz": {
-            "__class__": "Set",
-            "data": [
-                "Rundholz"
-            ]
-        },
-        "Stra\u00df i. Z.": {
-            "__class__": "Set",
-            "data": [
-                "Stra\u00df i. Z."
-            ]
-        },
-        "Tyrolit": {
-            "__class__": "Set",
-            "data": [
-                "Tyrolit"
-            ]
-        },
-        "W\u00f6rgl": {
-            "__class__": "Set",
-            "data": [
-                "W\u00f6rgl"
-            ]
-        },
-        "Z Abstellung": {
-            "__class__": "Set",
-            "data": [
-                "Z Abstellung"
-            ]
-        },
-        "Z Lok": {
-            "__class__": "Set",
-            "data": [
-                "Z Lok"
-            ]
-        }
+  "_aid": 89,
+  "_build": 5851,
+  "_name": "Jenbach",
+  "_region": "Österreich West",
+  "_version": 3,
+  "default": false,
+  "elemente": [
+    {
+      "auto": false,
+      "flags": "",
+      "name": "205",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "Bri H1": {
-            "__class__": "Set",
-            "data": [
-                "Bri H1"
-            ]
-        },
-        "EA Bri": {
-            "__class__": "Set",
-            "data": [
-                "EA Bri"
-            ]
-        },
-        "Fw": {
-            "__class__": "Set",
-            "data": [
-                "Fw101",
-                "Fw102",
-                "Fw204",
-                "Fw401",
-                "Fw303",
-                "Fw201",
-                "Fw203G",
-                "Fw202",
-                "Fw204G",
-                "Fw402",
-                "Fw203",
-                "Fw202G",
-                "Fw201G"
-            ]
-        },
-        "Jb H1": {
-            "__class__": "Set",
-            "data": [
-                "Jb H1"
-            ]
-        },
-        "Jb": {
-            "__class__": "Set",
-            "data": [
-                "Jb102",
-                "Jb101",
-                "Jb103",
-                "Jb201",
-                "Jb301",
-                "Jb304",
-                "Jb321",
-                "Jb322",
-                "Jb305",
-                "Jb302",
-                "Jb303",
-                "Jb203",
-                "Jb204",
-                "Jb204G",
-                "Jb205",
-                "Jb202G",
-                "Jb201G",
-                "Jb203G",
-                "Jb314",
-                "Jb202",
-                "Jb307",
-                "Jb309"
-            ]
-        },
-        "Sw H1H": {
-            "__class__": "Set",
-            "data": [
-                "Sw H1H"
-            ]
-        },
-        "Sw H2": {
-            "__class__": "Set",
-            "data": [
-                "Sw H2"
-            ]
-        },
-        "Sw": {
-            "__class__": "Set",
-            "data": [
-                "Sw102",
-                "Sw101",
-                "Sw201G",
-                "Sw202G",
-                "Sw203",
-                "Sw201",
-                "Sw206",
-                "Sw301",
-                "Sw206G",
-                "Sw204",
-                "Sw302",
-                "Sw304",
-                "Sw204G",
-                "Sw203G",
-                "Sw202"
-            ]
-        },
-        "Z01": {
-            "__class__": "Set",
-            "data": [
-                "Z01",
-                "Z03",
-                "Z05",
-                "Z02",
-                "Z12",
-                "Z31",
-                "Z24o",
-                "Z22o",
-                "Z22w",
-                "Z24w",
-                "Z26o",
-                "Z26w",
-                "Lokwende"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "205",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "205",
+      "typ": "Agl"
     },
-    "hauptstrecke": "W\u00f6rgl-Hall in Tirol",
-    "sektoren": {
-        "Fw201": {
-            "__class__": "Set",
-            "data": [
-                "Fw201",
-                "Fw201G"
-            ]
-        },
-        "Fw202": {
-            "__class__": "Set",
-            "data": [
-                "Fw202G",
-                "Fw202"
-            ]
-        },
-        "Fw203": {
-            "__class__": "Set",
-            "data": [
-                "Fw203",
-                "Fw203G",
-                "Fw303"
-            ]
-        },
-        "Fw204": {
-            "__class__": "Set",
-            "data": [
-                "Fw204",
-                "Fw204G"
-            ]
-        },
-        "Jb201": {
-            "__class__": "Set",
-            "data": [
-                "Jb201",
-                "Jb201G",
-                "Jb301"
-            ]
-        },
-        "Jb202": {
-            "__class__": "Set",
-            "data": [
-                "Jb202G",
-                "Jb202",
-                "Jb302"
-            ]
-        },
-        "Jb203": {
-            "__class__": "Set",
-            "data": [
-                "Jb203G",
-                "Jb203",
-                "Jb303"
-            ]
-        },
-        "Jb204": {
-            "__class__": "Set",
-            "data": [
-                "Jb204",
-                "Jb204G",
-                "Jb304"
-            ]
-        },
-        "Sw201": {
-            "__class__": "Set",
-            "data": [
-                "Sw201G",
-                "Sw201"
-            ]
-        },
-        "Sw202": {
-            "__class__": "Set",
-            "data": [
-                "Sw202G",
-                "Sw202"
-            ]
-        },
-        "Sw203": {
-            "__class__": "Set",
-            "data": [
-                "Sw203",
-                "Sw203G"
-            ]
-        },
-        "Sw204": {
-            "__class__": "Set",
-            "data": [
-                "Sw204",
-                "Sw204G"
-            ]
-        },
-        "Sw206": {
-            "__class__": "Set",
-            "data": [
-                "Sw206G",
-                "Sw206"
-            ]
-        },
-        "Z22": {
-            "__class__": "Set",
-            "data": [
-                "Z22w",
-                "Z22o"
-            ]
-        },
-        "Z24": {
-            "__class__": "Set",
-            "data": [
-                "Z24o",
-                "Z24w"
-            ]
-        },
-        "Z26": {
-            "__class__": "Set",
-            "data": [
-                "Z26o",
-                "Z26w"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Binderholz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "strecken": {
-        "W\u00f6rgl-Hall in Tirol": [
-            "W\u00f6rgl",
-            "EA Bri",
-            "Bri H1",
-            "Jb",
-            "Jb H1",
-            "Sw",
-            "Sw H1H",
-            "Sw H2",
-            "Fw",
-            "Fw201",
-            "Hall in Tirol"
-        ]
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Binderholz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Binderholz",
+      "typ": "Agl"
     },
-    "streckenmarkierung": [],
-    "zugschema": "deutschland"
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Bri H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Bri H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bri H1",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bri H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bri H1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Bri H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Bri H1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "EA Bri",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "EA Bri",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Bri",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "EA Bri",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Bri",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "EA Bri",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "EA Bri",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Fw",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw101",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw102",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Fw102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw102",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw102",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw201",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw201G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw201",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Fw202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw202G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw203",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw203",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw203",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw203G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw203",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw204",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw204",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw204",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw204G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw204",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw303",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw203",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw401",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw402",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw402",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Fw402",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Fw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Gubert",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Gubert",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Gubert",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hall in Tirol",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Hall in Tirol",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hall in Tirol",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Holzverladung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Holzverladung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Holzverladung",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Jb",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Jb H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Jb H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb H1",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb H1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb H1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb101",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb102",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Jb102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb102",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb102",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb103",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb103",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb103",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb102",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb201",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb201G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb201",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb202G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb203",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb203",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb203",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb203G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb203",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb204",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb204",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb204",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb204G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb204",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb205",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb205",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb205",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb301",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb201",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb303",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb203",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb304",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb204",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb305",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb205",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Jb307",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb307",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb307",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb307",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb307",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Jb309",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb309",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb309",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb309",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb309",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb314",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb314",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb314",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb321",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb321",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb321",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Jb322",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb322",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Jb322",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Jb322",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lokwende",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lokwende",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Lokwende",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Lokwende",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Lokwende",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Rundholz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rundholz",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rundholz",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Straß i. Z.",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Straß i. Z.",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Straß i. Z.",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Sw",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Sw H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Sw H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw H1",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw H1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw H1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw H1H",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw H1",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Sw H2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Sw H2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw H2",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw H2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw H2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw H2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw H2",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Sw101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw101",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw101",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw102",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw101",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw201",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw201G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw201",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Sw202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw202G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw203",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw203",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw203",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw203G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw203",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw204",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw204",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw204",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw204G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw204",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw206",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw206",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw206",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw206G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw206",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw301",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw301",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw301",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw302",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw302",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw304",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw304",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Sw304",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Sw202",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Tyrolit",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Tyrolit",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Tyrolit",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Wörgl",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Wörgl",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Wörgl",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Z",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Z Abstellung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z Abstellung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z Abstellung",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Z Lok",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z Lok",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z Lok",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z01",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z01",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z01",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z03",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z02",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z02",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z02",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z03",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Z03",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z03",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z03",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z03",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z03",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z05",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z05",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z05",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z03",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Z12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z12",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z12",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Z22",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z22",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z22",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z22o",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z22",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z22w",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z22",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z24",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z22",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z24o",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z24",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z24w",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z24",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Z26",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z26",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z26",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z26o",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z26",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z26w",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z26",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Z31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z31",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Z31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Z31",
+      "typ": "Gl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "Wörgl-Hall in Tirol",
+      "ordnung": 1,
+      "stationen": [
+        "Anst Wörgl",
+        "Bf EA Bri",
+        "Bf Bri H1",
+        "Bf Jb",
+        "Bf Jb H1",
+        "Bf Sw",
+        "Bf Sw H1",
+        "Bf Sw H2",
+        "Bf Fw",
+        "Anst Hall in Tirol"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "deutschland"
 }

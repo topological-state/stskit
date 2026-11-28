@@ -1,1402 +1,1408 @@
 {
+  "_aid": 860,
+  "_build": 5851,
+  "_name": "Rovereto/Domegliara",
+  "_region": "Triveneto",
+  "_version": 3,
   "default": false,
   "elemente": [
     {
-      "name": "Ala",
-      "typ": "Bf",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Avio",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Borghetto",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Dolce",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Domegliara",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Durchfahrt Trento",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Mattarello",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Mori",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Parona",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Peri",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Rovereto",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Serravalle",
-      "typ": "Bf",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ala",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala"
-    },
-    {
-      "name": "Ala 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala 4",
-      "gleise": 1
-    },
-    {
-      "name": "Ala 4G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala 4",
-      "gleise": 1
-    },
-    {
-      "name": "Ala 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala 1",
-      "gleise": 1
-    },
-    {
-      "name": "Ala 1G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala 1",
-      "gleise": 1
-    },
-    {
-      "name": "Ala 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala 2",
-      "gleise": 1
-    },
-    {
-      "name": "Ala 2G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala 2",
-      "gleise": 1
-    },
-    {
-      "name": "Ala 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala 3",
-      "gleise": 1
-    },
-    {
-      "name": "Ala 3G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala 3",
-      "gleise": 1
-    },
-    {
-      "name": "Avio",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Avio"
-    },
-    {
-      "name": "Avio 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Avio 1",
-      "gleise": 1
-    },
-    {
-      "name": "Avio 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Avio 2",
-      "gleise": 1
-    },
-    {
-      "name": "Borghetto",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Borghetto"
-    },
-    {
-      "name": "Borghetto 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Borghetto 1",
-      "gleise": 1
-    },
-    {
-      "name": "Borghetto 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Borghetto 2",
-      "gleise": 1
-    },
-    {
-      "name": "Dolce",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dolce"
-    },
-    {
-      "name": "Dolce 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dolce 2",
-      "gleise": 1
-    },
-    {
-      "name": "Dolce 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Dolce 1",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara"
-    },
-    {
-      "name": "Domegliara 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 1",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 21",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 21",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 2",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 2G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 2",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 22",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 22",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 4",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 4G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 4",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 3",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 3G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 3",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 14",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 14",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 13",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 13",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 17",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 17",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 18",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara 18",
-      "gleise": 1
-    },
-    {
-      "name": "Durchfahrt Trento",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Durchfahrt Trento"
-    },
-    {
-      "name": "Durchfahrt Trento",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Durchfahrt Trento",
-      "gleise": 1
-    },
-    {
-      "name": "Durchfahrt Trento",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Durchfahrt Trento",
-      "gleise": 1
-    },
-    {
-      "name": "Mattarello",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mattarello"
-    },
-    {
-      "name": "Mattarello 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mattarello 4",
-      "gleise": 1
-    },
-    {
-      "name": "Mattarello 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mattarello 2",
-      "gleise": 1
-    },
-    {
-      "name": "Mattarello 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mattarello 3",
-      "gleise": 1
-    },
-    {
-      "name": "Mattarello 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mattarello 1",
-      "gleise": 1
-    },
-    {
-      "name": "Mori",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mori"
-    },
-    {
-      "name": "Mori 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mori 4",
-      "gleise": 1
-    },
-    {
-      "name": "Mori 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mori 3",
-      "gleise": 1
-    },
-    {
-      "name": "Mori R1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Mori R1",
-      "gleise": 1
-    },
-    {
-      "name": "Parona",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Parona"
-    },
-    {
-      "name": "Parona 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Parona 4",
-      "gleise": 1
-    },
-    {
-      "name": "Parona 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Parona 1",
-      "gleise": 1
-    },
-    {
-      "name": "Parona 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Parona 2",
-      "gleise": 1
-    },
-    {
-      "name": "Parona 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Parona 3",
-      "gleise": 1
-    },
-    {
-      "name": "Peri",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri"
-    },
-    {
-      "name": "Peri 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri 1",
-      "gleise": 1
-    },
-    {
-      "name": "Peri 1G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri 1",
-      "gleise": 1
-    },
-    {
-      "name": "Peri 2G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri 2",
-      "gleise": 1
-    },
-    {
-      "name": "Peri 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri 2",
-      "gleise": 1
-    },
-    {
-      "name": "Peri 3G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri 3",
-      "gleise": 1
-    },
-    {
-      "name": "Peri 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri 3",
-      "gleise": 1
-    },
-    {
-      "name": "Peri 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri 4",
-      "gleise": 1
-    },
-    {
-      "name": "Peri 4G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri 4",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto"
-    },
-    {
-      "name": "Rovereto 1G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 1",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 1",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 5",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 5",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 2G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 2",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 2",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 4",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 4",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 6",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 6",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 3",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 3",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 3G",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 3",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 12",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 12",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 17",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto 17",
-      "gleise": 1
-    },
-    {
-      "name": "Serravalle",
-      "typ": "Bft",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Serravalle"
-    },
-    {
-      "name": "Serravalle 1",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Serravalle 1",
-      "gleise": 1
-    },
-    {
-      "name": "Serravalle 2",
-      "typ": "Gl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Serravalle 2",
-      "gleise": 1
-    },
-    {
-      "name": "Trento",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Anschluß Mori",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Verladung Rovereto",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Kreuz Verona",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Verladung",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
-      "name": "Ermolli",
-      "typ": "Anst",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": ""
-    },
-    {
       "name": "Abstellung",
-      "typ": "Anst",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": ""
+      "typ": "Anst"
     },
     {
-      "name": "Trento",
-      "typ": "Agl",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Trento",
-      "gleise": 2
-    },
-    {
-      "name": "Anschluß Mori",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Anschluß Mori",
-      "gleise": 1
-    },
-    {
-      "name": "Verladung Rovereto",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Verladung Rovereto",
-      "gleise": 1
-    },
-    {
-      "name": "Kreuz Verona",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Kreuz Verona",
-      "gleise": 2
-    },
-    {
-      "name": "Verladung",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Verladung",
-      "gleise": 1
-    },
-    {
-      "name": "Ermolli",
-      "typ": "Agl",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Ermolli",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Abstellung",
-      "typ": "Agl",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Abstellung",
-      "gleise": 1
+      "typ": "Agl"
     },
     {
-      "name": "Ala 4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "Ala",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "Ala",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Ala 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala",
-      "gleise": 1
+      "stamm": "Ala 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ala 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ala 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Ala 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Ala",
-      "gleise": 1
+      "stamm": "Ala 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ala 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ala 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Ala 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Ala 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Ala 3",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Ala",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ala 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ala 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ala 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ala 4G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ala 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Anschluß Mori",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Anschluß Mori",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Anschluß Mori",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Avio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Avio",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Avio",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Avio 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Avio",
-      "gleise": 1
+      "stamm": "Avio 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Avio 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Avio",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Avio 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Avio 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Avio 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Avio",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "Borghetto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Borghetto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Borghetto",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Borghetto 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Borghetto",
-      "gleise": 1
+      "stamm": "Borghetto 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Borghetto 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Borghetto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Borghetto 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Borghetto 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Borghetto 2",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Borghetto",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Dolce 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "Dolce",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Dolce",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "Dolce",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dolce",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Dolce 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Dolce 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Dolce 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Dolce",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Dolce 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dolce 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Dolce 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dolce",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Domegliara",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Domegliara",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Domegliara 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara",
-      "gleise": 1
+      "stamm": "Domegliara 1",
+      "typ": "Gl"
     },
     {
-      "name": "Domegliara 21",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Domegliara",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Domegliara 2",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Domegliara",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 22",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 4",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara",
-      "gleise": 1
-    },
-    {
-      "name": "Domegliara 14",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Domegliara 13",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara",
-      "gleise": 1
+      "stamm": "Domegliara 13",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 13",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara 14",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 14",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Domegliara 17",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Domegliara",
-      "gleise": 1
+      "stamm": "Domegliara 17",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 17",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Domegliara 18",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Domegliara 18",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 18",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Domegliara",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Mattarello 4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Mattarello",
-      "gleise": 1
+      "stamm": "Domegliara 2",
+      "typ": "Gl"
     },
     {
-      "name": "Mattarello 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Mattarello",
-      "gleise": 1
+      "stamm": "Domegliara",
+      "typ": "Bs"
     },
     {
-      "name": "Mattarello 3",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 21",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Mattarello",
-      "gleise": 1
+      "stamm": "Domegliara 21",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 21",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 22",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara 22",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 22",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Domegliara 4G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Domegliara 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Durchfahrt Trento",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Durchfahrt Trento",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Durchfahrt Trento",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Durchfahrt Trento",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Durchfahrt Trento",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Durchfahrt Trento",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Durchfahrt Trento",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Ermolli",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Ermolli",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Ermolli",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Kreuz Verona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Kreuz Verona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Kreuz Verona",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Mattarello",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Mattarello",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mattarello",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Mattarello 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Mattarello 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Mattarello 1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Mattarello",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Mori 4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mattarello 2",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Mori",
-      "gleise": 1
+      "stamm": "Mattarello 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mattarello 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mattarello",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mattarello 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mattarello 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mattarello 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mattarello",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mattarello 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mattarello 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mattarello 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mattarello",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Mori",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Mori",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mori",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Mori 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Mori",
-      "gleise": 1
+      "stamm": "Mori 3",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mori 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mori",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mori 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mori 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Mori 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Mori",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Mori R1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Mori R1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Mori R1",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Mori",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Parona 4",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "name": "Parona",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Parona",
-      "gleise": 1
+      "typ": "Bf"
     },
     {
+      "auto": false,
+      "flags": "",
+      "name": "Parona",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Parona",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Parona 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Parona",
-      "gleise": 1
+      "stamm": "Parona 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parona 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Parona",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Parona 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Parona",
-      "gleise": 1
+      "stamm": "Parona 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parona 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Parona",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Parona 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Parona 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Parona 3",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Parona",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parona 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Parona 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Parona 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Parona",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Peri",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Peri",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peri",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Peri 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri",
-      "gleise": 1
+      "stamm": "Peri 1",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peri 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peri",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peri 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peri 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Peri 2",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri",
-      "gleise": 1
+      "stamm": "Peri 2",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peri 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peri",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peri 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peri 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Peri 3",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Peri",
-      "gleise": 1
+      "stamm": "Peri 3",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peri 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peri",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peri 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peri 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Peri 4",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Peri 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Peri 4",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Peri",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Peri 4G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Peri 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Rovereto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Rovereto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Rovereto 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto",
-      "gleise": 1
+      "stamm": "Rovereto 1",
+      "typ": "Gl"
     },
     {
-      "name": "Rovereto 5",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Rovereto",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
-      "name": "Rovereto 2",
-      "typ": "Bs",
       "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
       "flags": "",
-      "stamm": "Rovereto",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 4",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 6",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto",
-      "gleise": 1
-    },
-    {
-      "name": "Rovereto 3",
-      "typ": "Bs",
-      "auto": false,
-      "ordnung": 0,
-      "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto",
-      "gleise": 1
-    },
-    {
+      "gleise": 1,
       "name": "Rovereto 12",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Rovereto",
-      "gleise": 1
+      "stamm": "Rovereto 12",
+      "typ": "Gl"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Rovereto 17",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
+      "stamm": "Rovereto 17",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
       "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 17",
+      "ordnung": 0,
+      "sichtbar": true,
       "stamm": "Rovereto",
-      "gleise": 1
+      "typ": "Bs"
     },
     {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 2G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 3G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Rovereto 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Rovereto",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Serravalle",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Serravalle",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Serravalle",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
       "name": "Serravalle 1",
-      "typ": "Bs",
-      "auto": false,
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
-      "stamm": "Serravalle",
-      "gleise": 1
+      "stamm": "Serravalle 1",
+      "typ": "Gl"
     },
     {
-      "name": "Serravalle 2",
-      "typ": "Bs",
       "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Serravalle 1",
       "ordnung": 0,
       "sichtbar": true,
-      "flags": "",
       "stamm": "Serravalle",
-      "gleise": 1
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Serravalle 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Serravalle 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Serravalle 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Serravalle",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Trento",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Trento",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Trento",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Verladung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verladung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verladung",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Verladung Rovereto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Verladung Rovereto",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Verladung Rovereto",
+      "typ": "Agl"
     }
   ],
   "strecken": [
     {
+      "auto": false,
+      "haupt": true,
       "name": "Trento-Verona",
       "ordnung": 1,
-      "auto": true,
       "stationen": [
         "Anst Trento",
         "Bf Durchfahrt Trento",
@@ -1416,10 +1422,5 @@
     }
   ],
   "streckenmarkierung": [],
-  "zugschema": "italien",
-  "_aid": 860,
-  "_build": 5851,
-  "_name": "Rovereto/Domegliara",
-  "_region": "Triveneto",
-  "_version": 3
+  "zugschema": "italien"
 }

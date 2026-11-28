@@ -1,182 +1,947 @@
 {
-    "_aid": 478,
-    "_build": 5840,
-    "_name": "Heitersberg",
-    "_region": "Zentralschweiz",
-    "_version": 2,
-    "zugschema": "schweiz",
-    "anschlussgruppen": {
-        "Dottikon": {
-            "__class__": "Set",
-            "data": [
-                "Dottikon 167",
-                "Dottikon 267"
-            ]
-        },
-        "D\u00e4ttwil": {
-            "__class__": "Set",
-            "data": [
-                "D\u00e4ttwil"
-            ]
-        },
-        "Hunzenschwil": {
-            "__class__": "Set",
-            "data": [
-                "Hunzenschwil"
-            ]
-        },
-        "Industrie": {
-            "__class__": "Set",
-            "data": [
-                "Industrie"
-            ]
-        },
-        "Killwangen": {
-            "__class__": "Set",
-            "data": [
-                "Killwangen 421",
-                "Killwangen 321"
-            ]
-        },
-        "Lupfig": {
-            "__class__": "Set",
-            "data": [
-                "Lupfig 604",
-                "Lupfig 504"
-            ]
-        },
-        "RU": {
-            "__class__": "Set",
-            "data": [
-                "RU 333",
-                "RU 433"
-            ]
-        },
-        "Seon": {
-            "__class__": "Set",
-            "data": [
-                "Seon"
-            ]
-        }
+  "_aid": 478,
+  "_build": 5851,
+  "_name": "Heitersberg",
+  "_region": "Zentralschweiz",
+  "_version": 3,
+  "default": true,
+  "elemente": [
+    {
+      "auto": true,
+      "flags": "",
+      "name": "Abstellung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "HDK": {
-            "__class__": "Set",
-            "data": [
-                "HDK3",
-                "HDK1",
-                "HDK2"
-            ]
-        },
-        "LB": {
-            "__class__": "Set",
-            "data": [
-                "LB2",
-                "LB4",
-                "LB1",
-                "LB6",
-                "LB5",
-                "LB3",
-                "LB11",
-                "LB41",
-                "LB43",
-                "LB42",
-                "LB44"
-            ]
-        },
-        "MAEG": {
-            "__class__": "Set",
-            "data": [
-                "MAEG5",
-                "MAEG2",
-                "MAEG3",
-                "MAEG4"
-            ]
-        },
-        "MEL": {
-            "__class__": "Set",
-            "data": [
-                "MEL3",
-                "MEL2"
-            ]
-        },
-        "MELH": {
-            "__class__": "Set",
-            "data": [
-                "MELH"
-            ]
-        },
-        "OTH": {
-            "__class__": "Set",
-            "data": [
-                "OTH3",
-                "OTH5",
-                "OTH4",
-                "OTH2",
-                "OTH6"
-            ]
-        }
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abstellung",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abstellung",
+      "typ": "Agl"
     },
-    "hauptstrecke": "Rupperswil-Killwangen",
-    "strecken": {
-        "Dottikon-Killwangen": [
-            "Dottikon",
-            "HDK",
-            "OTH",
-            "MAEG",
-            "MELH",
-            "Killwangen"
-        ],
-        "Dottikon-Lupfig": [
-            "Dottikon",
-            "HDK",
-            "OTH",
-            "Lupfig"
-        ],
-        "Dottikon-Dättwil": [
-            "Dottikon",
-            "HDK",
-            "OTH",
-            "MAEG",
-            "MEL",
-            "D\u00e4ttwil"
-        ],
-        "Hunzenschwil-Killwangen": [
-            "Hunzenschwil",
-            "LB",
-            "OTH",
-            "MAEG",
-            "MELH",
-            "Killwangen"
-        ],
-        "Hunzenschwil-Lupfig": [
-            "Hunzenschwil",
-            "LB",
-            "OTH",
-            "Lupfig"
-        ],
-        "Rupperswil-Killwangen": [
-            "RU",
-            "LB",
-            "OTH",
-            "MAEG",
-            "MELH",
-            "Killwangen"
-        ],
-        "Rupperswil-Lupfig": [
-            "RU",
-            "LB",
-            "OTH",
-            "Lupfig"
-        ],
-        "Rupperswil-Dättwil": [
-            "RU",
-            "LB",
-            "OTH",
-            "MAEG",
-            "MEL",
-            "Dättwil"
-        ]
+    {
+      "auto": true,
+      "flags": "",
+      "name": "DOT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DOT 167",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DOT",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "DOT 267",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "DOT",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Dättwil",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Dättwil",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Dättwil",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HDK",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "HDK",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HDK",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HDK1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HDK1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HDK1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HDK",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HDK2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HDK2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HDK2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HDK",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HDK3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HDK3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "HDK3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "HDK",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Hunzenschwil",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Hunzenschwil",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Hunzenschwil",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Industrie",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Industrie",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Industrie",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "KW",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "KW 321",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KW",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "KW 421",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "KW",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB1G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB5AB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB5CD",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB6G",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LB7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB7",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LB7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LB7",
+      "typ": "Gl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "name": "LUPF",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LUPF 509",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LUPF",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LUPF 609",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LUPF",
+      "typ": "Agl"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "LUPF 709",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LUPF",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MAEG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MAEG",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG",
+      "typ": "Bft"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG3",
+      "typ": "Bs"
+    },
+    {
+      "auto": true,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MAEG3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MAEG5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MAEG",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MEL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MEL",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEL",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEL2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEL2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEL2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEL3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEL3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MEL3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MEL",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MELH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MELH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MELH",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MELH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MELH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MELH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MELH",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "OTH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "OTH",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "OTH6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "OTH",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "RU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RU 333",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RU",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "RU 433",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "RU",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Seon",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Seon",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Seon",
+      "typ": "Agl"
     }
+  ],
+  "strecken": [
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "Dottikon-Dättwil",
+      "ordnung": 3,
+      "stationen": [
+        "Anst DOT",
+        "Bf HDK",
+        "Bf OTH",
+        "Bf MAEG",
+        "Bf MEL",
+        "Anst Dättwil"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "Dottikon-Killwangen",
+      "ordnung": 1,
+      "stationen": [
+        "Bf HDK",
+        "Bf OTH",
+        "Bf MAEG",
+        "Bf MELH",
+        "Anst KW"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "Dottikon-Lupfig",
+      "ordnung": 2,
+      "stationen": [
+        "Anst DOT",
+        "Bf HDK",
+        "Bf OTH",
+        "Anst LUPF"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "Hunzenschwil-Killwangen",
+      "ordnung": 4,
+      "stationen": [
+        "Anst Hunzenschwil",
+        "Bf LB",
+        "Bf OTH",
+        "Bf MAEG",
+        "Bf MELH",
+        "Anst KW"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "Hunzenschwil-Lupfig",
+      "ordnung": 5,
+      "stationen": [
+        "Anst Hunzenschwil",
+        "Bf LB",
+        "Bf OTH",
+        "Anst LUPF"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": false,
+      "name": "Rupperswil-Dättwil",
+      "ordnung": 107,
+      "stationen": [
+        "Anst RU",
+        "Bf LB",
+        "Bf OTH",
+        "Bf MAEG",
+        "Bf MEL",
+        "Anst Dättwil"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": true,
+      "name": "Rupperswil-Killwangen",
+      "ordnung": 6,
+      "stationen": [
+        "Anst RU",
+        "Bf LB",
+        "Bf OTH",
+        "Bf MAEG",
+        "Bf MELH",
+        "Anst KW"
+      ]
+    },
+    {
+      "auto": false,
+      "haupt": false,
+      "name": "Rupperswil-Lupfig",
+      "ordnung": 7,
+      "stationen": [
+        "Anst RU",
+        "Bf LB",
+        "Bf OTH",
+        "Anst LUPF"
+      ]
+    }
+  ],
+  "streckenmarkierung": [
+    {
+      "fahrzeit": 3.5,
+      "station1": "Bf MEL",
+      "station2": "Bf MAEG"
+    }
+  ],
+  "zugschema": "schweiz"
 }

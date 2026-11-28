@@ -1,288 +1,1753 @@
 {
-    "_aid": 564,
-    "_build": 5847,
-    "_name": "RhB / Samedan",
-    "_region": "Ostschweiz",
-    "_version": 2,
-    "zugschema": "schweiz-rhb",
-    "anschlussgruppen": {
-        "Abstell": {
-            "__class__": "Set",
-            "data": [
-                "Abstell"
-            ]
-        },
-        "Abstell BB": {
-            "__class__": "Set",
-            "data": [
-                "Abstell BB"
-            ]
-        },
-        "Cinuos-chel-Brail": {
-            "__class__": "Set",
-            "data": [
-                "Cinuos-chel-Brail"
-            ]
-        },
-        "Depot": {
-            "__class__": "Set",
-            "data": [
-                "Depot"
-            ]
-        },
-        "GUZO": {
-            "__class__": "Set",
-            "data": [
-                "GUZO"
-            ]
-        },
-        "Stuls": {
-            "__class__": "Set",
-            "data": [
-                "Stuls"
-            ]
-        },
-        "Surovas": {
-            "__class__": "Set",
-            "data": [
-                "Surovas"
-            ]
-        }
+  "_aid": 564,
+  "_build": 5851,
+  "_name": "RhB / Samedan",
+  "_region": "Ostschweiz",
+  "_version": 3,
+  "default": true,
+  "elemente": [
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Abstell",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "anschlusslage": {},
-    "bahnsteiggruppen": {
-        "BEBR": {
-            "__class__": "Set",
-            "data": [
-                "BEBR 1",
-                "BEBR 2",
-                "BEBR 3"
-            ]
-        },
-        "BEV": {
-            "__class__": "Set",
-            "data": [
-                "BEV 3",
-                "BEV 2",
-                "BEV 4"
-            ]
-        },
-        "CELE": {
-            "__class__": "Set",
-            "data": [
-                "CELE",
-                "CELE 22",
-                "CELE 23"
-            ]
-        },
-        "CELS": {
-            "__class__": "Set",
-            "data": [
-                "CELS"
-            ]
-        },
-        "LAPU": {
-            "__class__": "Set",
-            "data": [
-                "LAPU"
-            ]
-        },
-        "MADU": {
-            "__class__": "Set",
-            "data": [
-                "MADU"
-            ]
-        },
-        "MUOT": {
-            "__class__": "Set",
-            "data": [
-                "MUOT"
-            ]
-        },
-        "PORE": {
-            "__class__": "Set",
-            "data": [
-                "PORE 4",
-                "PORE 5",
-                "PORE 1",
-                "PORE 23",
-                "PORE 3",
-                "PORE 2",
-                "PORE 12",
-                "PORE 52",
-                "PORE 51"
-            ]
-        },
-        "PRED": {
-            "__class__": "Set",
-            "data": [
-                "PRED 2",
-                "PRED 1",
-                "PRED 11",
-                "PRED 501"
-            ]
-        },
-        "PTM": {
-            "__class__": "Set",
-            "data": [
-                "PTM"
-            ]
-        },
-        "PTMS": {
-            "__class__": "Set",
-            "data": [
-                "PTMS"
-            ]
-        },
-        "SAME": {
-            "__class__": "Set",
-            "data": [
-                "SAME 3",
-                "SAME 4",
-                "SAME 2",
-                "SAME 5",
-                "SAME 51",
-                "SAME 1",
-                "SAME 40",
-                "SAME 6",
-                "SAME 73",
-                "SAME 61"
-            ]
-        },
-        "SCAN": {
-            "__class__": "Set",
-            "data": [
-                "SCAN"
-            ]
-        },
-        "SMOR": {
-            "__class__": "Set",
-            "data": [
-                "SMOR 37",
-                "SMOR 201",
-                "SMOR 102",
-                "SMOR 202",
-                "SMOR 16",
-                "SMOR 38",
-                "SMOR 6",
-                "SMOR 1",
-                "SMOR 5",
-                "SMOR 32",
-                "SMOR 7",
-                "SMOR 4",
-                "SMOR 8",
-                "SMOR 101",
-                "SMOR 11",
-                "SMOR 3",
-                "SMOR 31",
-                "SMOR 2"
-            ]
-        },
-        "SPIN": {
-            "__class__": "Set",
-            "data": [
-                "SPIN",
-                "SPIN 301"
-            ]
-        },
-        "ZUOZ": {
-            "__class__": "Set",
-            "data": [
-                "ZUOZ"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abstell",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abstell",
+      "typ": "Agl"
     },
-    "hauptstrecke": "Stuls-St. Moritz",
-    "sektoren": {
-        "SMOR 1": {
-            "__class__": "Set",
-            "data": [
-                "SMOR 1",
-                "SMOR 31"
-            ]
-        },
-        "SMOR 2": {
-            "__class__": "Set",
-            "data": [
-                "SMOR 2",
-                "SMOR 32"
-            ]
-        },
-        "SMOR 7": {
-            "__class__": "Set",
-            "data": [
-                "SMOR 7",
-                "SMOR 37"
-            ]
-        },
-        "SMOR 8": {
-            "__class__": "Set",
-            "data": [
-                "SMOR 8",
-                "SMOR 38"
-            ]
-        },
-        "SAME 1": {
-            "__class__": "Set",
-            "data": [
-                "SAME 1",
-                "SAME 51"
-            ]
-        }
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Abstell BB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
     },
-    "strecken": {
-        "Cinuos-chel-Surovas": [
-            "Cinuos-chel-Brail",
-            "SCAN",
-            "ZUOZ",
-            "MADU",
-            "LAPU",
-            "BEV",
-            "SAME",
-            "PTM",
-            "PORE",
-            "Surovas"
-        ],
-        "Cinuos-chel-St. Moritz": [
-            "Cinuos-chel-Brail",
-            "SCAN",
-            "ZUOZ",
-            "MADU",
-            "LAPU",
-            "BEV",
-            "SAME",
-            "CELE",
-            "SMOR"
-        ],
-        "Stuls-St. Moritz": [
-            "Stuls",
-            "BEBR",
-            "MUOT",
-            "PRED",
-            "SPIN",
-            "BEV",
-            "SAME",
-            "CELE",
-            "SMOR"
-        ],
-        "Stuls-Surovas": [
-            "Stuls",
-            "BEBR",
-            "MUOT",
-            "PRED",
-            "SPIN",
-            "BEV",
-            "SAME",
-            "PTM",
-            "PORE",
-            "Surovas"
-        ],
-        "Surovas-St. Moritz": [
-            "Surovas",
-            "PORE",
-            "CELS",
-            "SMOR"
-        ]
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Abstell BB",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Abstell BB",
+      "typ": "Agl"
     },
-    "streckenmarkierung": []
+    {
+      "auto": false,
+      "flags": "",
+      "name": "BEBR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "BEBR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEBR",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEBR 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEBR 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEBR 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEBR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEBR 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEBR 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEBR 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEBR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEBR 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEBR 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEBR 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEBR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "BEV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "BEV",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEV",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEV 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEV 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEV 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEV 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEV 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEV 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEV 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEV 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "BEV 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "BEV",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CELE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CELE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CELE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CELE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELE",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CELE lang",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CELE lang",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELE lang",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CELE lang",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELE lang",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CELS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "CELS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELS",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CELS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "CELS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "CELS",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Cinuos-chel-Brail",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Cinuos-chel-Brail",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Cinuos-chel-Brail",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Depot",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 2,
+      "name": "Depot",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Depot",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "GUZO",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "GUZO",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "GUZO",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LAPU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "LAPU 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LAPU",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LAPU 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LAPU 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LAPU 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LAPU 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LAPU 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LAPU 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "LAPU 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "LAPU 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MADU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MADU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MADU",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MADU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MADU",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MADU",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MADU",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MUOT",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MUOT 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MUOT 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MUOT 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MUOT 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "MUOT 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MUOT",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MUOT 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MUOT 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "MUOT 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "MUOT 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PORE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PORE",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 12",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 12",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PORE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PORE 501",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 501",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 501",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 501",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 501",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 502",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 501",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 502",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 502",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PORE 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PORE 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PRED",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PRED",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRED 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRED 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRED 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRED 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PRED 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRED 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRED 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PRED 401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRED 401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED 401",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PRED 401",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PRED 401",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PTM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PTM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PTM",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PTM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PTM",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PTM",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PTM",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PTMS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "PTMS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PTMS",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PTMS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PTMS",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "PTMS",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "PTMS",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SAME",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SAME",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 40",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 40",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 40",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 51",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 61",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 61",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 61",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 73",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME 73",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SAME 73",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SAME",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SCAN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SCAN 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCAN",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCAN 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCAN 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCAN 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCAN 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCAN 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCAN 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SCAN 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SCAN 1",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SMOR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SMOR",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 101",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 101",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 102",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 102",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 11",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 11",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 16",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 16",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 201",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 201",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 202",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 202",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 3",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 31",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 32",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 37",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 38",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 4",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 4",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 5",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 5",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 6",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 6A",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 6B",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 6",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 7",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 7",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR 8",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SMOR 8",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SMOR",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SPIN",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SPIN 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SPIN 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SPIN 1",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SPIN 1",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "SPIN 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SPIN",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SPIN 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SPIN 2",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "SPIN 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "SPIN 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Stuls",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Stuls",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Stuls",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "Surovas",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Anst"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "Surovas",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "Surovas",
+      "typ": "Agl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ZUOZ",
+      "ordnung": 0,
+      "sichtbar": true,
+      "typ": "Bf"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUOZ 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUOZ 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUOZ 2",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUOZ 2",
+      "typ": "Gl"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "name": "ZUOZ 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUOZ",
+      "typ": "Bft"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUOZ 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUOZ 3",
+      "typ": "Bs"
+    },
+    {
+      "auto": false,
+      "flags": "",
+      "gleise": 1,
+      "name": "ZUOZ 3",
+      "ordnung": 0,
+      "sichtbar": true,
+      "stamm": "ZUOZ 3",
+      "typ": "Gl"
+    }
+  ],
+  "strecken": [
+    {
+      "auto": true,
+      "name": "Cinuos-chel-St. Moritz",
+      "ordnung": 9,
+      "stationen": [
+        "Anst Cinuos-chel-Brail",
+        "Bf SCAN",
+        "Bf ZUOZ",
+        "Bf MADU",
+        "Bf LAPU",
+        "Bf BEV",
+        "Bf SAME",
+        "Bf CELE",
+        "Bf SMOR"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Cinuos-chel-Surovas",
+      "ordnung": 9,
+      "stationen": [
+        "Anst Cinuos-chel-Brail",
+        "Bf SCAN",
+        "Bf ZUOZ",
+        "Bf MADU",
+        "Bf LAPU",
+        "Bf BEV",
+        "Bf SAME",
+        "Bf PTM",
+        "Bf PORE",
+        "Anst Surovas"
+      ]
+    },
+    {
+      "auto": true,
+      "haupt": true,
+      "name": "Stuls-St. Moritz",
+      "ordnung": 1,
+      "stationen": [
+        "Anst Stuls",
+        "Bf BEBR",
+        "Bf MUOT",
+        "Bf PRED",
+        "Bf SPIN",
+        "Bf BEV",
+        "Bf SAME",
+        "Bf CELE",
+        "Bf SMOR"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Stuls-Surovas",
+      "ordnung": 103,
+      "stationen": [
+        "Anst Stuls",
+        "Bf BEBR",
+        "Bf PRED",
+        "Bf SPIN",
+        "Bf SAME",
+        "Bf PTM",
+        "Bf PORE",
+        "Anst Surovas"
+      ]
+    },
+    {
+      "auto": true,
+      "name": "Surovas-St. Moritz",
+      "ordnung": 9,
+      "stationen": [
+        "Anst Surovas",
+        "Bf PORE",
+        "Bf CELS",
+        "Bf SMOR"
+      ]
+    }
+  ],
+  "streckenmarkierung": [],
+  "zugschema": "schweiz-rhb"
 }
