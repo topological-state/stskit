@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Check-out repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Install the latest version of uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
@@ -29,7 +29,7 @@ jobs:
         run: uv run python -m nuitka stsdispo.py
 
       - name: Upload Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: build-${{ runner.os }}
           path: | # match what's created for the 3 OSes
@@ -45,10 +45,10 @@ jobs:
       ubuntu-22.04
     steps:
       - name: Check-out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Retrieve build packages
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           pattern: build-*
           merge-multiple: true
@@ -58,7 +58,7 @@ jobs:
         run: zip -r artifacts/stsdispo.app.zip artifacts/*.app
 
       - name: Create release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           body_path: CHANGELOG.md
           draft: false
