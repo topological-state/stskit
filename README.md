@@ -29,13 +29,21 @@ The plugin client interface exposes the complete [Stellwerksim plugin interface]
 # Requirements and Installation
 
 _STSkit_ requires [Python] 3.12 or higher. 
-A virtual Python environment such as [uv] or [conda-forge] is highly recommended.
+A virtual Python environment such as [uv] is highly recommended.
 All required packages are available from [PyPI].
+
+All-in-one compiled executable binaries for Windows, Linux and MacOS are available on GitHub.
+No installation is required.
 
 For installation and usage, see the [documentation on GitHub].
 
 [Python]: https://www.python.org/
 [uv]: https://docs.astral.sh/uv/
-[conda-forge]: https://conda-forge.org/download/
 [PyPI]: https://pypi.org/
 [documentation on GitHub]: https://topological-state.github.io/stskit/de/installation/
+
+
+# Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+By using the software, you agree to be bound by the terms declared in the LICENSE.md file.

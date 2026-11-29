@@ -5,6 +5,7 @@
 ### Features
 
 - Sortieren und Filtern im Ereignisticker
+- Konfigurationsdateien alphabetisch sortieren zum einfacheren Vergleich
 
 ### Behobene Fehler
 
@@ -13,7 +14,11 @@
 ### Beispielkonfigurationen
 
 - Verschiedene Streckendefinitionen Schweiz, Deutschland, Österreich, Skandinavien
+- Sortierte Konfigurationsdateien
 
+### Mögliche Probleme
+
+Wegen des Betriebsunterbruchs der Stellwerksim-Server konnte diese Version nicht vollständig getestet werden. Probleme können in GitHub unter Issues gemeldet werden.
 
 ## 2.3.0
 
