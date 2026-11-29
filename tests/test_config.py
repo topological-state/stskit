@@ -1,8 +1,5 @@
 import unittest
-from collections import UserDict
-import json
 
-# Import the Config class to test
 from stskit.dispo.config import Config
 
 
@@ -12,12 +9,23 @@ class TestConfig(unittest.TestCase):
         self.config = Config()
     
     def test_sort_config_simple_dict(self):
-        """Test sorting of simple dictionary"""
+        """
+        Test sorting of simple dictionary
+
+        Note:
+            `assertEqual` does not check the order of keys in a dictionary.
+        """
         data = {'c': 3, 'a': 1, 'b': 2}
         result = self.config.sort_config(data)
         expected = {'a': 1, 'b': 2, 'c': 3}
         self.assertEqual(result, expected)
-    
+        self.assertEqual(result, data)
+        data_keys = list(data.keys())
+        result_keys = list(result.keys())
+        expected_keys = list(expected.keys())
+        self.assertEqual(result_keys, expected_keys)
+        self.assertNotEqual(result_keys, data_keys)
+
     def test_sort_config_nested_dict(self):
         """Test sorting of nested dictionaries"""
         data = {

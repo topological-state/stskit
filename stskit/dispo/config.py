@@ -1,3 +1,4 @@
+import os
 from collections import UserDict
 from collections.abc import Mapping
 import json
@@ -5,6 +6,7 @@ from jsonschema import validate, ValidationError
 import logging
 from pathlib import Path
 import sys
+from typing import Any
 
 from stskit.model.bahnhofgraph import BahnhofGraph, BahnhofElement
 from stskit.utils.export import json_object_hook
@@ -164,6 +166,11 @@ class Config(UserDict):
             # For simple values (string, int, bool, None), return as is
             return data
 
+    def __eq__(self, other: Any) -> bool:
+        if isinstance(other, Config):
+            return self.sort_config(self.data) == self.sort_config(other.data)
+        return False
+
     def save_v3(self, path: Path) -> None:
         """
         Save configuration data in JSON format (schema version 3).
@@ -200,18 +207,20 @@ class Config(UserDict):
             None
         """
 
-        def _find_sektor(gleis: str, sektoren_gleise: Dict) -> Optional[str]:
+        def _find_sektor(gleis: str, sektoren_gleise: dict) -> str | None:
             for bahnsteig, gleise in sektoren_gleise.items():
                 if gleis in gleise:
                     return bahnsteig
             else:
                 return None
 
-        def _find_bahnhofelement(_name: str) -> Optional[BahnhofElement]:
+        def _find_bahnhofelement(_name: str) -> BahnhofElement | None:
             if (_be := BahnhofElement(BahnhofElement.Typ.ANST, _name)) in elemente:
                 return _be
             elif (_be := BahnhofElement(BahnhofElement.Typ.BF, _name)) in elemente:
                 return _be
+            else:
+                return None
 
         gleis_konfig = {}
         try:
@@ -306,3 +315,80 @@ class Config(UserDict):
             self.data['zugschema'] = d['zugschema']
         except KeyError:
             logger.info("Keine Zugschema konfiguriert")
+
+    def has_manual_entry(self) -> bool:
+        """
+        Check if any configuration entry was manually modified (auto=False).
+        
+        Returns:
+            bool: True if any auto flag is False, False otherwise
+        """
+        # the 'default' flag is currently not properly implemented
+        # if not self.get('default', True):
+        #    return True
+            
+        for element in self.get('elemente', []):
+            if element.get('auto') is False:
+                return True
+                    
+        for strecke in self.get('strecken', []):
+            if strecke.get('auto') is False:
+                return True
+
+        if self.get('streckenmarkierungen', []):
+            return True
+                    
+        return False
+
+def sort_config_files(directory: os.PathLike) -> list[Path]:
+    directory = Path(directory)
+    output = []
+    for p in directory.glob('*.json'):
+        config = Config()
+        config.load(p)
+        if '_version' in config.data and config.data['_version'] >= 3:
+            config.save(p)
+            output.append(p)
+    return output
+
+def merge_config_files(
+        input_dir: os.PathLike,
+        output_dir: os.PathLike,
+    ) -> list[Path]:
+    """
+    Merges new configuration files from the input directory into the output directory.
+
+    A configuration file is merged, i.e. copied to the output directory if:
+
+        - It has a version number of 3 or higher.
+        - It's time stamp is newer than the corresponding file in the output directory.
+        - It contains manual changes.
+
+    This function can be used to update the configuration examples distributed with the source code
+    from a user's configuration files, or vice versa.
+
+    Args:
+        input_dir: Directory containing the configuration files to merge.
+        output_dir: Directory where the merged configuration files will be saved.
+
+    Returns:
+        List of changed files.
+    """
+    input_dir = Path(input_dir)
+    output_dir = Path(output_dir)
+    changed_files = []
+
+    for p in input_dir.glob('*.json'):
+        if not p.stem.isdigit():
+            continue
+        q = output_dir / p.name
+        if q.is_file() and p.stat().st_mtime <= q.stat().st_mtime:
+            continue
+        config = Config()
+        config.load(p)
+        if '_version' in config.data and config.data['_version'] >= 3:
+            if config.has_manual_entry():
+                config.save(q)
+                changed_files.append(q)
+
+    return changed_files
