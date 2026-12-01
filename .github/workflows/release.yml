@@ -25,6 +25,10 @@ jobs:
       - name: Install Dependencies
         run: uv sync --dev
 
+      - name: Install Dependency Walker for Nuitka
+        uses: onesoftqwq/dependency-walker-installer@v1.0
+        if: ${{ runner.os == 'Windows' }}
+
       - name: Build Executable with Nuitka
         run: uv run python -m nuitka stsdispo.py
 
