@@ -4,7 +4,7 @@ Der Rangierplan zeigt eine Tabelle von anstehenden und laufenden Lokwechseln und
 Die Zwecke des Rangierplans sind:
 
 - Ersatzloks rechtzeitig (aber nicht zu früh) aufbieten
-- Ueberblick über Fahrt und Halt rangierender Loks
+- Überblick über Fahrt und Halt rangierender Loks
 - Erkennung von Fehlleitungen
 - Beachtung der Abfertigungsreihenfolge
 
@@ -33,13 +33,12 @@ Die Zwecke des Rangierplans sind:
 Bei vielen Stellwerken haben Ausfahrgleise keinen Namen.
 In diesen Fällen wird eine Nummer in Klammern angezeigt.
 Diese Nummer entspricht _nicht_ einer Gleisnummer.
-Eine automatische Zuordnung zu Gleisnummer ist in Arbeit.
 
 ### Automatische Richtungswechsel
 
 Bei automatischen Richtungswechseln der Loks meldet der Sim keinen Fahrtstatus.
 In diesem Fall kann der Fahrtstatus mit den Tasten L bzw. E zwischen Halt und unterwegs umgeschaltet werden.
-Alternativ die Lok per Funk wenden lassen, warten, bis sie hält, und dann die Fahrstrasse stellen.
+Alternativ die Lok per Funk wenden lassen.
 
 ### Gleisfehler
 
