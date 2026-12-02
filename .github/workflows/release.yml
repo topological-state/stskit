@@ -30,7 +30,10 @@ jobs:
         if: ${{ runner.os == 'Windows' }}
 
       - name: Build Executable with Nuitka
-        run: uv run python -m nuitka stsdispo.py
+        run: uv run python -m nuitka --output-dir=build stsdispo.py
+
+      - name: List build outputs
+        run: ls -la build/ || true
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
@@ -40,7 +43,9 @@ jobs:
             build/*.exe
             build/*.bin
             build/*.app/**/*
+            build/*.dist/**/*
           include-hidden-files: true
+          if-no-files-found: error
 
   release:
     name: Create github release
@@ -58,8 +63,14 @@ jobs:
           merge-multiple: true
           path: artifacts
 
-      - name: zip macos package
-        run: zip -r artifacts/stsdispo.app.zip artifacts/*.app
+      - name: Zip macOS package
+        run: |
+          if ls artifacts/*.app >/dev/null 2>&1; then
+            zip -r artifacts/stsdispo.app.zip artifacts/*.app
+          else
+            echo "No .app bundle found"
+            exit 1
+          fi
 
       - name: Create release
         uses: softprops/action-gh-release@v3
