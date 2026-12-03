@@ -32,9 +32,6 @@ jobs:
       - name: Build Executable with Nuitka
         run: uv run python -m nuitka --output-dir=build stsdispo.py
 
-      - name: List build outputs
-        run: ls -la build/ || true
-
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
         with:
