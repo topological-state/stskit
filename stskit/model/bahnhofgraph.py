@@ -1,14 +1,17 @@
 from __future__ import annotations
+
+from collections.abc import Generator, Iterable, Sequence
+import copy
 from enum import StrEnum
 import logging
-from typing import Any, Dict, Generator, Iterable, NamedTuple, Optional, Sequence, Set, Tuple, Union
+from typing import Any, NamedTuple, cast
 
 import networkx as nx
 
 from stskit.model.graphbasics import dict_property
 from stskit.plugin.stsobj import AnlagenInfo, BahnsteigInfo, Knoten
 from stskit.model.gleisschema import Gleisschema
-from stskit.model.signalgraph import SignalGraph
+from stskit.model.signalgraph import SignalGraph, SignalGraphNode
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
@@ -257,7 +260,7 @@ class BahnhofGraph(nx.DiGraph):
 
     def __init__(self, incoming_graph_data=None, **attr):
         super().__init__(incoming_graph_data, **attr)
-        self.ziel_gleis: Dict[Union[int, str], BahnhofElement] = {}
+        self.ziel_gleis: dict[int | str, BahnhofElement] = {}
         self.gleisschema = Gleisschema()
 
     def to_directed_class(self):
@@ -292,14 +295,14 @@ class BahnhofGraph(nx.DiGraph):
 
     def find_superior(self,
                       label: BahnhofElement,
-                      typen: Set[BahnhofElement.Typ],
+                      typen: set[BahnhofElement.Typ],
                       ) -> BahnhofElement:
         """
         Übergeordnetes Element suchen.
 
         Args:
             label: Label des Ausgangselements.
-            typen: Set von Elementtypen, z.B. `{BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF}`.
+            typen: set von Elementtypen, z.B. `{BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF}`.
 
         Returns:
             Label des gefundenen Elements.
@@ -339,7 +342,7 @@ class BahnhofGraph(nx.DiGraph):
         else:
             raise KeyError(f"Element {label} ist im Bahnhofgraph nicht verzeichnet.")
 
-    def gleis_parents(self) -> Dict[BahnhofElement, Dict[str, BahnhofElement]]:
+    def gleis_parents(self) -> dict[BahnhofElement, dict[str, BahnhofElement]]:
         """
         Generates a dictionary of parents for each Gl and Agl node in the graph.
 
@@ -365,7 +368,7 @@ class BahnhofGraph(nx.DiGraph):
 
     def list_children(self,
                       label: BahnhofElement,
-                      typen: Set[BahnhofElement.Typ],
+                      typen: set[BahnhofElement.Typ],
                       ) -> Generator[BahnhofElement, None, None]:
         """
             Listet die untergeordneten Elemente bestimmter Typen auf.
@@ -374,7 +377,7 @@ class BahnhofGraph(nx.DiGraph):
 
             Args:
                 label: Label des Ausgangselements.
-                typen: Set von Elementtypen, z.B. `{BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF}`.
+                typen: set von Elementtypen, z.B. `{BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF}`.
 
             Returns:
                 Iterator über gefundene Elemente.
@@ -405,7 +408,7 @@ class BahnhofGraph(nx.DiGraph):
         parent = self.find_superior(label, {label.typ.supertyp})
         yield from self.list_children(parent, {label.typ})
 
-    def list_by_type(self, typen: Set[BahnhofElement.Typ]) -> Generator[BahnhofElement, None, None]:
+    def list_by_type(self, typen: set[BahnhofElement.Typ]) -> Generator[BahnhofElement, None, None]:
         """
         Listet die alle Elemente bestimmter Typen auf.
         """
@@ -415,7 +418,7 @@ class BahnhofGraph(nx.DiGraph):
             if label.typ in typen:
                 yield label
 
-    def find_name(self, name: str) -> Optional[BahnhofElement]:
+    def find_name(self, name: str) -> BahnhofElement | None:
         """
         Betriebsstelle nach Namen suchen.
 
@@ -441,7 +444,7 @@ class BahnhofGraph(nx.DiGraph):
 
         return None
 
-    def find_gleis_enr(self, name_enr: Union[int, str]) -> Optional[BahnhofElement]:
+    def find_gleis_enr(self, name_enr: int | str) -> BahnhofElement | None:
         """
         Gleis nach Namen oder Anschlussgleis nach `enr` suchen.
 
@@ -465,7 +468,7 @@ class BahnhofGraph(nx.DiGraph):
     def _find_parent_to_replace(self,
                                 gleis: BahnhofElement,
                                 level: BahnhofElement.Typ,
-                                ) -> Tuple[Sequence[BahnhofElement], BahnhofElement | None, BahnsteigGraphNode | None]:
+                                ) -> tuple[list[BahnhofElement], BahnhofElement | None, BahnsteigGraphNode | None]:
         """
         Sucht den Parent eines bestimmten Typs des angegebenen Gleises.
 
@@ -476,7 +479,7 @@ class BahnhofGraph(nx.DiGraph):
         old_parents = {element.typ: element for element in old_path}
         try:
             old_parent = old_parents[level]
-            old_data = self.nodes[old_parent]
+            old_data = cast(BahnsteigGraphNode, self.nodes[old_parent])
         except KeyError:
             # Fehler im Graph: Das Gleis hat keinen entsprechenden Elternknoten!
             logger.error(f"Fehler im Bahnhofgraph: Das Gleis {gleis} hat keinen Elternknoten vom Typ {level}!")
@@ -487,7 +490,7 @@ class BahnhofGraph(nx.DiGraph):
 
     def replace_parent(self, gleis: BahnhofElement,
                        new_parent: BahnhofElement,
-                       new_data: Optional[BahnsteigGraphNode] = None,
+                       new_data: BahnsteigGraphNode | None = None,
                        del_old_parent: bool = False,
                        dry_run: bool = False) -> bool:
         """
@@ -527,8 +530,8 @@ class BahnhofGraph(nx.DiGraph):
         if new_parent == old_parent:
             raise ValueError(f"Gleis {gleis} ist schon ein Mitglied von {new_parent}!")
 
-        if new_data is None and not self.has_node(new_parent):
-            new_data = old_data.copy()
+        if new_data is None and old_data is not None and not self.has_node(new_parent):
+            new_data = copy.copy(old_data)
         if new_data is not None:
             new_data['name'] = new_parent.name
             new_data['typ'] = new_parent.typ
@@ -726,7 +729,7 @@ class BahnhofGraph(nx.DiGraph):
         for node in self.list_children(BahnhofElement(BahnhofElement.Typ.BST, BahnhofElement.Typ.ANST), {BahnhofElement.Typ.ANST}):
             yield node.name
 
-    def hierarchical_index(self, elements: Iterable[BahnhofElement]) -> Dict[BahnhofElement, Tuple[Union[int, str], ...]]:
+    def hierarchical_index(self, elements: Iterable[BahnhofElement]) -> dict[BahnhofElement, tuple[int | str, ...]]:
         """
         Erstellt einen hierarchischen Sortierindex von Gleisen.
 
@@ -757,14 +760,17 @@ class BahnhofGraph(nx.DiGraph):
             parents = [be] + list(self.list_parents(be))
             keys = []
             for e in reversed(parents):
-                node = self.nodes[e]
+                node = cast(BahnsteigGraphNode, self.nodes[e])
                 key = self.gleisschema.gleisname_sortkey(node.name)
                 keys.append(node.get('ordnung', 0))
                 keys.extend(key)
             sortierung[be] = tuple(keys)
         return sortierung
 
-    def map_from_other_graph(self, original_element: BahnhofElement, original_graph: 'BahnhofGraph') -> Optional[BahnhofElement]:
+    def map_from_other_graph(self,
+                             original_element: BahnhofElement,
+                             original_graph: BahnhofGraph,
+                             ) -> BahnhofElement | None:
         """
         Bahnhofelement von einem anderen Graphen übersetzen
 
@@ -840,13 +846,18 @@ class BahnhofGraph(nx.DiGraph):
 
         agl_gleise = {}
         for anschluss, data in signalgraph.nodes(data=True):
+            data = cast(SignalGraphNode, data)
             if data.typ in {Knoten.Typ.EINFAHRT, Knoten.Typ.AUSFAHRT}:
                 agl = data.name
                 agl_label = BahnhofElement(BahnhofElement.Typ.AGL, agl)
                 try:
                     agl_data = self.nodes[agl_label]
                 except KeyError:
-                    agl_data = BahnsteigGraphNode(name=agl, typ=BahnhofElement.Typ.AGL, enr=data.enr, gleise=0, auto=True)
+                    agl_data = BahnsteigGraphNode(name=agl, 
+                                                  typ=BahnhofElement.Typ.AGL, 
+                                                  enr=data.enr, 
+                                                  gleise=0, 
+                                                  auto=True,)
                     agl_gleise[agl_label] = 0.
 
                 if data.typ is Knoten.Typ.EINFAHRT:
@@ -869,7 +880,7 @@ class BahnhofGraph(nx.DiGraph):
         for agl_label, gleise in agl_gleise.items():
             self.nodes[agl_label]['gleise'] = int(gleise + 0.5)
 
-    def import_konfiguration(self, elemente: Iterable[Dict[str, Any]]):
+    def import_konfiguration(self, elemente: Iterable[dict[str, Any]]):
         """
         Konfiguration importieren
 
@@ -889,6 +900,7 @@ class BahnhofGraph(nx.DiGraph):
         # Schritt 1: Default-Graph importieren
         new_graph = BahnhofGraph()
         for node, data in self.nodes(data=True):
+            data = cast(BahnsteigGraphNode, data)
             data.auto = True
             try:
                 parent_node = next(self.list_parents(node), None)
@@ -1050,7 +1062,7 @@ class BahnhofGraph(nx.DiGraph):
                 path = [str(node) for node in nx.ancestors(self, node)]
                 logger.error(f"{node} hat mehrere Eltern. {path}")
 
-    def export_konfiguration(self) -> Sequence[Dict[str, Union[str, int, float, bool]]]:
+    def export_konfiguration(self) -> Sequence[dict[str, str | int | float | bool]]:
         """
         Bahnhofgraph exportieren für Konfigurationsdatei
 
@@ -1079,8 +1091,8 @@ class BahnhofGraph(nx.DiGraph):
             # e1 ist der Stammknoten
             if e1.typ is BahnhofElement.Typ.STW:
                 continue
-            data1: BahnsteigGraphNode = self.nodes[e1]
-            data2: BahnsteigGraphNode = self.nodes[e2]
+            data1 = cast(BahnsteigGraphNode, self.nodes[e1])
+            data2 = cast(BahnsteigGraphNode, self.nodes[e2])
             element = {'name': e2.name,
                        'typ': str(e2.typ),
                        'auto': data2.auto and data1.auto,
