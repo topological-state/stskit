@@ -1,5 +1,6 @@
 import json
 import logging
+from typing import Any
 
 import networkx as nx
 
@@ -19,15 +20,15 @@ class JSONEncoder(json.JSONEncoder):
     ~~~~~~
     """
 
-    def default(self, obj):
-        if isinstance(obj, set):
-            return dict(__class__='set', data=list(obj))
-        if isinstance(obj, frozenset):
-            return dict(__class__='frozenset', data=list(obj))
-        if isinstance(obj, nx.Graph):
+    def default(self, o: Any) -> Any:
+        if isinstance(o, set):
+            return dict(__class__='set', data=list(o))
+        if isinstance(o, frozenset):
+            return dict(__class__='frozenset', data=list(o))
+        if isinstance(o, nx.Graph):
             return "networkx.Graph"
         else:
-            return super().default(obj)
+            return super().default(o)
 
 
 def json_object_hook(d):
