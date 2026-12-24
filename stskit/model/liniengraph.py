@@ -71,7 +71,7 @@ class LinienGraph(nx.Graph):
         """
         Das Label vom Liniengraph entspricht dem des BahnsteigGraph, i.d.R. auf Stufe Bf und Anst.
         """
-        return LinienLabelType(typ, name)
+        return LinienLabelType.from_strings(typ, name)
 
     def linie_eintragen(self,
                         ziel1: ZielGraphNode, bahnhof1: BahnsteigGraphNode,
