@@ -9,18 +9,18 @@ Die Daten werden in Python-Typen übersetzt.
 Einige der Klassen haben noch zusätzliche Attribute, die vom Klienten ausgefüllt werden.
 
 Alle Objekte werden leer konstruiert und über die update-Methode mit Daten gefüllt.
-Die update-Methoden erwarten geparste xml-Daten in einem untangle.Element-Objekt.
+Die update-Methoden erwarten geparste xml-Daten in einem `untangle.Element-Objekt`.
 """
 
 from __future__ import annotations
-from collections.abc import Iterable, Mapping, Generator
+from collections.abc import Mapping, Generator
 import datetime
 from enum import IntEnum
 import logging
 import networkx as nx
 import numpy as np
 import re
-from typing import NamedTuple
+from typing import NamedTuple, Self, cast
 import untangle
 import weakref
 
@@ -43,9 +43,11 @@ def time_to_minutes(dt: datetime.datetime | datetime.time | datetime.timedelta) 
     """
     try:
         # datetime, time
+        dt = cast(datetime.datetime | datetime.time, dt)
         return dt.hour * 60 + dt.minute + round(dt.second / 60)
     except AttributeError:
         # timedelta
+        dt = cast(datetime.timedelta, dt)
         return round(dt.seconds / 60)
 
 
@@ -64,9 +66,11 @@ def time_to_seconds(dt: datetime.datetime | datetime.time | datetime.timedelta) 
     """
     try:
         # datetime, time
+        dt = cast(datetime.datetime | datetime.time, dt)
         return dt.hour * 3600 + dt.minute * 60 + dt.second
     except AttributeError:
         # timedelta
+        dt = cast(datetime.timedelta, dt)
         return dt.seconds
 
 
@@ -322,8 +326,20 @@ class Knoten:
         self.nachbarn: weakref.WeakValueDictionary[int | str, Knoten] = weakref.WeakValueDictionary()
         self.zuege: weakref.WeakValueDictionary[int, ZugDetails] = weakref.WeakValueDictionary()
 
-    def __eq__(self, other: Knoten) -> bool:
-        return self.key == other.key
+    def __eq__(self, value: object) -> bool:
+        """
+        Knoten sind gleich, wenn sie den gleichen key haben.
+
+        Args:
+            value: 
+
+        Returns:
+            True oder False
+        """
+        if isinstance(value, Knoten):
+            return self.key == value.key
+        else:
+            return False
 
     def __hash__(self) -> int:
         return hash(self.key)
@@ -420,8 +436,11 @@ class ZugDetails:
         self.ziel_index: int | None = None
         self.stamm_zids: set[int] = set()
 
-    def __eq__(self, other: ZugDetails) -> bool:
-        return self.zid == other.zid
+    def __eq__(self, value: object) -> bool:
+        if isinstance(value, ZugDetails):
+            return self.zid == value.zid
+        else:
+            return False
 
     def __hash__(self) -> int:
         return hash(self.zid)
@@ -452,34 +471,34 @@ class ZugDetails:
         return f"ZugDetails({self.zid}, {self.name}, {self.von}, {self.nach}, {self.verspaetung:+}," \
                f"{self.sichtbar}, {self.gleis}/{self.plangleis}, {self.amgleis})"
 
-    def update(self, zugdetails: Mapping) -> ZugDetails:
+    def update(self, attributes: Mapping) -> Self:
         """
         Attributwerte vom xml-Dokument übernehmen.
 
         Der Fahrplan wird von dieser Methode nicht berührt.
 
         Args:
-            zugdetails: Mapping mit den Attributen aus dem xml-Tag.
+            attributes: Mapping mit den Attributen aus dem xml-Tag.
 
         Returns:
             self
         """
 
-        self.zid = int(zugdetails['zid'])
-        self.name = str(zugdetails['name']).strip()
+        self.zid = int(attributes['zid'])
+        self.name = str(attributes['name']).strip()
         try:
-            self.verspaetung = int(zugdetails['verspaetung'])
+            self.verspaetung = int(attributes['verspaetung'])
         except TypeError:
             pass
-        self.gleis = str(zugdetails['gleis'] or "").strip() or self.gleis
-        self.plangleis = str(zugdetails['plangleis'] or "").strip() or self.plangleis
-        self.von = str(zugdetails['von']).strip()
-        self.nach = str(zugdetails['nach']).strip()
-        self.sichtbar = str(zugdetails['sichtbar']).lower() == 'true'
-        self.amgleis = str(zugdetails['amgleis']).lower() == 'true'
-        self.usertext = str(zugdetails['usertext'])
-        self.usertextsender = str(zugdetails['usertextsender'])
-        self.hinweistext = str(zugdetails['hinweistext'])
+        self.gleis = str(attributes['gleis'] or "").strip() or self.gleis
+        self.plangleis = str(attributes['plangleis'] or "").strip() or self.plangleis
+        self.von = str(attributes['von']).strip()
+        self.nach = str(attributes['nach']).strip()
+        self.sichtbar = str(attributes['sichtbar']).lower() == 'true'
+        self.amgleis = str(attributes['amgleis']).lower() == 'true'
+        self.usertext = str(attributes['usertext'])
+        self.usertextsender = str(attributes['usertextsender'])
+        self.hinweistext = str(attributes['hinweistext'])
         return self
 
     @property
@@ -593,13 +612,13 @@ class ZugDetails:
 
         for zeile in self.fahrplan:
             ziel = zeile.gleis
-            try:
+            if zeile.an is not None:
                 ankunftszeit = time_to_seconds(zeile.an)
-            except AttributeError:
+            else:
                 ankunftszeit = np.nan
-            try:
+            if zeile.ab is not None:
                 abfahrtszeit = time_to_seconds(zeile.ab)
-            except AttributeError:
+            else:
                 abfahrtszeit = np.nan
 
             if ziel:
@@ -614,9 +633,10 @@ class ZugDetails:
 
                 if start:
                     fahrzeit = ankunftszeit - startzeit
-                    graph.add_edge(start, ziel)
                     if not np.isnan(fahrzeit):
-                        graph.edges[start][ziel]['fahrzeit'] = fahrzeit
+                        graph.add_edge(start, ziel, fahrzeit=fahrzeit)
+                    else:
+                        graph.add_edge(start, ziel)
 
             start = ziel
             startzeit = abfahrtszeit
@@ -764,7 +784,7 @@ class Ereignis(ZugDetails):
         return f"Ereignis({self.zid}, {self.art}, {self.name}, {self.von}, {self.nach}, {self.verspaetung:+}," \
                f"{self.sichtbar}, {self.gleis}/{self.plangleis}, {self.amgleis})"
 
-    def __eq__(self, other: Ereignis) -> bool:
+    def __eq__(self, value: object) -> bool:
         """
         Gleichheit zweier Ereignisse
 
@@ -772,7 +792,10 @@ class Ereignis(ZugDetails):
         Dies kann dazu benutzt werden, wiederholte Ereignismeldungen zu filtern.
         (Die Pluginschnittstelle schickt gewisse ereignismeldungen wie rothalt und abfahrt wiederholt.)
         """
-        return self.art == other.art and self.zid == other.zid and self.gleis == other.gleis
+        if isinstance(value, Ereignis):
+            return self.art == value.art and self.zid == value.zid and self.gleis == value.gleis
+        else:
+            return False
 
     def __hash__(self) -> int:
         """
@@ -785,15 +808,15 @@ class Ereignis(ZugDetails):
         """
         return hash((self.art, self.zid, self.gleis))
 
-    def update(self, ereignis: Mapping) -> Ereignis:
+    def update(self, attributes: Mapping) -> Self:
         """
         Attributwerte vom xml-Dokument übernehmen.
 
         Args:
-            ereignis: Mapping mit den Attributen aus dem xml-Tag.
+            attributes: Mapping mit den Attributen aus dem xml-Tag.
         """
-        super().update(ereignis)
-        self.art = str(ereignis['art'])
+        super().update(attributes)
+        self.art = str(attributes['art'])
 
         return self
 
@@ -882,14 +905,15 @@ class FahrplanZeile:
             `plan` ist das Plangleis.
         """
 
-        if self._fid is None:
+        if self._fid is not None:
+            return self._fid
+        else:
             try:
-                zeit = time_to_minutes(self.an or self.ab)
+                zeit = time_to_minutes(self.an or self.ab or datetime.time(0))
             except (AttributeError, TypeError):
                 zeit = 0
-            self._fid = FahrplanZeileID(self.zug.zid, zeit, self.plan)
-
-        return self._fid
+            self._fid = fid = FahrplanZeileID(self.zug.zid, zeit, self.plan)
+            return fid
 
     def __hash__(self) -> int:
         """
@@ -903,7 +927,7 @@ class FahrplanZeile:
 
         return hash(self.fid)
 
-    def __eq__(self, other: FahrplanZeile) -> bool:
+    def __eq__(self, value: object) -> bool:
         """
         Gleichheit von zwei Fahrplanzeilen feststellen.
 
@@ -911,12 +935,15 @@ class FahrplanZeile:
         Jedes plangleis kommt im sts-Fahrplan nur einmal vor.
 
         Args:
-            other: zu vergleichendes FahrplanZeile-Objekt
+            value: zu vergleichendes FahrplanZeile-Objekt
 
         Returns:
             True, wenn Zug und Plangleis übereinstimmen, sonst False
         """
-        return self.zug.zid == other.zug.zid and self.plan == other.plan
+        if isinstance(value, FahrplanZeile):
+            return self.zug.zid == value.zug.zid and self.plan == value.plan
+        else:
+            return False
 
     def __str__(self):
         if self.gleis == self.plan:
@@ -927,48 +954,48 @@ class FahrplanZeile:
     def __repr__(self):
         return f"FahrplanZeile({self.gleis}, {self.plan}, {self.an}, {self.ab}, {self.flags})"
 
-    def update(self, item: Mapping) -> FahrplanZeile:
+    def update(self, attributes: Mapping) -> FahrplanZeile:
         """
         Daten von untangle-Element oder anderer FahrplanZeile übernehmen.
 
         Es werden nur die Attribute übernommen, die von der Pluginschnittstelle geliefert werden.
 
         Args:
-            item: eines von folgenden Objekten:
+            attributes: eines von folgenden Objekten:
 
                 - untangle.Element mit dem gleis-Tag von der Simulatorschnittstelle,
                 - ein anderes FahrplanZeile-Objekt,
                 - Dictionary mit Werten, die den Attributen dieser Klasse entsprechen.
         """
 
-        if isinstance(item, self.__class__):
-            item = item.__dict__
+        if isinstance(attributes, self.__class__):
+            attributes = attributes.__dict__
 
-        if isinstance(item, untangle.Element):
-            self.gleis = str(item['name']).strip()
+        if isinstance(attributes, untangle.Element):
+            self.gleis = str(attributes['name']).strip()
         else:
-            self.gleis = str(item['gleis']).strip()
+            self.gleis = str(attributes['gleis']).strip()
 
-        self.plan = str(item['plan']).strip()
+        self.plan = str(attributes['plan']).strip()
 
         try:
-            if item['an'] is None or isinstance(item['an'], datetime.time):
-                self.an = item['an']
+            if attributes['an'] is None or isinstance(attributes['an'], datetime.time):
+                self.an = attributes['an']
             else:
-                self.an = datetime.time.fromisoformat(item['an'])
+                self.an = datetime.time.fromisoformat(str(attributes['an']))
         except (TypeError, ValueError):
             self.an = None
 
         try:
-            if item['an'] is None or isinstance(item['ab'], datetime.time):
-                self.ab = item['ab']
+            if attributes['an'] is None or isinstance(attributes['ab'], datetime.time):
+                self.ab = attributes['ab']
             else:
-                self.ab = datetime.time.fromisoformat(item['ab'])
+                self.ab = datetime.time.fromisoformat(str(attributes['ab']))
         except (TypeError, ValueError):
             self.ab = None
 
-        self.flags = str(item['flags']).strip()
-        self.hinweistext = str(item['hinweistext'])
+        self.flags = str(attributes['flags']).strip()
+        self.hinweistext = str(attributes['hinweistext'])
 
         return self
 
@@ -980,7 +1007,7 @@ class FahrplanZeile:
             return None
 
     @ersatzzug.setter
-    def ersatzzug(self, val: ZugDetails):
+    def ersatzzug(self, val: ZugDetails | None):
         if val is not None:
             self._ersatzzug = weakref.ref(val)
         else:
@@ -994,7 +1021,7 @@ class FahrplanZeile:
             return None
 
     @fluegelzug.setter
-    def fluegelzug(self, val: ZugDetails):
+    def fluegelzug(self, val: ZugDetails | None):
         if val is not None:
             self._fluegelzug = weakref.ref(val)
         else:
@@ -1008,7 +1035,7 @@ class FahrplanZeile:
             return None
 
     @kuppelzug.setter
-    def kuppelzug(self, val: ZugDetails):
+    def kuppelzug(self, val: ZugDetails | None):
         if val is not None:
             self._kuppelzug = weakref.ref(val)
         else:
