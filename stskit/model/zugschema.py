@@ -9,6 +9,8 @@ Die Zugbeschriftung definiert, wie Züge in den Grafiken beschriftet werden.
 Das Modul enthält neben den Datenklassen auch Modelle für Qt-Widgets.
 """
 
+from __future__ import annotations
+from stskit.dispo.anlage import Anlage
 import json
 import logging
 import os
@@ -735,7 +737,7 @@ class ZugFormatter:
     """
 
     def __init__(self,
-                 anlage: 'Anlage',
+                 anlage: Anlage,
                  zug: ZugGraphNode,
                  ziel: Optional[ZielGraphNode] = None,
                  ankunft: Optional[EreignisGraphNode] = None,
@@ -1089,7 +1091,7 @@ class Zugbeschriftung:
 
     """
 
-    def __init__(self, anlage: 'Anlage'):
+    def __init__(self, anlage: Anlage):
         self._anlage = anlage
 
     def format_slot_label(self,

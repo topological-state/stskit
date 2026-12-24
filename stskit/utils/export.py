@@ -20,8 +20,8 @@ class JSONEncoder(json.JSONEncoder):
     """
 
     def default(self, obj):
-        if isinstance(obj, Set):
-            return dict(__class__='Set', data=list(obj))
+        if isinstance(obj, set):
+            return dict(__class__='set', data=list(obj))
         if isinstance(obj, frozenset):
             return dict(__class__='frozenset', data=list(obj))
         if isinstance(obj, nx.Graph):

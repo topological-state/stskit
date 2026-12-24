@@ -45,7 +45,7 @@ class BahnhofElement(NamedTuple):
             return _bahnhofelement_vollname[self]
 
         @property
-        def supertyp(self) -> Typ:
+        def supertyp(self) -> BahnhofElement.Typ:
             return _bahnhofelement_supertyp[self]
 
     typ: Typ

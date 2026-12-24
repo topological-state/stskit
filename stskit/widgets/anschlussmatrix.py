@@ -3,7 +3,10 @@ datenstrukturen und fenster für anschlussmatrix
 
 
 """
+
+from __future__ import annotations
 import logging
+from typing import TYPE_CHECKING
 
 from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
 from matplotlib.figure import Figure
@@ -21,6 +24,7 @@ from stskit.model.zugschema import ZugschemaAuswahlModell
 
 from stskit.qt.icons import set_action_icons
 from stskit.qt.ui_anschlussmatrix import Ui_AnschlussmatrixWindow
+from stskit.zentrale import DatenZentrale
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
@@ -28,7 +32,7 @@ logger.addHandler(logging.NullHandler())
 
 class AnschlussmatrixWindow(QtWidgets.QMainWindow):
 
-    def __init__(self, zentrale: 'DatenZentrale'):
+    def __init__(self, zentrale: DatenZentrale):
         super().__init__()
 
         self.zentrale = zentrale
@@ -370,8 +374,7 @@ class AnschlussmatrixWindow(QtWidgets.QMainWindow):
             i_ab = self.anschlussmatrix.zid_abfahrten_index.index(zid_ab)
             i_an = self.anschlussmatrix.zid_ankuenfte_index.index(zid_an)
             if self.anschlussmatrix.anschlussstatus[i_ab, i_an] in {ANSCHLUSS_ABWARTEN}:
-                self.zentrale.betrieb.abfahrt_zuruecksetzen(self.anschlussmatrix.abfahrt_ereignisse[zid_ab],
-                                                            self.anschlussmatrix.ankunft_ereignisse[zid_an])
+                self.zentrale.betrieb.abfahrt_zuruecksetzen(self.anschlussmatrix.abfahrt_ereignisse[zid_ab],)
 
         self.daten_update()
         self.grafik_update()

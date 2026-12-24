@@ -50,7 +50,7 @@ invalid-return-type = "ignore"
 #not-subscriptable = "ignore"
 possibly-missing-attribute = "ignore"
 unresolved-attribute = "ignore"
-unresolved-reference = "ignore"
+#unresolved-reference = "ignore"
 #unsupported-operator = "ignore"
 
 [tool.ty.src]
