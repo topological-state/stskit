@@ -1,17 +1,14 @@
 import logging
-from typing import TypeVar
+import types
 
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
 
 
-T = TypeVar('T')
-
-
-def dict_property(
+def dict_property[T](
         name: str,
-        type_: type[T],
+        type_: T,
         docstring: str | None = None,
     ) -> property:
     """

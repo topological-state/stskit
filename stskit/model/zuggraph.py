@@ -1,5 +1,7 @@
+from __future__ import annotations
+
 import logging
-from typing import Any, Callable, Dict, Iterable, Optional, Set, Tuple, TypeVar, Union
+from typing import cast
 
 import networkx as nx
 
@@ -18,7 +20,7 @@ class ZugGraphNode(dict):
     gattung = dict_property("gattung", str)
     von = dict_property("von", str)
     nach = dict_property("nach", str)
-    verspaetung = dict_property("verspaetung", Union[int, float], docstring="Verspaetung in Minuten")
+    verspaetung = dict_property("verspaetung", int | float, docstring="Verspaetung in Minuten")
     sichtbar = dict_property("sichtbar", bool)
     ausgefahren = dict_property("ausgefahren", bool)
     gleis = dict_property("gleis", str)
@@ -87,9 +89,9 @@ class ZugGraph(nx.DiGraph):
 
     def __init__(self, incoming_graph_data=None, **attr):
         super().__init__(incoming_graph_data, **attr)
-        self.aenderungen: Dict[int, ZugGraphNode | None] = {}
+        self.aenderungen: dict[int, ZugGraphNode | None] = {}
 
-    def vollstaendige_zuege(self) -> 'ZugGraph':
+    def vollstaendige_zuege(self) -> ZugGraph:
         """
         View des ZugGraph nur mit vollständigen Zügen
 
@@ -101,12 +103,12 @@ class ZugGraph(nx.DiGraph):
             zug_data = self.nodes[node]
             return 'ausgefahren' in zug_data
 
-        return nx.subgraph_view(self, filter_node=filter_vollstaendige_zuege)
+        return cast(ZugGraph, nx.subgraph_view(self, filter_node=filter_vollstaendige_zuege))
 
     def reset_aenderungen(self):
         self.aenderungen = {}
 
-    def zug_details_importieren(self, zug: ZugDetails) -> Optional[ZugGraphNode]:
+    def zug_details_importieren(self, zug: ZugDetails) -> ZugGraphNode | None:
         """
         Einzelnen Zug im Zuggraph aktualisieren.
 
