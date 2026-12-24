@@ -25,19 +25,26 @@ Der Ablauf ist wie folgt:
 
 """
 
+from __future__ import annotations
 from abc import ABCMeta, abstractmethod
 from collections.abc import Generator
 import copy
 import logging
 import math
-from typing import List, NamedTuple, Optional
+from typing import NamedTuple, cast
 
 import networkx as nx
 
 from stskit.plugin.stsobj import Ereignis, format_minutes
 from stskit.model.graphbasics import dict_property
 from stskit.model.bahnhofgraph import BahnhofElement
-from stskit.model.zielgraph import ZielGraph, ZielGraphNode, ZielGraphEdge, ZielLabelType, MIN_MINUTES
+from stskit.model.zielgraph import (
+    ZielGraph,
+    ZielGraphNode,
+    ZielLabelType,
+    MIN_MINUTES,
+    ZielGraphEdge,
+)
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
@@ -45,18 +52,63 @@ logger.addHandler(logging.NullHandler())
 
 class EreignisLabelType(NamedTuple):
     """
-    Identifikation des Ereignisses.
+    Identifikation des Ereignisses = Label im Ereignisgraph
+    
+    Attributes:
+        zid: Zug-ID
+        zeit: Ankunfts- oder Abfahrtszeit in Minuten
+        typ: Art des Ereignisses, siehe `EreignisGraphNode.typ`.
 
     """
     zid: int
-    zeit: float
+    zeit: float | int
     typ: str
 
 
 class EreignisGraphNode(dict):
     """
-    EreignisGraphNode
+    Ereignisdaten
 
+    !!! note
+        Der Bahnhofgraph kann sich zur Laufzeit ändern.
+        Wir definieren daher keine statischen Bf- und Bft-Attribute.
+
+    Attributes:
+        zid: Zug-ID
+        fid: Fahrplanziel-ID bestehend aus Zug-ID, Ankunfts- oder Abfahrtszeit in Minuten, Plangleis.
+            Dies ist das Nodelabel im Zielgraph, siehe `stsobj.FahrplanZeile.fid`.
+            Vom Fdl eingefügte Ereignisse haben kein fid.
+        typ: Art des Ereignisses:
+            'An': Ankunft,
+            'Ab': Abfahrt,
+            'E': Ersatz,
+            'F': Flügelung,
+            'K': Kupplung.
+        quelle: Quelle des Eintrags:
+            'sts': Zugdetails vom Simulator,
+            'fdl': Fahrdienstleiter
+        plan: Gleis- oder Anschlussname nach Fahrplan.
+        plan_bst: Plangleis in Betriebsstellen-Notation.
+        gleis: Gleis- oder Anschlussname nach aktueller Disposition.
+        gleis_bst: Effektives Gleis in Betriebsstellen-Notation.
+        zeit: Zeitwert, der in der Knoten-ID verwendet wird.
+            Dieser entspricht, wo möglich, dem t_plan-Property,
+            kann aber auch davon abweichen, damit die ID eindeutig ist.
+            Der Wert muss vom Ersteller gesetzt werden.
+        t_plan: Geplante Uhrzeit in Minuten
+        t_fdl: Vom Fdl korrigierte Uhrzeit in Minuten
+        t_prog: Geschätzte Uhrzeit in Minuten
+        t_mess: Gemessene Uhrzeit in Minuten
+        vorzeitig: Vorzeitige Abfahrt möglich
+        s: Ort in Minuten
+        bst: Betriebsstelle (Bahnhof oder Anschlussgruppe), in der das Ereignis stattfindet. 
+            Wird nur lokal genutzt (z.B. vom Bildfahrplan). In der zentralen Datenbank undefiniert.
+        farbe: Linienfarbe in Matplotlib-Notation.
+            Wird nur lokal genutzt (z.B. vom Bildfahrplan). In der zentralen Datenbank undefiniert.
+        marker: Grafiksymbol nach Matplotlib-Notation. 
+            Wird nur lokal genutzt (z.B. vom Bildfahrplan). In der zentralen Datenbank undefiniert.
+        auswahl: Benutzerauswahl.
+            Wird nur lokal genutzt (z.B. vom Bildfahrplan). In der zentralen Datenbank undefiniert.
     """
 
     zid = dict_property("zid", int, docstring="Zug-ID")
@@ -125,7 +177,7 @@ class EreignisGraphNode(dict):
         return EreignisLabelType(self.zid, self.zeit, self.typ)
 
     @property
-    def t_eff(self) -> float:
+    def t_eff(self) -> float | int:
         """
         Effektive Uhrzeit des Ereignisses.
 
@@ -138,7 +190,7 @@ class EreignisGraphNode(dict):
 
         result = self.get("t_mess") or self.get("t_fdl") or self.get("t_prog") or self.get("t_plan")
         if result is not None:
-            return result
+            return cast(float | int, result)
         else:
             raise AttributeError(f"Ereignis {self.node_id} hat kein Zeitattribut.")
 
@@ -223,7 +275,8 @@ class EreignisGraph(nx.DiGraph):
 
     def copy(self, as_view=False):
         obj = super().copy(as_view)
-
+        obj = cast(EreignisGraph, obj)
+        
         if as_view:
             obj.zuege = self.zuege
             obj.zuganfaenge = self.zuganfaenge
@@ -424,7 +477,10 @@ class EreignisGraph(nx.DiGraph):
             else:
                 aktuell = None
 
-    def prev_ereignis(self, label: EreignisLabelType, typ: Optional[str] = None) -> Optional[EreignisLabelType]:
+    def prev_ereignis(self, 
+                      label: EreignisLabelType, 
+                      typ: str | None = None,
+                      ) -> EreignisLabelType | None:
         """
         Vorheriges Ereignislabel eines Zuges
 
@@ -448,7 +504,7 @@ class EreignisGraph(nx.DiGraph):
 
         return None
 
-    def next_ereignis(self, label: EreignisLabelType, typ: Optional[str] = None) -> Optional[EreignisLabelType]:
+    def next_ereignis(self, label: EreignisLabelType, typ: str | None = None) -> EreignisLabelType | None:
         """
         Nächstes Ereignislabel eines Zuges
 
@@ -557,6 +613,7 @@ class EreignisGraph(nx.DiGraph):
 
         node_builders = {}
         for zg1, zg1_data in zg.nodes(data=True):
+            zg1_data = cast(ZielGraphNode, zg1_data)
             builder = ZielEreignisNodeBuilder(self)
             builder.import_ziel(zg, zg1_data)
             builder.quelle = quelle
@@ -564,6 +621,7 @@ class EreignisGraph(nx.DiGraph):
 
         edge_builders = {}
         for zg1, zg2, zge_data in zg.edges(data=True):
+            zge_data = cast(ZielGraphEdge, zge_data)
             builder = None
 
             if zge_data.typ == 'P':
@@ -660,12 +718,12 @@ class EreignisGraph(nx.DiGraph):
         try:
             nodes = nx.topological_sort(self)
         except nx.NetworkXUnfeasible as e:
-            logger.error("Fehler beim Sortieren des Zielgraphen")
+            logger.error("Fehler beim Sortieren des Ereignisgraphen")
             logger.exception(e)
             return
 
         for zielnode in nodes:
-            ziel_data = self.nodes[zielnode]
+            ziel_data = cast(EreignisGraphNode, self.nodes[zielnode])
             if ziel_data.get("t_mess") is not None:
                 continue
 
@@ -822,9 +880,6 @@ class EreignisGraph(nx.DiGraph):
             ereignis: Ereignisobjekt vom PluginClient.
                 Benötigt werden die Attribute `zid` und `zeit`.
         """
-        if label is None:
-            return
-
         try:
             data = self.nodes[label]
         except KeyError:
@@ -839,8 +894,8 @@ class EreignisGraph(nx.DiGraph):
         logger.debug(f"Messzeit {label}, {ereignis.plangleis}, {data.t_mess}")
 
     def _sim_ereignis_update_planereignis(self, ereignis: Ereignis,
-                                         prev_label: EreignisLabelType,
-                                         cur_label: EreignisLabelType,
+                                         prev_label: EreignisLabelType | None,
+                                         cur_label: EreignisLabelType | None,
                                          next_typ: str = 'An'):
         """
         Plangleis und Planereignis aus Sim-Ereignis aktualisieren.
@@ -988,9 +1043,11 @@ class EreignisGraph(nx.DiGraph):
                 # kommt vor bei abfahrbereit nach ersatz
                 print("*** abfahrtsereignis nicht gefunden ***")
                 print(e)
-                print(f"    prev_label: {self.node_info(prev_label)}")
+                if prev_label is not None: 
+                    print(f"    prev_label: {self.node_info(prev_label)}")
                 print(f"    prev_plan: {self.zugplangleise.get(ereignis.zid)}")
-                print(f"    cur_label: {self.node_info(cur_label)}")
+                if cur_label is not None:
+                    print(f"    cur_label: {self.node_info(cur_label)}")
             else:
                 self._sim_ereignis_messzeit(cur_label, ereignis)
                 self.zugpositionen[ereignis.zid] = cur_label
@@ -1043,14 +1100,15 @@ class EreignisGraph(nx.DiGraph):
 
         elif prev_label.typ == "Ab":
             cur_label = self.next_ereignis(prev_label, "An")
-            next_label = self.next_ereignis(cur_label, "Ab")
-            try:
-                if self.edges[(cur_label, next_label)]['typ'] == "B":
-                    print("Betriebshalt auf Strecke?")
-                    # self.messzeit_setzen(cur_label, ereignis)
-                    # self.zugpositionen[ereignis.zid] = cur_label
-            except KeyError:
-                pass
+            if cur_label is not None:
+                next_label = self.next_ereignis(cur_label, "Ab")
+                try:
+                    if self.edges[(cur_label, next_label)]['typ'] == "B":
+                        print("Betriebshalt auf Strecke?")
+                        # self.messzeit_setzen(cur_label, ereignis)
+                        # self.zugpositionen[ereignis.zid] = cur_label
+                except KeyError:
+                    pass
 
         # print("rothalt")
         # print(f"    prev_label: {self.node_info(prev_label)}")
@@ -1093,7 +1151,7 @@ class EreignisGraph(nx.DiGraph):
         if prev_label.typ == "An":
             cur_label = self.next_ereignis(prev_label, "Ab")
             try:
-                if self.edges[(prev_label, cur_label)]['typ'] == "B":
+                if cur_label is not None and self.edges[(prev_label, cur_label)]['typ'] == "B":
                     print("Abfahrt von Betriebshalt")
                     self._sim_ereignis_messzeit(cur_label, ereignis)
                     self.zugpositionen[ereignis.zid] = cur_label
@@ -1127,7 +1185,8 @@ class EreignisGraph(nx.DiGraph):
         except (AttributeError, ValueError, KeyError) as e:
             print("*** ersatzereignis nicht gefunden ***")
             print(e)
-            print(f"    prev_label: {self.node_info(prev_label)}")
+            if prev_label is not None:
+                print(f"    prev_label: {self.node_info(prev_label)}")
             print(f"    prev_plan: {self.zugplangleise.get(ereignis.zid)}")
         else:
             self._sim_ereignis_messzeit(cur_label, ereignis)
@@ -1168,7 +1227,8 @@ class EreignisGraph(nx.DiGraph):
         except (AttributeError, ValueError, KeyError) as e:
             print("*** kuppelnereignis nicht gefunden ***")
             print(e)
-            print(f"    prev_label: {self.node_info(prev_label)}")
+            if prev_label is not None:
+                print(f"    prev_label: {self.node_info(prev_label)}")
             print(f"    prev_plan: {self.zugplangleise.get(ereignis.zid)}")
         else:
             self._sim_ereignis_messzeit(cur_label, ereignis)
@@ -1194,7 +1254,8 @@ class EreignisGraph(nx.DiGraph):
         except (AttributeError, ValueError, KeyError) as e:
             print("*** flügelnereignis nicht gefunden ***")
             print(e)
-            print(f"    prev_label: {self.node_info(prev_label)}")
+            if prev_label is not None:
+                print(f"    prev_label: {self.node_info(prev_label)}")
             print(f"    prev_plan: {self.zugplangleise.get(ereignis.zid)}")
             return
         else:
@@ -1250,7 +1311,8 @@ class EreignisGraph(nx.DiGraph):
             if zid is not None:
                 kwargs['zid'] = zid
 
-        for label in self.zugpfad(start_zid, ersatz=True, kuppeln=True):
+        pfad = self.zugpfad(start_zid, ersatz=True, kuppeln=True) if start_zid is not None else []
+        for label in pfad:
             if start is not None:
                 if label == start:
                     start = None
@@ -1314,7 +1376,7 @@ class EreignisNodeBuilder(metaclass=ABCMeta):
         Das Ereignislabel wird von einlaufenden Kanten referenziert.
         Das Label ist erst nach Ausführen der add_to_graph-Methode gültig!
         """
-        return None
+        ...
 
     @abstractmethod
     def last_label(self) -> EreignisLabelType:
@@ -1324,7 +1386,7 @@ class EreignisNodeBuilder(metaclass=ABCMeta):
         Das Ereignislabel wird von auslaufenden Kanten referenziert.
         Das Label ist erst nach Ausführen der add_to_graph-Methode gültig!
         """
-        return None
+        ...
 
     @abstractmethod
     def add_to_graph(self):
@@ -1334,7 +1396,7 @@ class EreignisNodeBuilder(metaclass=ABCMeta):
         Die Methode fügt die von dem Builder verantworteten Knoten und internen Kanten dem EreignisGraph hinzu.
         Die Methode darf nur beim ersten Aufruf eine Wirkung zeigen.
         """
-        self.ausgefuehrt = True
+        ...
 
 
 class ZielEreignisNodeBuilder(EreignisNodeBuilder):
@@ -1362,13 +1424,13 @@ class ZielEreignisNodeBuilder(EreignisNodeBuilder):
 
     def __init__(self, graph: EreignisGraph):
         super().__init__(graph)
-        self.zid: Optional[int] = None
-        self.fid: Optional[ZielLabelType] = None
-        self.node_template: Optional[EreignisGraphNode] = None
-        self.edge_template: Optional[EreignisGraphEdge] = None
-        self.nodes: List[EreignisGraphNode] = []
-        self.edges: List[EreignisGraphEdge] = []
-        self.kupplungen: List[EreignisGraphNode] = []
+        self.zid: int | None = None
+        self.fid: ZielLabelType | None = None
+        self.node_template: EreignisGraphNode | None = None
+        self.edge_template: EreignisGraphEdge | None = None
+        self.nodes: list[EreignisGraphNode] = []
+        self.edges: list[EreignisGraphEdge] = []
+        self.kupplungen: list[EreignisGraphNode] = []
 
     def first_label(self) -> EreignisLabelType:
         """
@@ -1397,9 +1459,10 @@ class ZielEreignisNodeBuilder(EreignisNodeBuilder):
         Mit den Eigenschaften des direkt importierten Ankunfts- oder Abfahrtsknotens (vor der Bearbeitung).
         Mit den Keyword-Argumenten können einzelne Attribute mit neuen Werten belegt werden.
 
-        :param attrs: Attribute mit neuen Werten initialisieren.
+        Args:
+            attrs: Attribute mit neuen Werten initialisieren.
         """
-        node = copy.copy(self.node_template)
+        node = cast(EreignisGraphNode, copy.copy(self.node_template))
         node.update(**attrs)
         return node
 
@@ -1410,9 +1473,10 @@ class ZielEreignisNodeBuilder(EreignisNodeBuilder):
         Mit Typ 'H' und dem Ziel entsprechenden Mindestaufenthalt.
         Mit den Keyword-Argumenten können einzelne Attribute mit neuen Werten belegt werden.
 
-        :param attrs: Attribute mit neuen Werten initialisieren.
+        Args:
+            attrs: Attribute mit neuen Werten initialisieren.
         """
-        edge = copy.copy(self.edge_template)
+        edge = cast(EreignisGraphEdge, copy.copy(self.edge_template))
         edge.update(**attrs)
         return edge
 
@@ -1650,11 +1714,11 @@ class ZielEreignisEdgeBuilder(EreignisEdgeBuilder):
 
     def __init__(self, graph: EreignisGraph):
         super().__init__(graph)
-        self.node1_builder: Optional[ZielEreignisNodeBuilder] = None
-        self.node2_builder: Optional[ZielEreignisNodeBuilder] = None
-        self.edges: List[EreignisGraphEdge] = []
+        self.node1_builder: ZielEreignisNodeBuilder | None = None
+        self.node2_builder: ZielEreignisNodeBuilder | None = None
+        self.edges: list[EreignisGraphEdge] = []
 
-    def set_edge(self, node1_builder: EreignisNodeBuilder, node2_builder: EreignisNodeBuilder):
+    def set_edge(self, node1_builder: ZielEreignisNodeBuilder, node2_builder: ZielEreignisNodeBuilder):
         self.node1_builder = node1_builder
         self.node2_builder = node2_builder
 
@@ -1685,6 +1749,9 @@ class PlanfahrtEdgeBuilder(ZielEreignisEdgeBuilder):
     def add_to_graph(self):
         if self.ausgefuehrt:
             return
+
+        assert isinstance(self.node1_builder, ZielEreignisNodeBuilder)
+        assert isinstance(self.node2_builder, ZielEreignisNodeBuilder)
 
         try:
             n1 = self.node1_builder.last_label()
@@ -1720,6 +1787,8 @@ class ErsatzEdgeBuilder(ZielEreignisEdgeBuilder):
         """
 
         super().set_edge(node1_builder, node2_builder)
+        assert isinstance(self.node1_builder, ZielEreignisNodeBuilder)
+        assert isinstance(self.node2_builder, ZielEreignisNodeBuilder)
 
         node = self.node1_builder.new_node(typ='E')
         node.t_plan = self.node2_builder.nodes[-1].t_plan
@@ -1761,6 +1830,8 @@ class KupplungEdgeBuilder(ZielEreignisEdgeBuilder):
         """
 
         super().set_edge(node1_builder, node2_builder)
+        assert isinstance(self.node1_builder, ZielEreignisNodeBuilder)
+        assert isinstance(self.node2_builder, ZielEreignisNodeBuilder)
 
         node = self.node2_builder.new_node(typ='K')
         p1 = self.node1_builder.nodes[0].t_plan
@@ -1807,6 +1878,8 @@ class FluegelungEdgeBuilder(ZielEreignisEdgeBuilder):
         Der Flügelungszeitpunkt entspricht der Ankunftszeit plus Minimalaufenthaltszeit.
         """
         super().set_edge(node1_builder, node2_builder)
+        assert isinstance(self.node1_builder, ZielEreignisNodeBuilder)
+        assert isinstance(self.node2_builder, ZielEreignisNodeBuilder)
 
         node = self.node1_builder.new_node(typ='F')
         node.t_plan = self.node1_builder.nodes[0].t_plan
