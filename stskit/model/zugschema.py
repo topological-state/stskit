@@ -10,23 +10,25 @@ Das Modul enthält neben den Datenklassen auch Modelle für Qt-Widgets.
 """
 
 from __future__ import annotations
-from stskit.dispo.anlage import Anlage
+
 import json
 import logging
 import os
-import typing
+from typing import TYPE_CHECKING
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Optional, Set, Tuple, Union
+from typing import Any
 
 import matplotlib as mpl
 from PySide6 import QtCore, QtGui
-from PySide6.QtCore import QModelIndex
 
 from stskit.model.bahnhofgraph import BahnhofElement
 from stskit.model.ereignisgraph import EreignisGraphNode
 from stskit.model.zielgraph import ZielGraphNode
-from stskit.plugin.stsobj import ZugDetails
 from stskit.model.zuggraph import ZugGraphNode
+from stskit.plugin.stsobj import ZugDetails
+
+if TYPE_CHECKING:
+    from stskit.dispo.anlage import Anlage
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
@@ -55,23 +57,46 @@ REGIONEN_SCHEMA = {
     "Tschechien": "Tschechien",
     "Westschweiz": "Schweiz",
     "Zentralschweiz": "Schweiz",
-    "Zürich": "Schweiz"
-    }
+    "Zürich": "Schweiz",
+}
 
 
 class Zugschema:
-    """
-    Zugkategorien und Farbschema
+    """Zugkategorien und Farbschema.
 
-    Das Zugschema legt die Zuordnung von Zügen zu Kategorien sowie die Zuordnung von Kategorien zu Farben fest.
-    Beide Zuordnungsschritte sind konfigurierbar.
-    Die Zuordnung von Zügen zu einer bestimmten Kategorie basiert auf Gattung und Nummer.
+    Das Zugschema legt die Zuordnung von Zügen zu Kategorien sowie die
+    Zuordnung von Kategorien zu Farben fest. Beide Zuordnungsschritte sind
+    konfigurierbar. Die Zuordnung von Zügen zu einer bestimmten Kategorie
+    basiert auf Gattung und Nummer.
 
-    Als Zugkategorien sollten nur die unter DEFAULT_KATEGORIEN vordefinierten verwendet werden,
-    da diesen eine spezielle Bedeutung zukommt (z.b. ob ein Zug in der Anschlussmatrix vorkommt).
+    Als Zugkategorien sollten nur die unter ``DEFAULT_KATEGORIEN``
+    vordefinierten verwendet werden, da diesen eine spezielle Bedeutung
+    zukommt (z. B. ob ein Zug in der Anschlussmatrix vorkommt).
 
-    Alle von matplotlib erkannten Farben wie auch RGB-Werte #RRGGBB können verwendet werden.
-    Eine Liste von Farben gibt es unter https://matplotlib.org/stable/gallery/color/named_colors.html.
+    Alle von matplotlib erkannten Farben sowie RGB-Werte im Format
+    ``#RRGGBB`` können verwendet werden. Eine Liste von Farben gibt es unter
+    https://matplotlib.org/stable/gallery/color/named_colors.html.
+    
+    Attributes:
+        name:
+            Name des Zugschemas, wie er im Namen der Konfigurationsdatei vorkommt
+        titel:
+            Benutzerfreundlicher Name des Zugschemas.
+            Der Titel des Zugschemas wird in der Konfigurationsdatei deklariert.
+        pfad:
+            Pfad der Konfigurationsdatei
+        gattungen:
+            Zuordnung von Gattungsnamen zu Zugkategorien
+        nummern:
+            Zuordnung von Zugnummerbereichen zu Zugkategorien
+        kategorien:
+            Zugkategorien: Kategorienkürzel -> Beschreibung
+        farben:
+            Farbschema: Kategorienkürzel -> Matplotlib-Farben
+        farbwert:
+            Farbschema: Kategorienkürzel -> Index in Farbtabelle
+        farbtabelle:
+            Farbschema in Matplotlib-Colormap: kategorienindex -> Farbe
     """
 
     DEFAULT_KATEGORIEN = {
@@ -84,45 +109,34 @@ class Zugschema:
         "K": ["Kombiverkehr", "tab:purple"],
         "D": ["Dienstzug", "tab:green"],
         "O": ["Sonderzug", "tab:pink"],
-        "R": ["Übriger Verkehr", "tab:gray"]}
+        "R": ["Übriger Verkehr", "tab:gray"],
+    }
 
     # Verfügbare zugschema-dateien. key = schema-name, value = dateipfad
-    schemadateien: Dict[str, os.PathLike] = {}
+    schemadateien: dict[str, os.PathLike] = {}
     # titel = Benutzerfreundlicher Name des Zugschemas
-    schematitel: Dict[str, str] = {}
+    schematitel: dict[str, str] = {}
 
-    def __init__(self):
-        # Name des Zugschemas, wie er im Namen der Konfigurationsdatei vorkommt
+    def __init__(self) -> None:
+        """Initialisiert ein leeres Zugschema mit den Standardkategorien."""
         self.name: str = ""
-        # Benutzerfreundlicher Name des Zugschemas.
-        # Der Titel des Zugschemas wird in der Konfigurationsdatei deklariert.
         self.titel: str = ""
-        # Pfad der Konfigurationsdatei
-        self.pfad: Optional[Path] = None
-        # Zuordnung von Gattungsnamen zu Zugkategorien
-        self.gattungen: Dict[str, str] = {}
-        # Zuordnung von Zugnummerbereichen zu Zugkategorien
-        self.nummern: Dict[Tuple[int, int], str] = {}
-        # Zugkategorien: Kategorienkürzel -> Beschreibung
-        self.kategorien: Dict[str, str] = {}
-        # Farbschema: Kategorienkürzel -> Matplotlib-Farben
-        self.farben: Dict[str, str] = {}
-        # Farbschema: Kategorienkürzel -> Index in Farbtabelle
-        self.farbwert: Dict[str, float] = {}
-        # Farbschema in Matplotlib-Colormap: kategorienindex -> Farbe
-        self.farbtabelle: Optional[mpl.Colormap] = None
+        self.pfad: Path | None = None
+        self.gattungen: dict[str, str] = {}
+        self.nummern: dict[tuple[int, int], str] = {}
+        self.kategorien: dict[str, str] = {}
+        self.farben: dict[str, str] = {}
+        self.farbwert: dict[str, float] = {}
+        self.farbtabelle: mpl.colors.Colormap | None = None
 
         d = {"kategorien": self.DEFAULT_KATEGORIEN}
         self.set_config(d)
 
-    def reset(self):
-        """
-        Schemadaten löschen und auf Ausgangswerte zurücksetzen
+    def reset(self) -> None:
+        """Setzt die Schemadaten auf die Ausgangswerte zurück.
 
-        Die Kategorien werden auf DEFAULT_KATEGORIEN zurückgesetzt,
-        alle anderen Attribute sind leer.
-
-        :return: None
+        Die Kategorien werden auf ``DEFAULT_KATEGORIEN`` zurückgesetzt;
+        alle anderen Attribute werden geleert.
         """
 
         self.name = ""
@@ -134,34 +148,35 @@ class Zugschema:
         d = {"kategorien": self.DEFAULT_KATEGORIEN}
         self.set_config(d)
 
-    def _update_farbtabelle(self):
+    def _update_farbtabelle(self) -> None:
+        """Erzeugt die interne Farbtabelle aus self.farben neu."""
         n = len(self.farben) - 1
         self.farbwert = {kat: idx / n for idx, kat in enumerate(self.farben.keys())}
         farben = [farbe for farbe in self.farben.values()]
         self.farbtabelle = mpl.colors.ListedColormap(farben)
 
-    def set_config(self, config: Dict):
-        """
-        Zugschema aus Konfiguration (Dictionary) übernehmen.
+    def set_config(self, config: dict) -> None:
+        """Übernimmt das Zugschema aus einem Konfigurations-Dictionary.
 
-        Diese Methode setzt alle Objektattribute ausser self.name und self.pfad.
-        Attribute, die im Dictionary fehlen, werden nicht verändert.
+        Diese Methode setzt alle Objektattribute ausser ``self.name`` und
+        ``self.pfad``. Attribute, die im Dictionary fehlen, werden nicht
+        verändert.
 
-        :param config:
-        :return:
+        Args:
+            config: Dictionary mit den Schemadaten.
         """
 
         try:
-            self.titel = config['titel']
+            self.titel = config["titel"]
         except KeyError:
             try:
                 # hatte früher einen anderen namen
-                self.titel = config['name']
+                self.titel = config["name"]
             except KeyError:
                 pass
 
         try:
-            for kat, schema in config['kategorien'].items():
+            for kat, schema in config["kategorien"].items():
                 try:
                     self.kategorien[kat] = schema[0]
                     self.farben[kat] = schema[1]
@@ -171,7 +186,7 @@ class Zugschema:
             pass
 
         try:
-            for gattung in config['gattungen']:
+            for gattung in config["gattungen"]:
                 try:
                     if gattung[0]:
                         self.gattungen[gattung[0]] = gattung[3]
@@ -184,44 +199,53 @@ class Zugschema:
 
         self._update_farbtabelle()
 
-    def get_config(self) -> Dict:
+    def get_config(self) -> dict:
+        """Liest die Konfiguration als Dictionary aus.
+
+        Der Dictionary kann direkt in eine JSON-Konfigurationsdatei geschrieben
+        werden.
+
+        Returns:
+            Dictionary mit den Schemadaten.
         """
-        Konfiguration als Dictionary auslesen.
 
-        Der Dictinary kann direkt in eine JSON-Konfigurationsdatei geschrieben werden.
-
-        :return:
-        """
-
-        kategorien = {kat: [self.kategorien[kat], self.farben[kat]] for kat in self.kategorien.keys()}
+        kategorien = {
+            kat: [self.kategorien[kat], self.farben[kat]]
+            for kat in self.kategorien.keys()
+        }
         gattungsnamen = [[name, 0, 0, kat] for name, kat in self.gattungen.items()]
-        gattungsnummern = [["", nummern[0], nummern[1], kat] for nummern, kat in self.nummern.items()]
-        config = {"_version": 1,
-                  "titel": self.titel,
-                  "kategorien": kategorien,
-                  "gattungen": gattungsnamen + gattungsnummern}
+        gattungsnummern = [
+            ["", nummern[0], nummern[1], kat] for nummern, kat in self.nummern.items()
+        ]
+        config = {
+            "_version": 1,
+            "titel": self.titel,
+            "kategorien": kategorien,
+            "gattungen": gattungsnamen + gattungsnummern,
+        }
 
         return config
 
-    def load_config(self, name: str, region: str = ""):
-        """
-        Zugschema aus Konfigurationsdatei laden.
+    def load_config(self, name: str, region: str = "") -> None:
+        """Lädt das Zugschema aus einer Konfigurationsdatei.
 
-        Das Dictionary self.schemadateien muss vorher mittels find_schemas befüllt werden.
-        Die Methode wählt das Schema in der folgenden Reihenfolge aus:
+        Das Dictionary ``self.schemadateien`` muss vorher mittels
+        :meth:`find_schemas` befüllt worden sein. Die Methode wählt das Schema
+        in der folgenden Reihenfolge aus:
 
-        - name (kommt i.d.R. aus der Stellwerkskonfiguration)
-        - REGIONEN_SCHEMA der Region (nicht alle Regionen sind dort erfasst)
-        - "deutschland" als default
+        1. ``name`` (kommt i.d.R. aus der Stellwerkskonfiguration),
+        2. ``REGIONEN_SCHEMA`` der Region (nicht alle Regionen sind dort
+           erfasst),
+        3. ``"deutschland"`` als Default.
 
-        Wenn der Name nicht aufgelöst werden kann, wird das alphabetisch erste erfasste Schema geladen.
-        Wenn kein Schema erfasst ist, bleibt das Schema leer
-        und eine Fehlermeldung wird in die Log-Datei geschrieben.
+        Wenn der Name nicht aufgelöst werden kann, wird das alphabetisch erste
+        erfasste Schema geladen. Wenn kein Schema erfasst ist, bleibt das
+        Schema leer und eine Fehlermeldung wird in die Log-Datei geschrieben.
 
-        :param name: Name des Zugschemas.
-            Der Name bestimmt die Konfigurationsdatei in self.schemadateien.
-        :param region: Name der Stellwerksregion aus der Anlageninfo. Optional.
-        :return: None
+        Args:
+            name: Name des Zugschemas. Der Name bestimmt die
+                Konfigurationsdatei in ``self.schemadateien``.
+            region: Name der Stellwerksregion aus der Anlageninfo. Optional.
         """
 
         self.reset()
@@ -245,42 +269,43 @@ class Zugschema:
                 return
 
         try:
-            with open(p, encoding='utf-8') as fp:
+            with open(p, encoding="utf-8") as fp:
                 d = json.load(fp)
             self.set_config(d)
             self.name = name
-            self.pfad = p
+            self.pfad = Path(p)
         except OSError:
             logger.error(f"Fehler beim Laden des Zugschemas {name} von {p}")
 
     @classmethod
-    def find_schemas(cls, path: os.PathLike):
-        """
-        Zugschemadateien suchen und in Liste aufnehmen
+    def find_schemas(cls, path: os.PathLike) -> None:
+        """Sucht Zugschemadateien und nimmt sie in die Klassenliste auf.
 
-        Sucht Zugschemadateien im angegebenen Verzeichnis und nimmt ihre Pfade in die klasseninterne Liste schemadateien auf.
-        Die Methode kann mehrmals aufgerufen werden (z.B. für Vorgabe und Benutzerkonfiguration).
-        Sie überschreibt dann vorbestehende Pfade gleichen Namens.
+        Sucht Dateien im Format ``zugschema.*.json`` im angegebenen Verzeichnis
+        und speichert ihre Pfade in ``cls.schemadateien``. Die Methode kann
+        mehrmals aufgerufen werden (z.B. für Vorgabe- und
+        Benutzerkonfiguration). Bereits vorhandene Pfade gleichen Namens werden
+        überschrieben.
 
-        :param path: Directorypfad
-        :return:
+        Args:
+            path: Verzeichnispfad, in dem nach Schemadateien gesucht wird.
         """
 
         p = Path(path)
         for fp in p.glob("zugschema.*.json"):
             try:
-                name = fp.name.split('.')[1]
+                name = fp.name.split(".")[1]
             except IndexError:
                 continue
 
             try:
-                with open(fp, encoding='utf-8') as f:
+                with open(fp, encoding="utf-8") as f:
                     d = json.load(f)
                     try:
-                        titel = d['titel']
+                        titel = d["titel"]
                     except KeyError:
                         try:
-                            titel = d['name']
+                            titel = d["name"]
                         except KeyError:
                             titel = name
             except OSError:
@@ -289,17 +314,20 @@ class Zugschema:
             cls.schemadateien[name] = fp
             cls.schematitel[name] = titel
 
-    def kategorie(self, zug: Union[ZugDetails, ZugGraphNode]) -> str:
-        """
-        Ermittelt die Kategorie eines Zuges
+    def kategorie(self, zug: ZugDetails | ZugGraphNode) -> str:
+        """Ermittelt die Kategorie eines Zuges.
 
-        :param zug: ZugDetails oder davon abgeleitetes Objekt
-        :return: Kategorienkürzel, z.B. "F"
+        Args:
+            zug: ZugDetails oder davon abgeleitetes Objekt.
+
+        Returns:
+            Kategorienkürzel, z.B. ``"F"``.
         """
 
         try:
-            return self.gattungen[zug.gattung]
-        except KeyError:
+            gattung: str = zug.gattung or ""
+            return self.gattungen[gattung]
+        except (KeyError, TypeError):
             pass
 
         nummer = zug.nummer
@@ -309,23 +337,28 @@ class Zugschema:
         else:
             return "R"
 
-    def zugfarbe(self, zug: Union[ZugDetails, ZugGraphNode]) -> str:
-        """
-        Matplotlib-Farbcode eines Zuges
+    def zugfarbe(self, zug: ZugDetails | ZugGraphNode) -> str:
+        """Gibt den Matplotlib-Farbcode eines Zuges zurück.
 
-        :param zug: ZugDetails oder davon abgeleitetes Objekt
-        :return: str
+        Args:
+            zug: ZugDetails oder davon abgeleitetes Objekt.
+
+        Returns:
+            Matplotlib-Farbstring, z.B. ``"tab:orange"``.
         """
 
         kat = self.kategorie(zug)
         return self.farben[kat]
 
-    def zugfarbe_rgb(self, zug: Union[ZugDetails, ZugGraphNode]) -> Tuple[int]:
-        """
-        RGB-Farbcode eines Zuges
+    def zugfarbe_rgb(self, zug: ZugDetails | ZugGraphNode) -> tuple[int, int, int]:
+        """Gibt den RGB-Farbcode eines Zuges zurück.
 
-        :param zug: ZugDetails oder davon abgeleitetes Objekt
-        :return: tupel (r,g,b). r,g,b sind Integer im Bereich 0-255.
+        Args:
+            zug: ZugDetails oder davon abgeleitetes Objekt.
+
+        Returns:
+            Tuple ``(r, g, b)``. ``r``, ``g`` und ``b`` sind Integer im Bereich
+            0-255.
         """
 
         farbe = self.zugfarbe(zug)
@@ -333,39 +366,55 @@ class Zugschema:
         rgb = [round(255 * v) for v in frgb]
         return tuple(rgb)
 
-    def zug_farbwert(self, zug: Union[ZugDetails, ZugGraphNode]) -> float:
-        """
-        Farbwert eines Zuges
+    def zug_farbwert(self, zug: ZugDetails | ZugGraphNode) -> float:
+        """Gibt den Farbwert eines Zuges zurück.
+
+        Args:
+            zug: ZugDetails oder davon abgeleitetes Objekt.
+
+        Returns:
+            Farbwert im Bereich [0, 1].
         """
         kat = self.kategorie(zug)
         return self.farbwert[kat]
 
     def kategorie_farbwert(self, kat: str) -> float:
-        """
-        Farbwert einer Zugkategorie
+        """Gibt den Farbwert einer Zugkategorie zurück.
+
+        Args:
+            kat: Kategorienkürzel, z.B. ``"F"``.
+
+        Returns:
+            Farbwert im Bereich [0, 1].
         """
         return self.farbwert[kat]
 
     def kategorie_farbe(self, kat: str) -> str:
-        """
-        Matplotlib-Farbcode einer Zugkategorie.
+        """Gibt den Matplotlib-Farbcode einer Zugkategorie zurück.
 
-        Aequivalent zu self.farben[kat].
+        Äquivalent zu ``self.farben[kat]``.
 
-        :param kat: Kategorienkürzel, z.B. "F"
-        :return: str: Matplotlib-Farbe
+        Args:
+            kat: Kategorienkürzel, z.B. ``"F"``.
+
+        Returns:
+            Matplotlib-Farbstring, z.B. ``"tab:orange"``.
         """
 
         return self.farben[kat]
 
-    def kategorie_rgb(self, kat: str) -> Tuple[int]:
-        """
-        RGB-Farbcode einer Zugskategorie
+    def kategorie_rgb(self, kat: str) -> tuple[int, int, int]:
+        """Gibt den RGB-Farbcode einer Zugkategorie zurück.
 
-        Kann mit QtGui.QColor(*rgb) in einen Qt-Farbcode umgewandelt werden.
+        Kann mit ``QtGui.QColor(*rgb)`` in einen Qt-Farbcode umgewandelt
+        werden.
 
-        :param kat: Kategorienkürzel, z.B. "F"
-        :return: tupel (r,g,b). r,g,b sind Integer im Bereich 0-255.
+        Args:
+            kat: Kategorienkürzel, z.B. ``"F"``.
+
+        Returns:
+            Tuple ``(r, g, b)``. ``r``, ``g`` und ``b`` sind Integer im Bereich
+            0-255.
         """
 
         farbe = self.farben[kat]
@@ -374,48 +423,64 @@ class Zugschema:
         return tuple(rgb)
 
 
+# todo : move the Qt classes to a separate module
 class ZugschemaAuswahlModell(QtCore.QAbstractTableModel):
-    """
-    Tabellenmodell zur Auswahl von Zugkategorien
+    """Tabellenmodell zur Auswahl von Zugkategorien.
 
-    Diese Klasse enthält die ganze Logik, um dem User die Auswahl von Zugkategorien in einem QTableView zu ermöglichen.
+    Diese Klasse enthält die Logik, um dem Benutzer die Auswahl von
+    Zugkategorien in einem ``QTableView`` zu ermöglichen. Dazu muss eine
+    Instanz erzeugt und dem betreffenden ``QTableView`` zugewiesen werden.
+    Die Auswahl wird über das Property ``auswahl`` eingelesen und gesetzt.
 
-    Dazu muss eine Instanz erzeugt werden und dem betreffenden QTableView zugewiesen werden.
-    Die Auswahl wird dann über das Property auswahl ein- und ausgelesen.
-
-    Wenn das Zugschema verändert wurde, muss danach die Update-Methode aufgerufen werden.
+    Wenn sich das zugrunde liegende Zugschema ändert, muss danach
+    :meth:`update` aufgerufen werden.
 
     Die privaten Attribute dürfen von aussen nicht verändert werden!
     """
 
-    def __init__(self, *args, zugschema: Zugschema = ..., **kwargs) -> None:
+    def __init__(self, *args, zugschema: Zugschema, **kwargs) -> None:
+        """Initialisiert das Auswahlmodell.
+
+        Args:
+            *args: Positionale Argumente für ``QAbstractTableModel``.
+            zugschema: Zugschema, dessen Kategorien angezeigt werden.
+            **kwargs: Keyword-Argumente für ``QAbstractTableModel``.
+        """
         super().__init__(*args, **kwargs)
         self._zugschema = zugschema
         self.auswahl_erlauben = True
-        self._kategorien: List[str] = []
-        self._titel: Dict[str, str] = {}
-        self._farben: Dict[str, QtGui.QColor] = {}
-        self._spalten: List[str] = []
+        self._kategorien: list[str] = []
+        self._titel: dict[str, str] = {}
+        self._farben: dict[str, QtGui.QColor] = {}
+        self._spalten: list[str] = []
         try:
             self._auswahl = set(zugschema.kategorien.keys())
         except AttributeError:
             self._auswahl = set()
         self.update()
 
-    def data(self, index: QModelIndex, role: int = ...) -> typing.Any:
-        """
-        Daten an das QListView übergeben.
+    def data(
+        self,
+        index: QtCore.QModelIndex | QtCore.QPersistentModelIndex,
+        /,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> typing.Any:
+        """Gibt Daten für eine Zelle an das View zurück.
 
-        :param index: enthält spalte und zeile der gewünschten zelle
-        :param role: gewünschtes datenfeld:
-            - UserRole gibt die originaldaten aus (zum sortieren benötigt).
-            - DisplayRole gibt die daten formatiert als str oder int aus.
-            - CheckStateRole gibt an, ob ein zug am gleis steht.
-            - DecorationRole
-            - ForegroundRole färbt die eingefahrenen, ausgefahrenen und noch unsichtbaren züge unterschiedlich ein.
-            - TextAlignmentRole richtet den text aus.
-            - ToolTipRole
-        :return: verschiedene
+        Args:
+            index: Zeilen- und Spaltenindex der gewünschten Zelle.
+            role: Gewünschtes Datenfeld. Unterstützt werden unter anderem:
+
+                - ``UserRole``: Originaldaten (zum Sortieren benötigt).
+                - ``DisplayRole``: Daten formatiert als ``str`` oder ``int``.
+                - ``CheckStateRole``: Auswahlstatus der Kategorie.
+                - ``DecorationRole``
+                - ``ForegroundRole``: Textfarbe der Kategorie.
+                - ``TextAlignmentRole``: Textausrichtung.
+                - ``ToolTipRole``
+
+        Returns:
+            Die angeforderten Daten oder ``None``.
         """
 
         if not index.isValid():
@@ -430,40 +495,51 @@ class ZugschemaAuswahlModell(QtCore.QAbstractTableModel):
         except (IndexError, KeyError):
             return None
 
-        if role == QtCore.Qt.DisplayRole:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
             if col == 0:
                 return kat
             elif col == 1:
                 return self._titel[kat]
 
-        elif role == QtCore.Qt.CheckStateRole:
+        elif role == QtCore.Qt.ItemDataRole.CheckStateRole:
             if self.auswahl_erlauben and col == -1:
                 if kat in self._auswahl:
-                    return QtCore.Qt.Checked
+                    return QtCore.Qt.CheckState.Checked
                 else:
-                    return QtCore.Qt.Unchecked
+                    return QtCore.Qt.CheckState.Unchecked
 
-        elif role == QtCore.Qt.ForegroundRole:
+        elif role == QtCore.Qt.ItemDataRole.ForegroundRole:
             return self._farben[kat]
 
-        elif role == QtCore.Qt.TextAlignmentRole:
+        elif role == QtCore.Qt.ItemDataRole.TextAlignmentRole:
             if col < 1:
-                return QtCore.Qt.AlignHCenter + QtCore.Qt.AlignVCenter
+                return (
+                    QtCore.Qt.AlignmentFlag.AlignHCenter
+                    | QtCore.Qt.AlignmentFlag.AlignVCenter
+                )
             else:
-                return QtCore.Qt.AlignVCenter
+                return QtCore.Qt.AlignmentFlag.AlignVCenter
 
         return None
 
-    def setData(self, index: QModelIndex, value: typing.Any, role: int = ...) -> bool:
-        """
-        Datenänderung vom QListView übernehmen.
+    def setData(
+        self,
+        index: QtCore.QModelIndex | QtCore.QPersistentModelIndex,
+        value: typing.Any,
+        /,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> bool:
+        """Übernimmt Datenänderungen aus dem View.
 
-        Wir reagieren nur auf geänderte Auswahl
+        Reagiert nur auf geänderte Auswahl über ``CheckStateRole``.
 
-        :param index: Zeilenindex
-        :param role: Rolle
-        :param value: neuer Wert
-        :return: True, wenn sich das Model geändert hat.
+        Args:
+            index: Zeilenindex.
+            value: Neuer Wert.
+            role: Rolle, für die der Wert gesetzt wird.
+
+        Returns:
+            ``True``, wenn sich das Modell geändert hat, sonst ``False``.
         """
 
         if not index.isValid():
@@ -478,10 +554,10 @@ class ZugschemaAuswahlModell(QtCore.QAbstractTableModel):
         except (IndexError, KeyError):
             return False
 
-        if role == QtCore.Qt.CheckStateRole:
+        if role == QtCore.Qt.ItemDataRole.CheckStateRole:
             value = QtCore.Qt.CheckState(value)
             if self.auswahl_erlauben and col == -1:
-                if value == QtCore.Qt.Checked:
+                if value == QtCore.Qt.CheckState.Checked:
                     self._auswahl.add(kat)
                 else:
                     self._auswahl.discard(kat)
@@ -489,16 +565,22 @@ class ZugschemaAuswahlModell(QtCore.QAbstractTableModel):
 
         return False
 
-    def flags(self, index: QModelIndex) -> Optional[QtCore.Qt.ItemFlags]:
-        """
-        Flags an QListView übergeben
+    def flags(
+        self, index: QtCore.QModelIndex | QtCore.QPersistentModelIndex, /
+    ) -> QtCore.Qt.ItemFlag:
+        """Gibt die Item-Flags für eine Zelle zurück.
 
-        :param index: Zeilenindex
-        :return: Alle Felder enabled und selectable. Erste Spalte checkable, wenn Auswahl erlaubt.
+        Args:
+            index: Zeilenindex.
+
+        Returns:
+            Item-Flags. Alle Felder sind ``enabled`` und ``selectable``.
+            Die erste Spalte ist zusätzlich ``userCheckable``, wenn
+            ``auswahl_erlauben`` gesetzt ist.
         """
 
         if not index.isValid():
-            return None
+            return QtCore.Qt.ItemFlag.NoItemFlags
 
         try:
             col = index.column()
@@ -507,65 +589,95 @@ class ZugschemaAuswahlModell(QtCore.QAbstractTableModel):
             row = index.row()
             kat = self._kategorien[row]
         except (IndexError, KeyError):
-            return None
+            return QtCore.Qt.ItemFlag.NoItemFlags
 
         if col == -1:
-            return QtCore.Qt.ItemIsEnabled | QtCore.Qt.ItemIsSelectable | QtCore.Qt.ItemIsUserCheckable
+            return (
+                QtCore.Qt.ItemFlag.ItemIsEnabled
+                | QtCore.Qt.ItemFlag.ItemIsSelectable
+                | QtCore.Qt.ItemFlag.ItemIsUserCheckable
+            )
         elif col == 0:
-            return QtCore.Qt.ItemIsEnabled | QtCore.Qt.ItemIsSelectable
+            return (
+                QtCore.Qt.ItemFlag.ItemIsEnabled | QtCore.Qt.ItemFlag.ItemIsSelectable
+            )
         elif col == 1:
-            return QtCore.Qt.ItemIsEnabled | QtCore.Qt.ItemIsSelectable
+            return (
+                QtCore.Qt.ItemFlag.ItemIsEnabled | QtCore.Qt.ItemFlag.ItemIsSelectable
+            )
 
-        return None
+        return QtCore.Qt.ItemFlag.NoItemFlags
 
-    def headerData(self, section: int, orientation: QtCore.Qt.Orientation, role: int = ...) -> Any:
+    def headerData(
+        self,
+        section: int,
+        orientation: QtCore.Qt.Orientation,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
+        """Gibt den Text der Kopfzeile oder -spalte zurück.
+
+        Args:
+            section: Element-Index.
+            orientation: Zeile oder Spalte.
+            role: ``DisplayRole`` gibt den Titel aus.
+
+        Returns:
+            Header-Text oder ``None``.
         """
-        gibt den text der kopfzeile und -spalte aus.
-        :param section: element-index
-        :param orientation: wahl zeile oder spalte
-        :param role: DisplayRole gibt den titel aus.
-        :return:
-        """
 
-        if role == QtCore.Qt.DisplayRole:
-            if orientation == QtCore.Qt.Horizontal:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if orientation == QtCore.Qt.Orientation.Horizontal:
                 return self._spalten[section]
-            elif orientation == QtCore.Qt.Vertical:
+            elif orientation == QtCore.Qt.Orientation.Vertical:
                 return None
 
-    def columnCount(self, parent: QModelIndex = ...) -> int:
-        """
-        Zeilenanzahl an QListView übergeben
+    def columnCount(
+        self,
+        /,
+        parent: QtCore.QModelIndex
+        | QtCore.QPersistentModelIndex = QtCore.QModelIndex(),
+    ) -> int:
+        """Gibt die Spaltenanzahl zurück.
 
-        :param parent: nicht verwendet
-        :return:
+        Args:
+            parent: Nicht verwendet.
+
+        Returns:
+            Anzahl Spalten.
         """
 
         return len(self._spalten)
 
-    def rowCount(self, parent: QModelIndex = ...) -> int:
-        """
-        Zeilenanzahl an QListView übergeben
+    def rowCount(
+        self,
+        /,
+        parent: QtCore.QModelIndex
+        | QtCore.QPersistentModelIndex = QtCore.QModelIndex(),
+    ) -> int:
+        """Gibt die Zeilenanzahl zurück.
 
-        :param parent: nicht verwendet
-        :return: Anzahl wählbare Kategorien
+        Args:
+            parent: Nicht verwendet.
+
+        Returns:
+            Anzahl wählbarer Kategorien.
         """
 
         return len(self._kategorien)
 
-    def update(self):
-        """
-        Zugschema übernehmen
+    def update(self) -> None:
+        """Übernimmt das Zugschema und baut Modell und View neu auf.
 
-        Das Zugschema wird aus der Anlage ausgelesen und Modell und View neu aufgebaut.
-
-        :return: None
+        Das Zugschema wird aus der Anlage ausgelesen und Modell sowie View
+        neu aufgebaut.
         """
 
         self.beginResetModel()
         self._kategorien = list(self._zugschema.kategorien.keys())
         self._titel = self._zugschema.kategorien.copy()
-        self._farben = {k: QtGui.QColor(*self._zugschema.kategorie_rgb(k)) for k in self._kategorien}
+        self._farben = {
+            k: QtGui.QColor(*self._zugschema.kategorie_rgb(k)) for k in self._kategorien
+        }
         self._auswahl.intersection_update(self._kategorien)
         self._spalten = ["Kürzel", "Titel"]
         if self.auswahl_erlauben:
@@ -573,22 +685,21 @@ class ZugschemaAuswahlModell(QtCore.QAbstractTableModel):
         self.endResetModel()
 
     @property
-    def auswahl(self) -> Set[str]:
-        """
-        Aktuelle Auswahl
+    def auswahl(self) -> set[str]:
+        """Aktuelle Auswahl.
 
-        :return: Menge von Kategorieschlüsseln, z.B. {"X", "F", "N"}
+        Returns:
+            Menge von Kategorieschlüsseln, z.B. ``{"X", "F", "N"}``.
         """
 
         return self._auswahl.copy()
 
     @auswahl.setter
-    def auswahl(self, auswahl: Set[str]):
-        """
-        Auswahl ändern
+    def auswahl(self, auswahl: set[str]) -> None:
+        """Ändert die aktuelle Auswahl.
 
-        :param auswahl: Menge von Kategorieschlüsseln, z.B. {"X", "F", "N"}.
-        :return:
+        Args:
+            auswahl: Menge von Kategorieschlüsseln, z.B. ``{"X", "F", "N"}``.
         """
 
         self.beginResetModel()
@@ -597,41 +708,55 @@ class ZugschemaAuswahlModell(QtCore.QAbstractTableModel):
 
 
 class ZugschemaBearbeitungModell(QtCore.QAbstractTableModel):
-    """
-    Tabellenmodell zur Bearbeitung von Zugkategorien
+    """Tabellenmodell zur Bearbeitung von Zugkategorien.
 
-    Diese Klasse enthält die ganze Logik,
-    um dem User die Bearbeitung von Zugkategorien in einem QTableView zu ermöglichen.
+    Diese Klasse enthält die Logik, um dem Benutzer die Bearbeitung der
+    Gattungs- und Nummernzuordnungen in einem ``QTableView`` zu ermöglichen.
+    Dazu muss eine Instanz erzeugt und dem betreffenden ``QTableView``
+    zugewiesen werden.
 
-    Dazu muss eine Instanz erzeugt werden und dem betreffenden QTableView zugewiesen werden.
-    Die Auswahl wird dann über das Property zugschema ein- und ausgelesen.
-
-    Wenn das Zugschema verändert wurde, muss danach die Update-Methode aufgerufen werden.
+    Wenn sich das zugrunde liegende Zugschema ändert, muss danach
+    :meth:`update` aufgerufen werden.
 
     Die privaten Attribute dürfen von aussen nicht verändert werden!
     """
 
-    def __init__(self, *args, zugschema: Zugschema = ..., **kwargs) -> None:
+    def __init__(self, *args, zugschema: Zugschema, **kwargs) -> None:
+        """Initialisiert das Bearbeitungsmodell.
+
+        Args:
+            *args: Positionale Argumente für ``QAbstractTableModel``.
+            zugschema: Zugschema, dessen Zuordnungen angezeigt werden.
+            **kwargs: Keyword-Argumente für ``QAbstractTableModel``.
+        """
         super().__init__(*args, **kwargs)
         self._zugschema = zugschema
-        self._tabelle: List[Dict[str, Union[int, str, QtGui.QColor]]] = []
-        self._spalten: List[str] = ["Gattung", "Nummern", "Kürzel", "Kategorie"]
+        self._tabelle: list[dict[str, Any]] = []
+        self._spalten: list[str] = ["Gattung", "Nummern", "Kürzel", "Kategorie"]
         self.update()
 
-    def data(self, index: QModelIndex, role: int = ...) -> typing.Any:
-        """
-        Daten an das QListView übergeben.
+    def data(
+        self,
+        index: QtCore.QModelIndex | QtCore.QPersistentModelIndex,
+        /,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
+        """Gibt Daten für eine Zelle an das View zurück.
 
-        :param index: enthält spalte und zeile der gewünschten zelle
-        :param role: gewünschtes datenfeld:
-            - UserRole gibt die originaldaten aus (zum sortieren benötigt).
-            - DisplayRole gibt die daten formatiert als str oder int aus.
-            - CheckStateRole gibt an, ob ein zug am gleis steht.
-            - DecorationRole
-            - ForegroundRole färbt die eingefahrenen, ausgefahrenen und noch unsichtbaren züge unterschiedlich ein.
-            - TextAlignmentRole richtet den text aus.
-            - ToolTipRole
-        :return: verschiedene
+        Args:
+            index: Zeilen- und Spaltenindex der gewünschten Zelle.
+            role: Gewünschtes Datenfeld. Unterstützt werden unter anderem:
+
+                - ``UserRole``: Originaldaten (zum Sortieren benötigt).
+                - ``DisplayRole``: Daten formatiert als ``str`` oder ``int``.
+                - ``CheckStateRole``: Auswahlstatus.
+                - ``DecorationRole``
+                - ``ForegroundRole``: Textfarbe der Kategorie.
+                - ``TextAlignmentRole``: Textausrichtung.
+                - ``ToolTipRole``
+
+        Returns:
+            Die angeforderten Daten oder ``None``.
         """
 
         if not index.isValid():
@@ -645,105 +770,151 @@ class ZugschemaBearbeitungModell(QtCore.QAbstractTableModel):
         except (IndexError, KeyError):
             return None
 
-        if role == QtCore.Qt.DisplayRole:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
             try:
                 return datum[spalte]
             except KeyError:
                 return None
 
-        elif role == QtCore.Qt.ForegroundRole:
+        elif role == QtCore.Qt.ItemDataRole.ForegroundRole:
             try:
                 return datum["Farbe"]
             except KeyError:
                 return None
 
-        elif role == QtCore.Qt.TextAlignmentRole:
+        elif role == QtCore.Qt.ItemDataRole.TextAlignmentRole:
             if spalte == "Kategorie":
-                return QtCore.Qt.AlignVCenter
+                return QtCore.Qt.AlignmentFlag.AlignVCenter
             else:
-                return QtCore.Qt.AlignHCenter + QtCore.Qt.AlignVCenter
+                return (
+                    QtCore.Qt.AlignmentFlag.AlignHCenter
+                    | QtCore.Qt.AlignmentFlag.AlignVCenter
+                )
 
         return None
 
-    def headerData(self, section: int, orientation: QtCore.Qt.Orientation, role: int = ...) -> Any:
-        """
-        gibt den text der kopfzeile und -spalte aus.
-        :param section: element-index
-        :param orientation: wahl zeile oder spalte
-        :param role: DisplayRole gibt den titel aus.
-        :return:
+    def headerData(
+        self,
+        section: int,
+        orientation: QtCore.Qt.Orientation,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
+        """Gibt den Text der Kopfzeile oder -spalte zurück.
+
+        Args:
+            section: Element-Index.
+            orientation: Zeile oder Spalte.
+            role: ``DisplayRole`` gibt den Titel aus.
+
+        Returns:
+            Header-Text oder ``None``.
         """
 
-        if role == QtCore.Qt.DisplayRole:
-            if orientation == QtCore.Qt.Horizontal:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if orientation == QtCore.Qt.Orientation.Horizontal:
                 return self._spalten[section]
-            elif orientation == QtCore.Qt.Vertical:
+            elif orientation == QtCore.Qt.Orientation.Vertical:
                 return None
 
-    def columnCount(self, parent: QModelIndex = ...) -> int:
-        """
-        Zeilenanzahl an QListView übergeben
+    def columnCount(
+        self,
+        /,
+        parent: QtCore.QModelIndex
+        | QtCore.QPersistentModelIndex = QtCore.QModelIndex(),
+    ) -> int:
+        """Gibt die Spaltenanzahl zurück.
 
-        :param parent: nicht verwendet
-        :return:
+        Args:
+            parent: Nicht verwendet.
+
+        Returns:
+            Anzahl Spalten.
         """
 
         return len(self._spalten)
 
-    def rowCount(self, parent: QModelIndex = ...) -> int:
-        """
-        Zeilenanzahl an QListView übergeben
+    def rowCount(
+        self,
+        /,
+        parent: QtCore.QModelIndex
+        | QtCore.QPersistentModelIndex = QtCore.QModelIndex(),
+    ) -> int:
+        """Gibt die Zeilenanzahl zurück.
 
-        :param parent: nicht verwendet
-        :return: Anzahl wählbare Kategorien
+        Args:
+            parent: Nicht verwendet.
+
+        Returns:
+            Anzahl der angezeigten Zuordnungen.
         """
 
         return len(self._tabelle)
 
-    def update(self):
-        """
-        Zugschema übernehmen
+    def update(self) -> None:
+        """Übernimmt das Zugschema und baut Modell und View neu auf.
 
-        Das Zugschema wird aus der Anlage ausgelesen und Modell und View neu aufgebaut.
-
-        :return: None
+        Das Zugschema wird aus der Anlage ausgelesen und Modell sowie View
+        neu aufgebaut.
         """
 
         self.beginResetModel()
-        liste_gattungen = [{"Kürzel": kat, "Kategorie": self._zugschema.kategorien[kat],
-                            "Gattung": gatt, "Nummern": "",
-                            "Farbe": QtGui.QColor(*self._zugschema.kategorie_rgb(kat))}
-                           for gatt, kat in self._zugschema.gattungen.items()]
-        liste_nummern = [{"Kürzel": kat, "Kategorie": self._zugschema.kategorien[kat],
-                          "Gattung": "", "Nummern": f"{num[0]}-{num[1]}",
-                          "Farbe": QtGui.QColor(*self._zugschema.kategorie_rgb(kat))}
-                         for num, kat in self._zugschema.nummern.items()]
+        liste_gattungen = [
+            {
+                "Kürzel": kat,
+                "Kategorie": self._zugschema.kategorien[kat],
+                "Gattung": gatt,
+                "Nummern": "",
+                "Farbe": QtGui.QColor(*self._zugschema.kategorie_rgb(kat)),
+            }
+            for gatt, kat in self._zugschema.gattungen.items()
+        ]
+        liste_nummern = [
+            {
+                "Kürzel": kat,
+                "Kategorie": self._zugschema.kategorien[kat],
+                "Gattung": "",
+                "Nummern": f"{num[0]}-{num[1]}",
+                "Farbe": QtGui.QColor(*self._zugschema.kategorie_rgb(kat)),
+            }
+            for num, kat in self._zugschema.nummern.items()
+        ]
         self._tabelle = liste_gattungen + liste_nummern
         self.endResetModel()
 
 
 class ZugFormatter:
+    """Formatiert einzelne Elemente einer Zugbeschriftung.
+
+    Die formatierten Elemente werden als Properties bereitgestellt. Sie
+    basieren auf den bei der Erstellung übergebenen Graphdaten.
+
+    Die Angabe der Anlage und des Zuges sind zwingend erforderlich. Für die
+    Gleisbelegung kann entweder das Ziel oder die Ankunfts- und
+    Abfahrtsereignisse angegeben werden. Für den Bildfahrplan und die
+    Anschlussmatrix sind die Ankunfts- und/oder Abfahrtsereignisse nötig; das
+    Fahrplanziel ist dort optional. Ereignisangaben haben Vorrang vor dem Ziel.
     """
-    Formatiert Elemente der Zugbeschriftung
 
-    Die formatierten Elemente werden als Properties dargestellt,
-    basierend auf den bei der Erstellung angegebenen Graphdaten.
+    def __init__(
+        self,
+        anlage: Anlage,
+        zug: ZugGraphNode,
+        ziel: ZielGraphNode | None = None,
+        ankunft: EreignisGraphNode | None = None,
+        abfahrt: EreignisGraphNode | None = None,
+        null_zeigen: bool = False,
+    ):
+        """Initialisiert den Formatter.
 
-    Die Angabe der Anlage und des Zuges sind immer zwingend.
-    Für die Gleisbelegung kann entweder das Ziel oder die Ankunfts- und Abfahrtsereignisse angegeben werden.
-    Für den Bildfahrplan und die Anschlussmatrix ist die Angabe der Ankunfts- und/oder Abfahrtsereignisse erforderlich,
-    das Fahrplanziel ist nicht nötig.
-    Die Ereignisangaben haben Priorität.
-    """
-
-    def __init__(self,
-                 anlage: Anlage,
-                 zug: ZugGraphNode,
-                 ziel: Optional[ZielGraphNode] = None,
-                 ankunft: Optional[EreignisGraphNode] = None,
-                 abfahrt: Optional[EreignisGraphNode] = None,
-                 null_zeigen: bool = False):
-
+        Args:
+            anlage: Die Anlage, in der sich der Zug befindet.
+            zug: Der zu formatierende Zug.
+            ziel: Fahrplanziel. Optional.
+            ankunft: Ankunftsereignis. Optional.
+            abfahrt: Abfahrtsereignis. Optional.
+            null_zeigen: Wenn ``True``, wird eine Verspätung von 0
+                angezeigt.
+        """
         super().__init__()
         self._anlage = anlage
         self._zug = zug
@@ -754,16 +925,20 @@ class ZugFormatter:
 
     @property
     def von(self) -> str:
-        """
-        Anfang des Zuges
+        """Name des Zuganfangs.
 
         Dies ist der Name einer Anschlussstelle oder eines Bahnhofs.
+
+        Returns:
+            Name der Anfangsanschlussstelle oder des Bahnhofs.
         """
 
         try:
             zuganfang = self._anlage.zielgraph.zuganfaenge[self._zug.zid]
             anfangsziel = self._anlage.zielgraph.nodes[zuganfang]
-            result = self._anlage.bahnhofgraph.find_superior(anfangsziel.gleis_bst, {BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF}).name
+            result = self._anlage.bahnhofgraph.find_superior(
+                anfangsziel.gleis_bst, {BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF}
+            ).name
         except (AttributeError, KeyError):
             result = ""
 
@@ -771,16 +946,20 @@ class ZugFormatter:
 
     @property
     def nach(self) -> str:
-        """
-        Ende des Zuges
+        """Name des Zugendes.
 
         Dies ist der Name einer Anschlussstelle oder eines Bahnhofs.
+
+        Returns:
+            Name der Endanschlussstelle oder des Bahnhofs.
         """
 
         try:
             zugende = self._anlage.zielgraph.zugenden[self._zug.zid]
             endziel = self._anlage.zielgraph.nodes[zugende]
-            result = self._anlage.bahnhofgraph.find_superior(endziel.gleis_bst, {BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF}).name
+            result = self._anlage.bahnhofgraph.find_superior(
+                endziel.gleis_bst, {BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF}
+            ).name
         except (AttributeError, KeyError):
             result = ""
 
@@ -788,20 +967,24 @@ class ZugFormatter:
 
     @property
     def zug(self) -> str:
-        """
-        Zugbeschreibung mit Name, Anfang und Ende
+        """Zugbeschreibung mit Name, Anfang und Ende.
 
-        Format: Name (von - nach)
+        Format: ``Name (von - nach)``.
+
+        Returns:
+            Formatierter Zugname mit Herkunft und Ziel.
         """
 
-        von = self.von or '?'
-        nach = self.nach or '?'
+        von = self.von or "?"
+        nach = self.nach or "?"
         return f"{self._zug.name} ({von} - {nach})"
 
     @property
     def name(self) -> str:
-        """
-        Zugname (Gattung und Nummer)
+        """Zugname (Gattung und Nummer).
+
+        Returns:
+            Zugname oder leerer String, wenn nicht verfügbar.
         """
 
         try:
@@ -811,8 +994,10 @@ class ZugFormatter:
 
     @property
     def nummer(self) -> str:
-        """
-        Zugnummer
+        """Zugnummer.
+
+        Returns:
+            Zugnummer als String oder leerer String, wenn nicht verfügbar.
         """
 
         try:
@@ -822,8 +1007,10 @@ class ZugFormatter:
 
     @property
     def gleis_an(self) -> str:
-        """
-        Name des disponierten Ankunftsgleises
+        """Name des disponierten Ankunftsgleises.
+
+        Returns:
+            Ankunftsgleis oder leerer String, wenn nicht verfügbar.
         """
 
         try:
@@ -840,8 +1027,10 @@ class ZugFormatter:
 
     @property
     def gleis_ab(self) -> str:
-        """
-        Name des disponierten Abfahrtsgleises
+        """Name des disponierten Abfahrtsgleises.
+
+        Returns:
+            Abfahrtsgleis oder leerer String, wenn nicht verfügbar.
         """
 
         try:
@@ -858,43 +1047,49 @@ class ZugFormatter:
 
     @property
     def gleis_plan_an(self) -> str:
+        """Namen der geplanten und disponierten Ankunftsgleise.
+
+        Format: ``disponiert/geplant`` falls beide Werte verschieden sind.
+        Wenn das Gleis nicht geändert wurde, wird nur das Plangleis
+        ausgegeben.
+
+        Returns:
+            Formatierter Gleisstring.
         """
-        Namen der geplanten und disponierten Ankunftsgleise
-
-        Format: disponiert/geplant falls verschieden.
-        Wenn das Gleis nicht geändert wurde, wird nur das Plangleis ausgegeben.
-        """
-
-        try:
-            if self._ankunft is not None:
-                g = self._ankunft.gleis
-                p = self._ankunft.plan
-            elif self._ziel is not None:
-                g = self._ziel.gleis
-                p = self._ziel.plan
-            else:
-                return ""
-        except (AttributeError, KeyError):
-            return ""
-
-        if g == p:
-            return g
-        else:
-            return f"{g}/{p}"
+        return self._gleis_plan(self._ankunft)
 
     @property
     def gleis_plan_ab(self) -> str:
-        """
-        Namen der geplanten und disponierten Abfahrtsgleise
+        """Namen der geplanten und disponierten Abfahrtsgleise.
 
-        Format: disponiert/geplant falls verschieden.
-        Wenn das Gleis nicht geändert wurde, wird nur das Plangleis ausgegeben.
-        """
+        Format: ``disponiert/geplant`` falls beide Werte verschieden sind.
+        Wenn das Gleis nicht geändert wurde, wird nur das Plangleis
+        ausgegeben.
 
+        Returns:
+            Formatierter Gleisstring.
+        """
+        return self._gleis_plan(self._abfahrt)
+
+    def _gleis_plan(self, ereignis: EreignisGraphNode | None,) -> str:
+        """Namen der geplanten und disponierten Gleise.
+
+        Gemeinsamer Code von gleis_plan_an und gleis_plan_ab.
+
+        Format: `disponiert/geplant` falls beide Werte verschieden sind.
+        Wenn das Gleis nicht geändert wurde, wird nur das Plangleis
+        ausgegeben.
+
+        Args:
+            ereignis: EreignisGraphNode oder None. Falls None, wird das Ziel verwendet.
+
+        Returns:
+            Formatierter Gleisstring. Leer, wenn die Daten nicht vorhanden sind.
+        """
         try:
-            if self._abfahrt is not None:
-                g = self._abfahrt.gleis
-                p = self._abfahrt.plan
+            if ereignis is not None:
+                g = ereignis.gleis
+                p = ereignis.plan
             elif self._ziel is not None:
                 g = self._ziel.gleis
                 p = self._ziel.plan
@@ -910,12 +1105,15 @@ class ZugFormatter:
 
     @property
     def zeit_v_an(self) -> str:
-        """
-        Geplante Ankunftszeit und Verspätung
+        """Geplante Ankunftszeit und Verspätung.
 
-        Format: ← HH:MM+V ABH
-        Die Verspätung erscheint nur, wenn sie ungleich 0 ist, oder das Attribut null_zeigen gesetzt ist.
-        Wenn Abhängigkeiten (abh_an Property) bestehen, werden diese angefügt.
+        Format: ``← HH:MM+V ABH``.
+        Die Verspätung erscheint nur, wenn sie ungleich 0 ist oder das
+        Attribut ``null_zeigen`` gesetzt ist. Bestehende Abhängigkeiten
+        (``abh_an``) werden angefügt.
+
+        Returns:
+            Formatierter Ankunftszeitstring.
         """
 
         zv = f"← {self.zeit_an}{self.v_an}"
@@ -927,12 +1125,15 @@ class ZugFormatter:
 
     @property
     def zeit_v_ab(self) -> str:
-        """
-        Geplante Abfahrtszeit und Verspätung
+        """Geplante Abfahrtszeit und Verspätung.
 
-        Format: → HH:MM+V ABH
-        Die Verspätung erscheint nur, wenn sie ungleich 0 ist, oder das Attribut null_zeigen gesetzt ist.
-        Wenn Abhängigkeiten (abh_ab Property) bestehen, werden diese angefügt.
+        Format: ``→ HH:MM+V ABH``.
+        Die Verspätung erscheint nur, wenn sie ungleich 0 ist oder das
+        Attribut ``null_zeigen`` gesetzt ist. Bestehende Abhängigkeiten
+        (``abh_ab``) werden angefügt.
+
+        Returns:
+            Formatierter Abfahrtszeitstring.
         """
 
         zv = f"→ {self.zeit_ab}{self.v_ab}"
@@ -944,19 +1145,20 @@ class ZugFormatter:
 
     @property
     def zeit_an(self) -> str:
-        """
-        Geplante Ankunftszeit
+        """Geplante Ankunftszeit.
 
-        Format: HH:MM
+        Format: ``HH:MM``.
+
+        Returns:
+            Ankunftszeit als String oder leerer String, wenn nicht verfügbar.
         """
 
-        try:
+        if self._ankunft and hasattr(self._ankunft, "t_plan"):
             zeit = self._ankunft.t_plan
-        except (AttributeError, KeyError):
-            try:
-                zeit = self._ziel.p_an
-            except (AttributeError, KeyError):
-                return ""
+        elif self._ziel and hasattr(self._ziel, "p_an"):
+            zeit = self._ziel.p_an
+        else:
+            return ""
 
         try:
             result = f"{int(zeit) // 60:02}:{int(zeit) % 60:02}"
@@ -967,34 +1169,38 @@ class ZugFormatter:
 
     @property
     def zeit_ab(self) -> str:
-        """
-        Geplante Abfahrtszeit
+        """Geplante Abfahrtszeit.
 
-        Format: HH:MM
+        Format: ``HH:MM``.
+
+        Returns:
+            Abfahrtszeit als String oder leerer String, wenn nicht verfügbar.
         """
 
-        try:
+        if self._abfahrt and hasattr(self._abfahrt, "t_plan"):
             zeit = self._abfahrt.t_plan
-        except (AttributeError, KeyError):
-            try:
-                zeit = self._ziel.p_ab
-            except (AttributeError, KeyError):
-                return ""
+        elif self._ziel and hasattr(self._ziel, "p_ab"):
+            zeit = self._ziel.p_ab
+        else:
+            return ""
 
         try:
             result = f"{int(zeit) // 60:02}:{int(zeit) % 60:02}"
         except (ValueError, TypeError):
             return ""
-        
+
         return result
 
     @property
     def v_an(self) -> str:
-        """
-        Ankunftsverspätung inkl. Vorzeichen
+        """Ankunftsverspätung inklusive Vorzeichen.
 
-        Format: +V
-        Die Verspätung erscheint nur, wenn sie ungleich 0 ist, oder das Attribut null_zeigen gesetzt ist.
+        Format: ``+V``.
+        Die Verspätung erscheint nur, wenn sie ungleich 0 ist oder das
+        Attribut ``null_zeigen`` gesetzt ist.
+
+        Returns:
+            Formatierter Verspätungsstring.
         """
 
         try:
@@ -1016,11 +1222,14 @@ class ZugFormatter:
 
     @property
     def v_ab(self) -> str:
-        """
-        Abfahrtsverspätung inkl. Vorzeichen
+        """Abfahrtsverspätung inklusive Vorzeichen.
 
-        Format: +V
-        Die Verspätung erscheint nur, wenn sie ungleich 0 ist, oder das Attribut null_zeigen gesetzt ist.
+        Format: ``+V``.
+        Die Verspätung erscheint nur, wenn sie ungleich 0 ist oder das
+        Attribut ``null_zeigen`` gesetzt ist.
+
+        Returns:
+            Formatierter Verspätungsstring.
         """
 
         try:
@@ -1042,68 +1251,83 @@ class ZugFormatter:
 
     @property
     def abh_an(self) -> str:
-        """
-        Ankunftsabhängigkeiten (nicht implementiert)
+        """Ankunftsabhängigkeiten (nicht implementiert).
+
+        Returns:
+            Leerer String.
         """
 
         return ""
 
     @property
     def abh_ab(self) -> str:
-        """
-        Abfahrtsabhängigkeiten (nicht implementiert)
+        """Abfahrtsabhängigkeiten (nicht implementiert).
+
+        Returns:
+            Leerer String.
         """
 
         return ""
 
 
 class Zugbeschriftung:
-    """
-    Formatieren von Zugbeschriftungen
+    """Formatiert Zugbeschriftungen für die Anzeigemodule.
 
-    Diese Klasse formatiert die Zugbeschriftungen (Labels und Infos) für die wichtigen Anzeigemodule.
-    Sie stellt Formatierungsmethoden für deren Zwecke bereit.
-    Die Methoden in dieser Klasse definieren das Muster der jeweiligen Beschriftungen.
-    Die Muster bestehen aus Elementen, die jeweils von einem ZugFormatter-Objekt gestellt werden.
+    Diese Klasse stellt Formatierungsmethoden für Labels und Infos bereit.
+    Jede Methode definiert das Muster der jeweiligen Beschriftung; die
+    einzelnen Elemente werden von einem :class:`ZugFormatter` bereitgestellt.
 
-    Die folgenden Formate werden produziert:
+    Beispiele für die erzeugten Formate:
 
-    Slot-Info
-        IC 2662 (WI - TG), BG5/BG4, ← 15:03+6, → 15:04+5
+    Slot-Info:
+        ``IC 2662 (WI - TG), BG5/BG4, ← 15:03+6, → 15:04+5``
 
-    Slot-Label
-        2662 +6
+    Slot-Label:
+        ``2662 +6``
 
-    Trasse-Info
-        IC 2662 (WI - TG), B 2/B 1 → 15:30+3, C 3 ← 15:40+3
+    Trasse-Info:
+        ``IC 2662 (WI - TG), B 2/B 1 → 15:30+3, C 3 ← 15:40+3``
 
-    Trasse kurz
-        2662 +6|+5
+    Trasse kurz:
+        ``2662 +6|+5``
 
-    Anschluss-Info
-        IC 2662 (WI - TG), C 3 ← 15:20+3, C 3 → 15:30+3
+    Anschluss-Info:
+        ``IC 2662 (WI - TG), C 3 ← 15:20+3, C 3 → 15:30+3``
 
-    Anschluss-Label
-        IC 2662 / WI
+    Anschluss-Label:
+        ``IC 2662 / WI``
 
-    Anschluss-Inset
-        C 3, 15:20, +3
-
+    Anschluss-Inset:
+        ``C 3, 15:20, +3``
     """
 
     def __init__(self, anlage: Anlage):
+        """Initialisiert den Beschriftungsformatter.
+
+        Args:
+            anlage: Die aktuelle Anlage.
+        """
         self._anlage = anlage
 
-    def format_slot_label(self,
-               zug: ZugGraphNode,
-               ziel: Optional[ZielGraphNode] = None,
-               ankunft: Optional[EreignisGraphNode] = None,
-               abfahrt: Optional[EreignisGraphNode] = None) -> str:
+    def format_slot_label(
+        self,
+        zug: ZugGraphNode,
+        ziel: ZielGraphNode | None = None,
+        ankunft: EreignisGraphNode | None = None,
+        abfahrt: EreignisGraphNode | None = None,
+    ) -> str:
+        """Formatiert ein Slot-Label für die Gleisbelegungsgrafik.
 
-        """
-        Formatiert ein Slot-Label für die Gleisbelegungsgrafik
+        Format: Zugnummer (ggf. mit Richtungspfeil).
 
-        Format: Zugnummer
+        Args:
+            zug: Der darzustellende Zug.
+            ziel: Fahrplanziel. Optional.
+            ankunft: Ankunftsereignis. Optional.
+            abfahrt: Abfahrtsereignis. Optional.
+
+        Returns:
+            Formatierter Label-String.
         """
 
         fmt = ZugFormatter(self._anlage, zug, ziel, ankunft, abfahrt, null_zeigen=False)
@@ -1111,51 +1335,69 @@ class Zugbeschriftung:
         t = ""
         if ziel is not None:
             typ = ziel.get("typ", "?")
-            if typ == 'E':
+            if typ == "E":
                 t = "← "
-            elif typ == 'A':
+            elif typ == "A":
                 t = "→ "
 
         result = t + fmt.nummer
 
         return result
 
-    def format_slot_info(self,
-               zug: ZugGraphNode,
-               ziel: Optional[ZielGraphNode] = None,
-               ankunft: Optional[EreignisGraphNode] = None,
-               abfahrt: Optional[EreignisGraphNode] = None) -> str:
+    def format_slot_info(
+        self,
+        zug: ZugGraphNode,
+        ziel: ZielGraphNode | None = None,
+        ankunft: EreignisGraphNode | None = None,
+        abfahrt: EreignisGraphNode | None = None,
+    ) -> str:
+        """Formatiert die Zuginfo für die Gleisbelegungsgrafik.
 
-        """
-        Formatiert die Zuginfo für die Gleisbelegungsgrafik
+        Format: Zug, Ankunft, Abfahrt.
 
-        Format: Zug, Ankunft, Abfahrt
+        Args:
+            zug: Der darzustellende Zug.
+            ziel: Fahrplanziel. Optional.
+            ankunft: Ankunftsereignis. Optional.
+            abfahrt: Abfahrtsereignis. Optional.
+
+        Returns:
+            Formatierter Info-String.
         """
 
         fmt = ZugFormatter(self._anlage, zug, ziel, ankunft, abfahrt, null_zeigen=False)
         zug_info = fmt.zug
-        ankunft = " ".join([fmt.gleis_plan_an, fmt.zeit_v_an])
-        abfahrt = fmt.zeit_v_ab
+        ankunft_info = " ".join([fmt.gleis_plan_an, fmt.zeit_v_an])
+        abfahrt_info = fmt.zeit_v_ab
 
         l = [zug_info]
-        if ankunft:
-            l.append(ankunft)
-        if abfahrt:
-            l.append(abfahrt)
+        if ankunft_info:
+            l.append(ankunft_info)
+        if abfahrt_info:
+            l.append(abfahrt_info)
 
         result = ", ".join(l)
         return result
 
-    def format_trasse_label(self,
-               zug: ZugGraphNode,
-               ziel: Optional[ZielGraphNode] = None,
-               ankunft: Optional[EreignisGraphNode] = None,
-               abfahrt: Optional[EreignisGraphNode] = None) -> str:
+    def format_trasse_label(
+        self,
+        zug: ZugGraphNode,
+        ziel: ZielGraphNode | None = None,
+        ankunft: EreignisGraphNode | None = None,
+        abfahrt: EreignisGraphNode | None = None,
+    ) -> str:
+        """Formatiert das Trassenlabel für den Bildfahrplan.
 
-        """
-        Formatiert das Trassenlabel für den Bildfahrplan
+        Format: Zugnummer und Verspätung.
 
-        Format: Zugnummer, Verspätung
+        Args:
+            zug: Der darzustellende Zug.
+            ziel: Fahrplanziel. Optional.
+            ankunft: Ankunftsereignis. Optional.
+            abfahrt: Abfahrtsereignis. Optional.
+
+        Returns:
+            Formatierter Label-String.
         """
 
         fmt = ZugFormatter(self._anlage, zug, ziel, ankunft, abfahrt, null_zeigen=False)
@@ -1178,43 +1420,61 @@ class Zugbeschriftung:
 
         return result
 
-    def format_trasse_info(self,
-               zug: ZugGraphNode,
-               ziel: Optional[ZielGraphNode] = None,
-               ankunft: Optional[EreignisGraphNode] = None,
-               abfahrt: Optional[EreignisGraphNode] = None) -> str:
+    def format_trasse_info(
+        self,
+        zug: ZugGraphNode,
+        ziel: ZielGraphNode | None = None,
+        ankunft: EreignisGraphNode | None = None,
+        abfahrt: EreignisGraphNode | None = None,
+    ) -> str:
+        """Formatiert die Zuginfo für den Bildfahrplan.
 
-        """
-        Formatiert die Zuginfo für den Bildfahrplan
+        Format: Zug, Abfahrt, Ankunft.
 
-        Format: Zug, Abfahrt, Ankunft
+        Args:
+            zug: Der darzustellende Zug.
+            ziel: Fahrplanziel. Optional.
+            ankunft: Ankunftsereignis. Optional.
+            abfahrt: Abfahrtsereignis. Optional.
+
+        Returns:
+            Formatierter Info-String.
         """
 
         fmt = ZugFormatter(self._anlage, zug, ziel, ankunft, abfahrt, null_zeigen=False)
         zug_info = fmt.zug
-        ankunft = " ".join([fmt.gleis_plan_an, fmt.zeit_v_an])
-        abfahrt = " ".join([fmt.gleis_plan_ab, fmt.zeit_v_ab])
+        ankunft_info = " ".join([fmt.gleis_plan_an, fmt.zeit_v_an])
+        abfahrt_info = " ".join([fmt.gleis_plan_ab, fmt.zeit_v_ab])
 
         l = [zug_info]
-        if abfahrt:
-            l.append(abfahrt)
-        if ankunft:
-            l.append(ankunft)
+        if abfahrt_info:
+            l.append(abfahrt_info)
+        if ankunft_info:
+            l.append(ankunft_info)
 
         result = ", ".join(l)
         return result
 
-    def format_anschluss_label(self,
-               zug: ZugGraphNode,
-               ziel: Optional[ZielGraphNode] = None,
-               ankunft: Optional[EreignisGraphNode] = None,
-               abfahrt: Optional[EreignisGraphNode] = None) -> str:
+    def format_anschluss_label(
+        self,
+        zug: ZugGraphNode,
+        ziel: ZielGraphNode | None = None,
+        ankunft: EreignisGraphNode | None = None,
+        abfahrt: EreignisGraphNode | None = None,
+    ) -> str:
+        """Formatiert ein Achsenlabel der Anschlussmatrix.
 
-        """
-        Formatiert ein Achsenlabel der Anschlussmatrix
+        Format: Zug, von/nach. ``von`` oder ``nach`` wird je nachdem
+        verwendet, ob das Ankunfts- oder Abfahrtsereignis angegeben wird.
 
-        Format: Zug, von/nach
-        von/nach je nachdem, ob das Ankunfts- oder Abfahrtsereignis angegeben wird.
+        Args:
+            zug: Der darzustellende Zug.
+            ziel: Fahrplanziel. Optional.
+            ankunft: Ankunftsereignis. Optional.
+            abfahrt: Abfahrtsereignis. Optional.
+
+        Returns:
+            Formatierter Label-String.
         """
 
         fmt = ZugFormatter(self._anlage, zug, ziel, ankunft, abfahrt)
@@ -1230,18 +1490,27 @@ class Zugbeschriftung:
 
         return "\n".join(zeilen)
 
-    def format_anschluss_inset(self,
-               zug: ZugGraphNode,
-               ziel: Optional[ZielGraphNode] = None,
-               ankunft: Optional[EreignisGraphNode] = None,
-               abfahrt: Optional[EreignisGraphNode] = None) -> str:
+    def format_anschluss_inset(
+        self,
+        zug: ZugGraphNode,
+        ziel: ZielGraphNode | None = None,
+        ankunft: EreignisGraphNode | None = None,
+        abfahrt: EreignisGraphNode | None = None,
+    ) -> str:
+        """Formatiert ein Inset der Anschlussmatrix.
 
-        """
-        Formatiert ein Inset der Anschlussmatrix
+        Format: Gleis (abgekürzt), Zeit, Verspätung.
+        Zeit und Verspätung werden ausgeblendet, nachdem das Ereignis
+        eingetreten ist.
 
-        Format: Gleis (abgekürzt), Zeit, Verspätung
+        Args:
+            zug: Der darzustellende Zug.
+            ziel: Fahrplanziel. Optional.
+            ankunft: Ankunftsereignis. Optional.
+            abfahrt: Abfahrtsereignis. Optional.
 
-        Zeit und Verspätung werden ausgeblendet, nachdem das Ereignis eingetreten ist.
+        Returns:
+            Formatierter Inset-String.
         """
 
         fmt = ZugFormatter(self._anlage, zug, ziel, ankunft, abfahrt, null_zeigen=False)
@@ -1267,28 +1536,37 @@ class Zugbeschriftung:
 
         return result
 
-    def format_anschluss_info(self,
-               zug: ZugGraphNode,
-               ziel: Optional[ZielGraphNode] = None,
-               ankunft: Optional[EreignisGraphNode] = None,
-               abfahrt: Optional[EreignisGraphNode] = None) -> str:
+    def format_anschluss_info(
+        self,
+        zug: ZugGraphNode,
+        ziel: ZielGraphNode | None = None,
+        ankunft: EreignisGraphNode | None = None,
+        abfahrt: EreignisGraphNode | None = None,
+    ) -> str:
+        """Formatiert die Zuginfo für die Anschlussmatrix.
 
-        """
-        Formatiert die Zuginfo für die Anschlussmatrix
+        Format: Zug, Ankunft, Abfahrt.
 
-        Format: Zug, Ankunft, Abfahrt
+        Args:
+            zug: Der darzustellende Zug.
+            ziel: Fahrplanziel. Optional.
+            ankunft: Ankunftsereignis. Optional.
+            abfahrt: Abfahrtsereignis. Optional.
+
+        Returns:
+            Formatierter Info-String.
         """
 
         fmt = ZugFormatter(self._anlage, zug, ziel, ankunft, abfahrt, null_zeigen=False)
         zug_info = fmt.zug
-        ankunft = " ".join([fmt.gleis_plan_an, fmt.zeit_v_an])
-        abfahrt = fmt.zeit_v_ab
+        ankunft_info = " ".join([fmt.gleis_plan_an, fmt.zeit_v_an])
+        abfahrt_info = fmt.zeit_v_ab
 
         l = [zug_info]
-        if ankunft:
-            l.append(ankunft)
+        if ankunft_info:
+            l.append(ankunft_info)
         if abfahrt:
-            l.append(abfahrt)
+            l.append(abfahrt_info)
 
         result = ", ".join(l)
         return result
