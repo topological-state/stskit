@@ -12,17 +12,17 @@ from collections.abc import Generator
 from dataclasses import dataclass
 import datetime
 import logging
-from typing import Any, NamedTuple, TYPE_CHECKING
+from typing import Any, cast, NamedTuple, TYPE_CHECKING, Self
 
 import networkx as nx
 
 from stskit.model.graphbasics import dict_property
 from stskit.model.bahnhofgraph import BahnhofElement, BahnhofGraph
-from stskit.plugin.stsobj import time_to_minutes, time_to_seconds, minutes_to_time, seconds_to_time
+from stskit.plugin.stsobj import time_to_minutes, minutes_to_time
 from stskit.plugin.stsobj import Knoten, FahrplanZeile, ZugDetails, FahrplanZeileID
 
 if TYPE_CHECKING:
-    from stskit.model.liniengraph import LinienGraph, LinienGraphEdge
+    from stskit.model.liniengraph import LinienGraph
 
 
 logger = logging.getLogger(__name__)
@@ -237,7 +237,7 @@ class ZielGraphNode(dict):
         """
 
         if params is None:
-            params = PlanungParams
+            params = PlanungParams()
 
         if self.typ == 'H':
             result = params.mindestaufenthalt_planhalt
@@ -324,8 +324,9 @@ class ZielGraph(nx.DiGraph):
     def to_directed_class(self) -> type[ZielGraph]:
         return self.__class__
 
-    def copy(self, as_view=False) -> ZielGraph:
+    def copy(self, as_view: bool = False) -> Self:
         obj = super().copy(as_view)
+        obj = cast(ZielGraph, obj)
 
         if as_view:
             obj.zuganfaenge = self.zuganfaenge
@@ -334,7 +335,7 @@ class ZielGraph(nx.DiGraph):
             obj.zuganfaenge = self.zuganfaenge.copy()
             obj.zugenden = self.zugenden.copy()
 
-        return obj
+        return cast(Self, obj)
 
     def zugpfad(self, zid: int) -> Generator[ZielLabelType, None, None]:
         """
@@ -475,10 +476,10 @@ class ZielGraph(nx.DiGraph):
         if not zug2.sichtbar and einfahrt is not None:
             fz2 = zug2.fahrplan[0]
             fid2 = ZielLabelType.from_fahrplanzeile(fz2.fid)
-            einfahrtszeit = time_to_minutes(fz2.an or fz2.ab)
+            einfahrtszeit = time_to_minutes(fz2.an or fz2.ab or datetime.time())
 
             try:
-                fid1 = ZielLabelType(zid2, MIN_MINUTES, einfahrt.enr)
+                fid1 = ZielLabelType(zid2, MIN_MINUTES, einfahrt.enr or 0)
                 ziel_data = ZielGraphNode(
                     obj=None,
                     fid=fid1,
@@ -507,10 +508,10 @@ class ZielGraph(nx.DiGraph):
         if zug2.nach and ausfahrt is not None:
             fz2 = zug2.fahrplan[-1]
             fid2 = ZielLabelType.from_fahrplanzeile(fz2.fid)
-            ausfahrtszeit = time_to_minutes(fz2.ab or fz2.an)
+            ausfahrtszeit = time_to_minutes(fz2.ab or fz2.an or datetime.time())
 
             try:
-                fid1 = ZielLabelType(zid2, MAX_MINUTES, ausfahrt.enr)
+                fid1 = ZielLabelType(zid2, MAX_MINUTES, ausfahrt.enr or 0)
                 ziel_data = ZielGraphNode(
                     obj=None,
                     fid=fid1,
@@ -610,8 +611,8 @@ class ZielGraph(nx.DiGraph):
             Das Folgeziel ist None, wenn es nicht gefunden wurde.
         """
 
-        ziel1: ZielGraphNode = self.nodes[fid1]
-        plan1: str = ziel1.plan.casefold()
+        ziel1 = cast(ZielGraphNode, self.nodes[fid1])
+        plan1 = ziel1.plan.casefold()
         zeit1 = ziel1.p_an
 
         try:
@@ -622,7 +623,7 @@ class ZielGraph(nx.DiGraph):
 
         if fid2 is not None and typ == 'K':
             for fid in self.zugpfad(zid2):
-                ziel: ZielGraphNode = self.nodes[fid]
+                ziel = cast(ZielGraphNode, self.nodes[fid])
                 try:
                     if plan1 != ziel.plan.casefold():
                         continue
@@ -663,8 +664,11 @@ class ZielGraph(nx.DiGraph):
         """
 
         status = 'ab' if zug.sichtbar else ''
+        zi = zug.ziel_index
         try:
-            fid_aktuell = ZielLabelType.from_fahrplanzeile(zug.fahrplan[zug.ziel_index].fid)
+            if zi is None:
+                raise TypeError("ziel_index is None")
+            fid_aktuell = ZielLabelType.from_fahrplanzeile(zug.fahrplan[zi].fid)
         except (IndexError, KeyError, TypeError):
             # kein ziel oder kein fahrplan
             fid_aktuell = None
@@ -676,7 +680,7 @@ class ZielGraph(nx.DiGraph):
                 status = 'ab'
 
         for fid in self.zugpfad(zug.zid):
-            data = self.nodes[fid]
+            data = cast(ZielGraphNode, self.nodes[fid])
             if data.fid == fid_aktuell:
                 status = 'an' if zug.amgleis else ''
             elif status == 'an':
@@ -693,7 +697,7 @@ class ZielGraph(nx.DiGraph):
         """
 
         for fid in self.zugpfad(zug.zid):
-            data = self.nodes[fid]
+            data = cast(ZielGraphNode, self.nodes[fid])
             if data.status == '':
                 data.v_an = zug.verspaetung
                 data.v_ab = zug.verspaetung
@@ -729,8 +733,8 @@ class ZielGraph(nx.DiGraph):
         """
 
         for fid1, fid2 in self.edges(data=False):
-            ziel1_data: ZielGraphNode = self.nodes[fid1]
-            ziel2_data: ZielGraphNode = self.nodes[fid2]
+            ziel1_data = cast(ZielGraphNode, self.nodes[fid1])
+            ziel2_data = cast(ZielGraphNode, self.nodes[fid2])
             if ziel1_data.typ == 'E' or ziel2_data.typ == 'A':
                 try:
                     bst1 = bg.find_superior(ziel1_data.plan_bst, {BahnhofElement.Typ.ANST, BahnhofElement.Typ.BF})
@@ -742,9 +746,7 @@ class ZielGraph(nx.DiGraph):
                     bst2 = None
 
                 try:
-                    data: LinienGraphEdge = lg.edges[(bst1, bst2)]
-                    if TYPE_CHECKING:
-                        assert isinstance(data, LinienGraphEdge)
+                    data = cast(ZielGraphEdge, lg.edges[(bst1, bst2)])
                     fahrzeit = max(1, data.get("fahrzeit_manuell", 0) or data.get(metrik, 0))
                 except KeyError:
                     logger.warning(f"Verbindung {bst1}-{bst2} nicht im Liniengraph.")
