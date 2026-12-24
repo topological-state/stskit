@@ -172,9 +172,9 @@ class Anlage:
             if 'config' in aenderungen:
                 try:
                     logger.debug("_init_anlage: import_konfiguration")
-                    self.bahnhofgraph.import_konfiguration(self.config['elemente'])
+                    self.bahnhofgraph.import_konfiguration(self.config['elemente'])  # ty:ignore[not-subscriptable]
                     self.aenderungen.add('bahnhofgraph')
-                except KeyError:
+                except (KeyError, TypeError):
                     logger.warning("Fehler in Bahnhofkonfiguration")
 
         if 'bahnhofgraph' in self.aenderungen:
@@ -218,10 +218,10 @@ class Anlage:
 
         if 'config' in aenderungen:
             try:
-                self.liniengraph.import_konfiguration(self.config['streckenmarkierung'], self.bahnhofgraph)
+                self.liniengraph.import_konfiguration(self.config['streckenmarkierung'], self.bahnhofgraph)  # ty:ignore[not-subscriptable]
                 self.aenderungen.add('liniengraph')
                 logger.debug("Liniengraph konfiguriert.")
-            except KeyError:
+            except (KeyError, TypeError):
                 logger.info("Keine Streckenmarkierungskonfiguration gefunden")
 
 
@@ -245,9 +245,9 @@ class Anlage:
 
         if 'config' in aenderungen:
             try:
-                self.strecken.import_konfiguration(self.config['strecken'], self.bahnhofgraph)
+                self.strecken.import_konfiguration(self.config['strecken'], self.bahnhofgraph)  # ty:ignore[not-subscriptable]
                 self.aenderungen.add('strecken')
-            except KeyError:
+            except (KeyError, TypeError):
                 logger.warning("Keine Streckenkonfiguration gefunden")
 
             # bestehende automatische strecken aktualisieren
