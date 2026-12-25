@@ -18,7 +18,7 @@ import logging
 import math
 import os
 from pathlib import Path
-from typing import NamedTuple
+from typing import NamedTuple, cast
 
 from stskit.dispo.anlage import Anlage
 from stskit.model.journal import JournalEntry, JournalEntryGroup, Journal
@@ -55,7 +55,7 @@ class JournalIDType(NamedTuple):
 
 class Betrieb:
     def __init__(self):
-        self.anlage: Anlage | None = None
+        self.anlage: Anlage = None
         self.config_path: Path = Path()
         self.zielgraph = ZielGraph()
         self.ereignisgraph = EreignisGraph()
@@ -217,8 +217,7 @@ class Betrieb:
 
         wartekante = (abwarten_label, pfad[-1])
         edge = EreignisGraphEdge(typ="A", zid=wartekante[1].zid, dt_fdl=wartezeit or 0, quelle='fdl')
-        egj = JournalEntry[str, EreignisLabelType, EreignisGraphNode](target_graph='ereignisgraph',
-                                                                      target_node=wartekante[1])
+        egj = JournalEntry(target_graph='ereignisgraph', target_node=wartekante[1])
         egj.add_edge(*wartekante, **edge)
         journal.add_entry(egj)
         journal.valid = True
@@ -287,7 +286,7 @@ class Betrieb:
         warte_kanten = [(ankunft_labels[0], abfahrt_labels[1]), (ankunft_labels[1], abfahrt_labels[0])]
         for kante in warte_kanten:
             edge = EreignisGraphEdge(typ="A", zid=kante[1].zid, dt_fdl=wartezeit or 0, quelle='fdl')
-            egj = JournalEntry[str, EreignisLabelType, EreignisGraphNode](target_graph='ereignisgraph', target_node=kante[1])
+            egj = JournalEntry(target_graph='ereignisgraph', target_node=kante[1])
             egj.add_edge(*kante, **edge)
             journal.add_entry(egj)
             journal.valid = True
@@ -427,6 +426,7 @@ class Betrieb:
 
         entfernen = []
         for jid, j in self.journal.entries.items():
+            jid = cast(JournalIDType, jid)
             if not self.anlage.zuggraph.has_node(jid.zid) or self.anlage.zuggraph.nodes[jid.zid].get("ausgefahren", False):
                 entfernen.append(jid)
                 logger.debug(f"journal_bereinigen: {jid} (zug ausgefahren)")
@@ -472,7 +472,7 @@ class Betrieb:
         except (AttributeError, IndexError, KeyError):
             raise ValueError("Fehlende Ankunftszeit. Vorzeitige Abfahrt nicht erlaubt.")
 
-        egj = JournalEntry[str, EreignisLabelType, EreignisGraphNode](target_graph='ereignisgraph', target_node=abfahrt)
+        egj = JournalEntry(target_graph='ereignisgraph', target_node=abfahrt)
         egj.change_node(abfahrt, t_fdl=ankunftszeit)
         journal.add_entry(egj)
         journal.valid = True
@@ -516,7 +516,7 @@ class Betrieb:
         if len(pfad) < 2:
             raise ValueError(f"Ungültige Ereignisangabe {target}")
         if kante is None:
-            kante = tuple(pfad[-2:])
+            kante: tuple[EreignisLabelType, EreignisLabelType] = (pfad[-2], pfad[-1])
         abfahrt = pfad[-1]
         abfahrt_data = self.ereignisgraph.nodes[abfahrt]
         abfahrt_bst = self.anlage.bahnhofgraph.find_superior(abfahrt_data.plan_bst, {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST})
@@ -550,7 +550,7 @@ class Betrieb:
             relativ: Falls True, ist die Wartezeit relativ zu der bisherigen Zeit.
         """
         eg = self.ereignisgraph
-        egj = JournalEntry[str, EreignisLabelType, EreignisGraphNode](target_graph='ereignisgraph', target_node=target)
+        egj = JournalEntry(target_graph='ereignisgraph', target_node=target)
         edge_data: EreignisGraphEdge = eg.edges[kante]
 
         if relativ:
@@ -629,6 +629,8 @@ class Betrieb:
         eg = self.ereignisgraph
         an2_label = ankunftsereignis
         ab2_label = eg.next_ereignis(an2_label)
+        if ab2_label is None:
+            raise ValueError(f"Kein Folgeereignis zu {an2_label} gefunden.")
         an2_node = eg.nodes[an2_label]
         ab2_node = eg.nodes[ab2_label]
 
@@ -648,11 +650,11 @@ class Betrieb:
         halt_edge.dt_fdl = wartezeit
         halt_edge.ds = 0
 
-        egj = JournalEntry[str, EreignisLabelType, EreignisGraphNode](target_graph='ereignisgraph', target_node=an2_label)
+        egj = JournalEntry(target_graph='ereignisgraph', target_node=an2_label)
         egj.change_edge(an2_label, ab2_label, **halt_edge)
         journal.add_entry(egj)
 
-        zgj = JournalEntry[str, ZielLabelType, ZielGraphNode](target_graph='zielgraph', target_node=an2_node.fid)
+        zgj = JournalEntry(target_graph='zielgraph', target_node=an2_node.fid)
         zgj.change_node(an2_node.fid, typ='B')
         journal.add_entry(zgj)
 
@@ -764,7 +766,7 @@ class Betrieb:
         abfahrt_edge.dt_max = math.inf
         abfahrt_edge.dt_fdl = 0
 
-        egj = JournalEntry[str, EreignisLabelType, EreignisGraphNode](target_graph='ereignisgraph', target_node=ab2_label)
+        egj = JournalEntry(target_graph='ereignisgraph', target_node=ab2_label)
         egj.add_node(ab2_label, **ab2_node)
         egj.add_node(an2_label, **an2_node)
         egj.add_edge(ab1_label, an2_label, **ankunft_edge)
@@ -791,7 +793,7 @@ class Betrieb:
         edge12.typ = 'P'
         edge23 = copy.copy(edge12)
 
-        zgj = JournalEntry[str, ZielLabelType, ZielGraphNode](target_graph='zielgraph', target_node=an2_node.fid)
+        zgj = JournalEntry(target_graph='zielgraph', target_node=an2_node.fid)
         zgj.add_node(ziel2.fid, **ziel2)
         zgj.add_edge(ziel1.fid, ziel2.fid, **edge12)
         zgj.add_edge(ziel2.fid, ziel3.fid, **edge23)

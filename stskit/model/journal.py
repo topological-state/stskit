@@ -7,14 +7,46 @@ um den Betriebszustand wiederherzustellen.
 from __future__ import annotations
 from collections import defaultdict
 from collections.abc import Hashable, Mapping
-from typing import Any, cast
+from typing import Any, cast, Protocol
 
 import networkx as nx
 
 D = dict[str, Any]
 
 
-class JournalEntry[G, N]:
+class JournalEntryLike[G, N](Protocol):
+    """Common interface shared by JournalEntry and JournalEntryGroup.
+
+    Both classes represent a collection of graph modifications that can be
+    replayed onto a graph, queried for affected nodes and summarized.
+    """
+
+    def replay(
+        self,
+        graph: nx.Graph | G | None = None,
+        graph_map: Mapping[G, nx.Graph] | None = None,
+    ) -> dict[str, set[N]]:
+        """Replay the journal entry on the graphs described by `graph_map`."""
+        ...
+
+    def nodes(self) -> set[tuple[G | None, N]]:
+        """Return the affected nodes as `(graph, node)` pairs."""
+        ...
+
+    def target_nodes(self) -> set[Hashable]:
+        """Return the affected nodes as `node` labels."""
+        ...
+
+    def summary(self) -> dict[tuple[Hashable, Hashable], set[str]]:
+        """Return a summary mapping affected nodes to change markers."""
+        ...
+
+    def merge(self, other: JournalEntryLike) -> None:
+        """Merge another journal entry into this one."""
+        ...
+
+
+class JournalEntry[G, N](JournalEntryLike):
     """
     Journal von Änderungen an einem Graphen.
 
@@ -34,7 +66,7 @@ class JournalEntry[G, N]:
     Das Journal enthält zu jedem Knoten/jeder Kante maximal einen Lösch-, Einfügungs- und Änderungseintrag.
     Die Einträge Einfügen und Löschen wirken auf den gesamten Knoten bzw. Kante inklusive aller Attribute.
     Änderungen wirken auf einzelne Attribute. Die Änderungen werden gesammelt.
-    
+
     Der generische Typ G ist die Graphklasse und N der Knotenlabeltyp,
     die in dem Eintrag verwendet werden können.
     Anstelle von einem echten nx.Graph kann für G auch ein Label angegeben werden,
@@ -47,9 +79,7 @@ class JournalEntry[G, N]:
         target_node: Label des Zielknotens, auf den dieser Journaleintrag abgespielt wird.
     """
 
-    def __init__(self,
-                 target_graph: G | None = None,
-                 target_node: N | None = None):
+    def __init__(self, target_graph: G | None = None, target_node: N | None = None):
         self.target_graph = target_graph
         self.target_node = target_node
         self.removed_nodes: set[N] = set()
@@ -80,7 +110,13 @@ class JournalEntry[G, N]:
 
         return _nodes
 
-    def summary(self) -> dict[tuple[G, N], set[str]]:
+    def target_nodes(self) -> set[Hashable]:
+        if self.target_node is None:
+            return set()
+        else:
+            return {self.target_node}
+
+    def summary(self) -> dict[tuple[Hashable, Hashable], set[str]]:
         """
         Zusammenfassung von Änderungen
 
@@ -92,22 +128,22 @@ class JournalEntry[G, N]:
 
         target = defaultdict(set)
         if self.target_node is not None:
-            target[(self.target_graph, self.target_node)] = {'.'}
+            target[(self.target_graph, self.target_node)] = {"."}
 
         removed = defaultdict(set)
-        removed.update({(self.target_graph, n): {'-'} for n in self.removed_nodes})
-        removed.update({(self.target_graph, e[0]): {'-'} for e in self.removed_edges})
-        removed.update({(self.target_graph, e[1]): {'-'} for e in self.removed_edges})
+        removed.update({(self.target_graph, n): {"-"} for n in self.removed_nodes})
+        removed.update({(self.target_graph, e[0]): {"-"} for e in self.removed_edges})
+        removed.update({(self.target_graph, e[1]): {"-"} for e in self.removed_edges})
 
         added = defaultdict(set)
-        added.update({(self.target_graph, n): {'+'} for n in self.added_nodes})
-        added.update({(self.target_graph, e[0]): {'+'} for e in self.added_edges})
-        added.update({(self.target_graph, e[1]): {'+'} for e in self.added_edges})
+        added.update({(self.target_graph, n): {"+"} for n in self.added_nodes})
+        added.update({(self.target_graph, e[0]): {"+"} for e in self.added_edges})
+        added.update({(self.target_graph, e[1]): {"+"} for e in self.added_edges})
 
         changed = defaultdict(set)
-        changed.update({(self.target_graph, n): {'*'} for n in self.changed_nodes})
-        changed.update({(self.target_graph, e[0]): {'*'} for e in self.changed_edges})
-        changed.update({(self.target_graph, e[1]): {'*'} for e in self.changed_edges})
+        changed.update({(self.target_graph, n): {"*"} for n in self.changed_nodes})
+        changed.update({(self.target_graph, e[0]): {"*"} for e in self.changed_edges})
+        changed.update({(self.target_graph, e[1]): {"*"} for e in self.changed_edges})
 
         nodes = target | removed | added | changed
         result = {n: target[n] | removed[n] | added[n] | changed[n] for n in nodes}
@@ -190,17 +226,27 @@ class JournalEntry[G, N]:
         else:
             self.changed_edges[(u, v)] = data
 
-    def merge(self, other: JournalEntry):
+    def merge(self, other: JournalEntryLike) -> None:
         """
         Mit anderem Journal zusammenführen
 
         Hat den gleichen Effekt, wie wenn die add-, change-, remove-Methoden für jedes Element aufgerufen würden.
         """
 
-        if self.target_graph != other.target_graph or self.target_node != other.target_node:
-            raise ValueError(f"JournalEntry.merge: Inkompatibler Journaleintrag {other.target_graph}/{other.target_node} "
-                             f"zu {self.target_graph}/{self.target_node}")
-        
+        if not isinstance(other, JournalEntry):
+            raise TypeError(
+                f"JournalEntry.merge: Inkompatibler Journaltyp {type(other)}"
+            )
+        if (
+            self.target_graph != other.target_graph
+            or self.target_node != other.target_node
+        ):
+            raise ValueError(
+                f"JournalEntry.merge: Inkompatibler Journaleintrag {other.target_graph}/{other.target_node} "
+                f"zu {self.target_graph}/{self.target_node}"
+            )
+
+        other = cast(JournalEntry[G, N], other)
         self.removed_edges.update(other.removed_edges)
         self.removed_nodes.update(other.removed_nodes)
         self.added_edges.update(other.added_edges)
@@ -210,10 +256,11 @@ class JournalEntry[G, N]:
         for node, data in other.changed_nodes.items():
             self.change_node(node, **data)
 
-    def replay(self,
-               graph: nx.Graph | G | None = None,
-               graph_map: Mapping[G, nx.Graph] | None = None,
-               ) -> dict[str, set[N]]:
+    def replay(
+        self,
+        graph: nx.Graph | G | None = None,
+        graph_map: Mapping[G, nx.Graph] | None = None,
+    ) -> dict[str, set[N]]:
         """
         Journal abspielen
 
@@ -252,6 +299,7 @@ class JournalEntry[G, N]:
         """
 
         fails = {}
+
         def _failed(operation, item):
             if operation in fails:
                 fails[operation].add(item)
@@ -268,22 +316,22 @@ class JournalEntry[G, N]:
             _graph = graph_map.get(_graph_key) or graph_map.get(_graph_target_key)
         else:
             _graph = None
-            
+
         if _graph is None:
-            _failed('unresolved_target', self.target_graph)
+            _failed("unresolved_target", self.target_graph)
             return fails
 
         for edge in self.removed_edges:
             try:
                 _graph.remove_edge(*edge)
             except (AttributeError, nx.NetworkXError):
-                _failed('remove_edge', edge)
+                _failed("remove_edge", edge)
 
         for label in self.removed_nodes:
             try:
                 _graph.remove_node(label)
             except (AttributeError, nx.NetworkXError):
-                _failed('remove_node', label)
+                _failed("remove_node", label)
 
         for label, data in self.added_nodes.items():
             try:
@@ -291,7 +339,7 @@ class JournalEntry[G, N]:
                     _graph.nodes[label].clear()
                 _graph.add_node(label, **data)
             except (AttributeError, nx.NetworkXError):
-                _failed('add_node', label)
+                _failed("add_node", label)
 
         for edge, data in self.added_edges.items():
             try:
@@ -299,30 +347,30 @@ class JournalEntry[G, N]:
                     _graph.edges[edge].clear()
                 _graph.add_edge(*edge, **data)
             except (AttributeError, nx.NetworkXError):
-                _failed('add_edge', edge)
+                _failed("add_edge", edge)
 
         for label, data in self.changed_nodes.items():
             try:
                 if _graph.has_node(label):
                     _graph.add_node(label, **data)
                 else:
-                    _failed('change_node', label)
+                    _failed("change_node", label)
             except (AttributeError, nx.NetworkXError):
-                _failed('change_node', label)
+                _failed("change_node", label)
 
         for edge, data in self.changed_edges.items():
             try:
                 if _graph.has_edge(*edge):
                     _graph.add_edge(*edge, **data)
                 else:
-                    _failed('change_edge', edge)
+                    _failed("change_edge", edge)
             except (AttributeError, nx.NetworkXError):
-                _failed('change_edge', edge)
+                _failed("change_edge", edge)
 
         return fails
 
 
-class JournalEntryGroup:
+class JournalEntryGroup[G, N](JournalEntryLike):
     def __init__(self, *entries):
         self.entries: list[JournalEntry] = list(entries)
         self.title: str = ""
@@ -336,16 +384,23 @@ class JournalEntryGroup:
     def remove_entry(self, entry: JournalEntry):
         self.entries.remove(entry)
 
-    def merge(self, entry: JournalEntry | JournalEntryGroup):
-        if isinstance(entry, JournalEntry):
-            self.add_entry(entry)
-        elif isinstance(entry, JournalEntryGroup):
-            for _entry in entry.entries:
+    def merge(self, other: JournalEntryLike) -> None:
+        if isinstance(other, JournalEntry):
+            self.add_entry(other)
+        elif isinstance(other, JournalEntryGroup):
+            for _entry in other.entries:
                 self.add_entry(_entry)
 
-    def replay(self, graph_map: Mapping[Hashable, nx.Graph] | None = None):
+    def replay(
+        self,
+        graph: nx.Graph | G | None = None,
+        graph_map: Mapping[G, nx.Graph] | None = None,
+    ) -> dict[str, set[N]]:
+        fails: dict[str, set[N]] = {}
         for entry in self.entries:
-            entry.replay(graph_map=graph_map)
+            entry_fails = entry.replay(graph_map=graph_map)
+            fails.update(entry_fails)
+        return fails
 
     def target_nodes(self) -> set[Hashable]:
         nodes = {entry.target_node for entry in self.entries}
@@ -388,9 +443,9 @@ class Journal:
     Anhand der Korrektur-ID können Journals wiedergefunden und gelöscht werden.
     Es werden dann jeweils alle zu einem Ereignis gehörenden Korrekturen gelöscht.
     """
-    
+
     def __init__(self):
-        self.entries: dict[Hashable, JournalEntry | JournalEntryGroup] = {}
+        self.entries: dict[Hashable, JournalEntryLike] = {}
 
     def replay(self, graph_map: Mapping[Hashable, nx.Graph] | None = None):
         """
@@ -407,7 +462,7 @@ class Journal:
         for entry in self.entries.values():
             entry.replay(graph_map=graph_map)
 
-    def add_entry(self, id_: Hashable, entry: JournalEntry | JournalEntryGroup):
+    def add_entry(self, id_: Hashable, entry: JournalEntryLike):
         """
         Journaleintrag hinzufügen
 
