@@ -165,7 +165,11 @@ class AnschlussmatrixWindow(QtWidgets.QMainWindow):
     @Slot()
     def bahnhof_changed(self):
         try:
-            self.anschlussmatrix.set_bahnhof(self.zentrale.anlage.bahnhofgraph.find_name(self.ui.bahnhofBox.currentText()))
+            bahnhof = self.zentrale.anlage.bahnhofgraph.find_name(
+                self.ui.bahnhofBox.currentText()
+            )
+            if bahnhof:
+                self.anschlussmatrix.set_bahnhof(bahnhof)
             self.setWindowTitle("Anschlussmatrix " + self.anschlussmatrix.bahnhof.name)
         except (AttributeError, KeyError):
             self.setWindowTitle("Anschlussmatrix (ungültiger Bahnhof)")
