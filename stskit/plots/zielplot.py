@@ -1,5 +1,5 @@
 import logging
-from typing import Any, Callable, Dict, Generator, Iterable, List, Mapping, NamedTuple, Optional, Set, Tuple, Type, Union
+from typing import cast
 
 import matplotlib as mpl
 import networkx as nx
@@ -26,7 +26,7 @@ class ZielPlot:
         self.anlage = anlage
         self.betrieb = betrieb
         self.zugzielgraph = ZielGraph()
-        self.zid: Optional[int] = None
+        self.zid: int | None = None
         self.positionen = {}
 
     @property
@@ -55,7 +55,10 @@ class ZielPlot:
         """
 
         g = self.zielgraph.to_undirected(as_view=True)
-        node = self.zielgraph.zuganfaenge.get(self.zid)
+        if self.zid is not None:
+            node = self.zielgraph.zuganfaenge.get(self.zid)
+        else:
+            node = None
         if node is not None:
             nodes = nx.node_connected_component(g, node)
             nodes = [node for node in nodes if not self.zuggraph.nodes[node[0]]['ausgefahren']]
@@ -200,9 +203,19 @@ class ZielPlot:
         return "\n".join(label)
 
     def format_node_label_zid(self, data: ZielGraphNode) -> str:
-        label = []
+        label: list[str] = []
         label.append(f"{data['zid']} {data['typ']} {data['plan']}")
-        label.append(format_zeit(data.get('p_an', 0), data.get('v_an', 0)) + " / " + format_zeit(data.get('p_ab'), data.get('v_ab', 0)))
+        p_an = data.get('p_an', None)
+        if p_an is None:
+            ankunft = ""
+        else:
+            ankunft = format_zeit(p_an, data.get('v_an', 0))
+        p_ab = data.get('p_ab', None)
+        if p_ab is None:
+            abfahrt = ""
+        else:
+            abfahrt = format_zeit(p_ab, data.get('v_ab', 0))
+        label.append(ankunft + " / " + abfahrt)
         return "\n".join(label)
 
     def node_color(self, data: ZielGraphNode):
@@ -212,7 +225,7 @@ class ZielPlot:
             farbe = mpl.rcParams['text.color']
 
         try:
-            zug: ZugGraphNode = self.zuggraph.nodes[data.zid]
+            zug = cast(ZugGraphNode, self.zuggraph.nodes[data.zid])
         except KeyError:
             pass
         else:
