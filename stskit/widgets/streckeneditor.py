@@ -939,8 +939,12 @@ class StreckenEditor(QObject):
             return name in self.auto_strecken, name
 
         self.strecken_liste = sorted((name for name, strecke in self.alle_strecken.items()), key=strecken_key)
+        if self.hauptstrecken_name:
+            checked_strecken = {self.hauptstrecken_name}
+        else:
+            checked_strecken = None
         self.strecken_model.update(self.strecken_liste, auto=self.auto_strecken, edited=self.edited_strecken,
-                                   checked={self.hauptstrecken_name})
+                                   checked=checked_strecken)
 
         try:
             index = self.strecken_model.index(self.strecken_liste.index(self.strecken_name))
@@ -1201,6 +1205,8 @@ class StreckenEditor(QObject):
 
         start_anlage = self.anlage.bahnhofgraph.map_from_other_graph(start, self.bahnhofgraph)
         ziel_anlage =  self.anlage.bahnhofgraph.map_from_other_graph(ziel, self.bahnhofgraph)
+        if start_anlage is None or ziel_anlage is None:
+            return
         strecke_anlage = self.anlage.liniengraph.strecke(start_anlage, ziel_anlage)
         strecke = [self.bahnhofgraph.map_from_other_graph(bst, self.anlage.bahnhofgraph) for bst in strecke_anlage]
         strecke = [bst for bst in strecke if bst is not None]
