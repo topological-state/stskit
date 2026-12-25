@@ -8,9 +8,9 @@ Es ist mittels Konfigurationsdateien einstellbar.
 """
 
 from __future__ import annotations
+from collections.abc import Generator, Iterable
 import logging
 import re
-from typing import Any, Dict, Generator, Iterable, List, Mapping, Set, Tuple
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
@@ -35,30 +35,40 @@ REGIONEN_SCHEMA = {
     "Tschechien": "Tschechien",
     "Westschweiz": "Schweiz",
     "Zentralschweiz": "Schweiz",
-    "Zürich": "Schweiz"
-    }
+    "Zürich": "Schweiz",
+}
 
 
 # \d digit
 # \s whitespace
 # \w word/alphanumeric including underscore
 
-ALPHA_PREFIX_PATTERN = re.compile(r'[^\d\W]*')
-NON_DIGIT_PREFIX_PATTERN = re.compile(r'\D*')
-ALPHANUMERISCHES_GLEIS_PATTERN = re.compile(r'([^\d\W]*)\s*(\w*)')
-ENTHAELT_ZIFFER_REGEX = re.compile(r'\D*\d+\D*')
-BAHNSTEIG_VON_SEKTOR_REGEX = re.compile(r'\D*\d+')
-HALTESTELLE_OESTERREICH_REGEX = re.compile(r'\D+\s[AHKSU]\d\D?')
+ALPHA_PREFIX_PATTERN = re.compile(r"[^\d\W]*")
+NON_DIGIT_PREFIX_PATTERN = re.compile(r"\D*")
+ALPHANUMERISCHES_GLEIS_PATTERN = re.compile(r"([^\d\W]*)\s*(\w*)")
+ENTHAELT_ZIFFER_REGEX = re.compile(r"\D*\d+\D*")
+BAHNSTEIG_VON_SEKTOR_REGEX = re.compile(r"\D*\d+")
+HALTESTELLE_OESTERREICH_REGEX = re.compile(r"\D+\s[AHKSU]\d\D?")
 
 # extrahiert die gleisnummer, wenn sie numerisch ist
 # beispiele Aa5a, Aa 5a, AA 5a G
-GLEISNUMMER_REGEX = re.compile(r'\D*(\d+\w*)\D*')
+GLEISNUMMER_REGEX = re.compile(r"\D*(\d+\w*)\D*")
 
 # teilt den gleisnamen an der ersten numerischen sequenz in drei gruppen auf: präfix, nummer, suffix
 GLEISNAME_REGEXP = re.compile(r"(\D*)(\d*)(\D*)")
 
-EINZEL_ANSCHLUESSE = ['Anschluss', 'Feld', 'Gruppe', 'Gleis', 'Gr.', 'Anschl.', 'Gl.', 'Industrie', 'Depot',
-                      'Abstellung']
+EINZEL_ANSCHLUESSE = [
+    "Anschluss",
+    "Feld",
+    "Gruppe",
+    "Gleis",
+    "Gr.",
+    "Anschl.",
+    "Gl.",
+    "Industrie",
+    "Depot",
+    "Abstellung",
+]
 
 
 def common_prefix(lst: Iterable) -> Generator[str, None, None]:
@@ -70,7 +80,7 @@ def common_prefix(lst: Iterable) -> Generator[str, None, None]:
 
 
 def gemeinsamer_name(g: Iterable) -> str:
-    return ''.join(common_prefix(g)).strip()
+    return "".join(common_prefix(g)).strip()
 
 
 def alpha_prefix(name: str) -> str:
@@ -87,21 +97,25 @@ def alpha_prefix(name: str) -> str:
     Returns:
         Resultat.
     """
-    return re.match(ALPHA_PREFIX_PATTERN, name).group(0)
+    mo = re.match(ALPHA_PREFIX_PATTERN, name)
+    if mo:
+        return mo.group(0)
+    return ""
 
 
 class Gleisschema:
     REGISTRY = {}
 
     def __init__(self):
-        self.stellwerk: str = 'Hbf'
-        self.region: str = 'default'
-        self.schema: str = 'default'
+        self.stellwerk: str = "Hbf"
+        self.region: str = "default"
+        self.schema: str = "default"
 
     @staticmethod
-    def regionsschema(stellwerk: str,
-                      region: str,
-                      ) -> Gleisschema:
+    def regionsschema(
+        stellwerk: str,
+        region: str,
+    ) -> Gleisschema:
         """
         Gleisschema anhand Region ermitteln und instanziieren.
 
@@ -120,7 +134,7 @@ class Gleisschema:
         try:
             schema = REGIONEN_SCHEMA[region.split(maxsplit=1)[0]].lower()
         except (IndexError, KeyError):
-            schema = 'default'
+            schema = "default"
         cls = Gleisschema.REGISTRY.get(schema, Gleisschema)
         obj = cls()
         obj.stellwerk = stellwerk
@@ -215,7 +229,9 @@ class Gleisschema:
         name = " ".join(alpha_teile)
 
         if not name:
-            name = NON_DIGIT_PREFIX_PATTERN.match(teile[0].strip()).group(0)
+            mo = NON_DIGIT_PREFIX_PATTERN.match(teile[0].strip())
+            if mo:
+                name = mo.group(0)
 
         if name:
             return name
@@ -288,13 +304,14 @@ class Gleisschema:
         if self.ist_einzel_anschluss(gleis):
             return gleis
         else:
-            anschluss = NON_DIGIT_PREFIX_PATTERN.match(gleis).group(0).strip()
-            if anschluss:
-                return anschluss
-            else:
-                return gleis
+            mo = NON_DIGIT_PREFIX_PATTERN.match(gleis)
+            if mo:
+                anschluss = mo.group(0).strip()
+                if anschluss:
+                    return anschluss
+            return gleis
 
-    def gleisname_sortkey(self, gleis: str) -> Tuple[str, int, str]:
+    def gleisname_sortkey(self, gleis: str) -> tuple[str, int, str]:
         """
         Gleisname in Sortierschlüssel umwandeln.
 
@@ -310,6 +327,8 @@ class Gleisschema:
         """
 
         mo = re.match(GLEISNAME_REGEXP, gleis)
+        if mo is None:
+            return "", 0, ""
         prefix = mo.group(1).replace(" ", "")
         try:
             nummer = int(mo.group(2))
@@ -318,7 +337,9 @@ class Gleisschema:
         suffix = mo.group(3).replace(" ", "")
         return prefix, nummer, suffix
 
-    def gleis_sektor_sortkey(self, gleis_sektor: Tuple[str, str]) -> Tuple[str, int, str, str, int, str]:
+    def gleis_sektor_sortkey(
+        self, gleis_sektor: tuple[str, str]
+    ) -> tuple[str, int, str, str, int, str]:
         """
         Hauptgleis und Sektorgleis in Sortierschlüssel umwandeln.
 
