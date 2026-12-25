@@ -413,6 +413,8 @@ class ZugDetails:
             Wird vom PluginClient aktualisiert.
         stamm_zids: Menge von `zid` aller Züge, in deren Flags dieser Zug vorkommt.
             Wird vom PluginClient aktualisiert.
+        rotzeit: Gesamtzeit, in der der Zug vor einem roten Signal gestanden ist.
+            Wird vom Auswertungsmodul aktualisiert.
     """
 
     # xml-tagname
@@ -435,6 +437,7 @@ class ZugDetails:
         self.fahrplan: list[FahrplanZeile] = []
         self.ziel_index: int | None = None
         self.stamm_zids: set[int] = set()
+        self.rotzeit = datetime.timedelta(seconds=0)
 
     def __eq__(self, value: object) -> bool:
         if isinstance(value, ZugDetails):

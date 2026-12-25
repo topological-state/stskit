@@ -448,8 +448,9 @@ class Auswertung:
             ziel = zug.fahrplan[-1]
             start = zug.fahrplan[-2]
         except IndexError:
-            pass
-        else:
+            return
+
+        if start.ab is not None and ziel.an is not None:
             ab = time_to_seconds(start.ab)
             an = time_to_seconds(ziel.an)
             strecke = an - ab
@@ -485,10 +486,11 @@ class Auswertung:
         gesamt = 0
         for fpz in zug.fahrplan:
             if fpz.hinweistext == "rothalt":
-                zeit = time_to_seconds(fpz.ab) - time_to_seconds(fpz.an)
-                if zeit < 0:
-                    zeit += 24 * 60 * 60
-                gesamt += zeit
+                if fpz.ab is not None and fpz.an is not None:
+                    zeit = time_to_seconds(fpz.ab) - time_to_seconds(fpz.an)
+                    if zeit < 0:
+                        zeit += 24 * 60 * 60
+                    gesamt += zeit
 
         zug.rotzeit = datetime.timedelta(seconds=gesamt)
         return gesamt
