@@ -10,7 +10,6 @@ import collections
 import logging
 import os
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Set, Tuple
 
 import networkx as nx
 
@@ -38,11 +37,11 @@ class ConfigurationError(Exception):
 
 class Anlage:
     def __init__(self):
-        self.anlageninfo: Optional[AnlagenInfo] = None
+        self.anlageninfo: AnlagenInfo = None
         self.simzeit_minuten: int = 0
-        self.config: Optional[Config] = None
-        self.default_config:Optional[Config] = None
-        self.aenderungen: Set[str] = set()
+        self.config: Config | None = None
+        self.default_config: Config | None = None
+        self.aenderungen: set[str] = set()
 
         self.signalgraph = SignalGraph()
         self.bahnsteiggraph = BahnsteigGraph()
@@ -58,7 +57,7 @@ class Anlage:
         self.gleisschema = Gleisschema()
         self.zugschema = Zugschema()
 
-    def update(self, client: GraphClient, config_path: os.PathLike) -> Set[str]:
+    def update(self, client: GraphClient, config_path: os.PathLike) -> set[str]:
         """
         Main update method of Anlage.
 
@@ -81,7 +80,6 @@ class Anlage:
                 logger.warning("Fehler beim Laden der Konfiguration, versuche Autokonfiguration.")
                 self.config = None
                 self.default_config = None
-                config_path = None
             else:
                 break
 
@@ -156,9 +154,10 @@ class Anlage:
 
         if aenderungen:
             if 'anlageninfo' in aenderungen:
-                logger.debug("_init_anlage: import_anlageninfo")
-                self.bahnhofgraph.import_anlageninfo(self.anlageninfo)
-                self.aenderungen.add('bahnhofgraph')
+                if self.anlageninfo:
+                    logger.debug("_init_anlage: import_anlageninfo")
+                    self.bahnhofgraph.import_anlageninfo(self.anlageninfo)
+                    self.aenderungen.add('bahnhofgraph')
             if 'bahnsteiggraph' in aenderungen:
                 if self.bahnsteiggraph:
                     logger.debug("_init_anlage: import_bahnsteiggraph")
@@ -396,6 +395,9 @@ class Anlage:
         self.aenderungen.add('zugschema')
 
     def save_config(self, path: os.PathLike):
+        if self.config is None:
+            self.config = Config()
+
         self.config["_aid"] = self.anlageninfo.aid
         self.config["_build"] = self.anlageninfo.build
         self.config["_name"] = self.anlageninfo.name

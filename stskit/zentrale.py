@@ -74,10 +74,10 @@ class DatenZentrale:
     def __init__(self, config_path: Optional[os.PathLike] = None):
         self.simzeit_minuten: int = 0
         self.config_path: os.PathLike = config_path
-        self.client: Optional[GraphClient] = None
-        self.anlage: Optional[Anlage] = None
-        self.betrieb: Optional[Betrieb] = None
-        self.auswertung: Optional[Auswertung] = None
+        self.client: GraphClient = None
+        self.anlage: Anlage = None
+        self.betrieb: Betrieb = None
+        self.auswertung: Auswertung = None
         self.plan_update = Observable(self)
         self.anlage_update = Observable(self)
         self._betrieb_update = Observable(self)
