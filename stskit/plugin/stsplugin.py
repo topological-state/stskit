@@ -33,6 +33,7 @@ Tip:
     kann die Stufe dieses Moduls individuell angepasst werden durch
     `logging.getLogger('stskit.interface.stsplugin').setLevel(logging.WARNING)`.
 """
+
 import sys
 
 from collections.abc import Iterable
@@ -41,28 +42,36 @@ import datetime
 import html.entities
 import logging
 import re
-from typing import Any, Callable
+from typing import Callable, cast
 import untangle
 import xml.sax
+from xml.sax.xmlreader import IncrementalParser
 
-from stskit.plugin.stsobj import AnlagenInfo, BahnsteigInfo, Knoten, ZugDetails, FahrplanZeile, Ereignis
+from stskit.plugin.stsobj import (
+    AnlagenInfo,
+    BahnsteigInfo,
+    Knoten,
+    ZugDetails,
+    FahrplanZeile,
+    Ereignis,
+)
 
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
 
 
-DEFAULT_HOST = 'localhost'
+DEFAULT_HOST = "localhost"
 DEFAULT_PORT = 3691
 
 
 def check_status(status: untangle.Element):
-    if int(status.status['code']) >= 400:
+    if int(status.status["code"]) >= 400:
         raise ValueError(f"error {status.status['code']}: {status.status.cdata}")
 
 
 def log_status_warning(request: str, response: untangle.Element):
-    if hasattr(response, 'status'):
+    if hasattr(response, "status"):
         logger.warning(f"{request}: {response.status}")
 
 
@@ -135,7 +144,9 @@ class PluginClient:
     def __init__(self, name: str, autor: str, version: str, text: str):
         self._stream: trio.abc.Stream | None = None
         self._antwort_channel_in: trio.MemorySendChannel[untangle.Element] | None = None
-        self._antwort_channel_out: trio.MemoryReceiveChannel[untangle.Element] | None = None
+        self._antwort_channel_out: (
+            trio.MemoryReceiveChannel[untangle.Element] | None
+        ) = None
         self._ereignis_channel_in: trio.MemorySendChannel[Ereignis] | None = None
         self._ereignis_channel_out: trio.MemoryReceiveChannel[Ereignis] | None = None
 
@@ -161,11 +172,15 @@ class PluginClient:
         self.zugliste: dict[int, ZugDetails] = {}
         self.zuggattungen: set[str] = set()
 
-        self.registrierte_ereignisse: dict[str, set[int]] = {art: set() for art in Ereignis.arten}
+        self.registrierte_ereignisse: dict[str, set[int]] = {
+            art: set() for art in Ereignis.arten
+        }
 
         self.client_datetime: datetime.datetime = datetime.datetime.now()
         self.server_datetime: datetime.datetime = datetime.datetime.now()
-        self.time_offset: datetime.timedelta = self.server_datetime - self.client_datetime
+        self.time_offset: datetime.timedelta = (
+            self.server_datetime - self.client_datetime
+        )
 
     @property
     def stream(self) -> trio.abc.Stream:
@@ -224,10 +239,11 @@ class PluginClient:
         self.connected = trio.Event()
         self.registered = trio.Event()
 
-    async def _send_request(self,
-                            tag: str,
-                            **kwargs: str | int,
-                            ) -> None:
+    async def _send_request(
+        self,
+        tag: str,
+        **kwargs: str | int,
+    ) -> None:
         """
         Anfrage senden.
 
@@ -257,9 +273,9 @@ class PluginClient:
         und läuft, bis die Verbindung unterbrochen wird.
         """
 
-        parser: Any = xml.sax.make_parser()
+        parser = cast(IncrementalParser, xml.sax.make_parser())
         handler = untangle.Handler()
-        parser.setContentHandler(handler)
+        parser.setContentHandler(handler)  # ty:ignore[invalid-argument-type]
         ro = re.compile(r"&[a-z]+;")
 
         def resolve_char_ref(match) -> str:
@@ -269,14 +285,18 @@ class PluginClient:
             except (KeyError, IndexError):
                 return "?"
 
-        self._antwort_channel_in, self._antwort_channel_out = trio.open_memory_channel(0)
-        self._ereignis_channel_in, self._ereignis_channel_out = trio.open_memory_channel(0)
+        self._antwort_channel_in, self._antwort_channel_out = trio.open_memory_channel(
+            0
+        )
+        self._ereignis_channel_in, self._ereignis_channel_out = (
+            trio.open_memory_channel(0)
+        )
         task_status.started()
 
         async with self.antwort_channel_in:
             async with self.ereignis_channel_in:
                 async for bs in self.stream:
-                    for s in bs.decode().split('\n'):
+                    for s in bs.decode().split("\n"):
                         logger.debug("empfang: " + s)
                         if not s:
                             continue
@@ -325,8 +345,14 @@ class PluginClient:
         status = await self.antwort_channel_out.receive()
         check_status(status)
 
-        await self._send_request("register", name=self.name, autor=self.autor, version=self.version,
-                                 protokoll='1', text=self.text)
+        await self._send_request(
+            "register",
+            name=self.name,
+            autor=self.autor,
+            version=self.version,
+            protokoll="1",
+            text=self.text,
+        )
         status = await self.antwort_channel_out.receive()
         check_status(status)
         self.registered.set()
@@ -364,7 +390,9 @@ class PluginClient:
                 try:
                     bahnsteig.nachbarn[name] = self.bahnsteigliste[name]
                 except KeyError:
-                    logger.warning(f"Nachbarbahnsteig {name} zu {bahnsteig.name} nicht in der Bahnsteigliste.")
+                    logger.warning(
+                        f"Nachbarbahnsteig {name} zu {bahnsteig.name} nicht in der Bahnsteigliste."
+                    )
 
     async def request_simzeit(self) -> datetime.datetime:
         """
@@ -388,12 +416,12 @@ class PluginClient:
         self.client_datetime = datetime.datetime.now()
         await self._send_request("simzeit", sender=0)
         simzeit = await self.antwort_channel_out.receive()
-        secs, msecs = divmod(int(simzeit.simzeit['zeit']), 1000)
+        secs, msecs = divmod(int(simzeit.simzeit["zeit"]), 1000)
         mins, secs = divmod(secs, 60)
         hrs, mins = divmod(mins, 60)
         t = datetime.time(hour=hrs, minute=mins, second=secs, microsecond=msecs * 1000)
         self.server_datetime = datetime.datetime.combine(self.client_datetime, t)
-        self.time_offset = (self.server_datetime - self.client_datetime)
+        self.time_offset = self.server_datetime - self.client_datetime
         return self.server_datetime
 
     def calc_simzeit(self) -> datetime.datetime:
@@ -472,27 +500,33 @@ class PluginClient:
 
         for connector in response.wege.connector:
             try:
-                key1 = int(connector['enr1'])
+                key1 = int(connector["enr1"])
             except (KeyError, TypeError):
                 try:
-                    key1 = str(connector['name1']).strip()
+                    key1 = str(connector["name1"]).strip()
                 except KeyError:
-                    logger.warning(f"Fehlerhafte Elementreferenz zu Knoten 1 von {connector}")
+                    logger.warning(
+                        f"Fehlerhafte Elementreferenz zu Knoten 1 von {connector}"
+                    )
                     continue
 
             try:
-                key2 = int(connector['enr2'])
+                key2 = int(connector["enr2"])
             except (KeyError, TypeError):
                 try:
-                    key2 = str(connector['name2']).strip()
+                    key2 = str(connector["name2"]).strip()
                 except KeyError:
-                    logger.warning(f"Fehlerhafte Elementreferenz zu Knoten 2 von {connector}")
+                    logger.warning(
+                        f"Fehlerhafte Elementreferenz zu Knoten 2 von {connector}"
+                    )
                     continue
 
             try:
                 knoten1 = self.wege[key1]
             except KeyError:
-                logger.info(f"Nicht auflösbare Elementreferenz zu Knoten 1 von {connector}")
+                logger.info(
+                    f"Nicht auflösbare Elementreferenz zu Knoten 1 von {connector}"
+                )
                 self.fehlende_wege_knoten.add(key1)
                 self.fehlende_wege_kanten.add((key1, key2))
                 knoten1 = None
@@ -500,7 +534,9 @@ class PluginClient:
             try:
                 knoten2 = self.wege[key2]
             except KeyError:
-                logger.info(f"Nicht auflösbare Elementreferenz zu Knoten 2 von {connector}")
+                logger.info(
+                    f"Nicht auflösbare Elementreferenz zu Knoten 2 von {connector}"
+                )
                 self.fehlende_wege_knoten.add(key2)
                 self.fehlende_wege_kanten.add((key1, key2))
                 knoten2 = None
@@ -509,8 +545,10 @@ class PluginClient:
                 self.wege_verbindungen.add((key1, key2))
 
             if knoten1 is not None and knoten2 is not None:
-                knoten1.nachbarn[knoten2.key] = knoten2
-                knoten2.nachbarn[knoten1.key] = knoten1
+                if knoten2.key is not None:
+                    knoten1.nachbarn[knoten2.key] = knoten2
+                if knoten1.key is not None:
+                    knoten2.nachbarn[knoten1.key] = knoten1
 
         logger.info(f"Wege: Fehlende Knoten {self.fehlende_wege_knoten}")
         logger.info(f"Wege: Fehlende Kanten {self.fehlende_wege_kanten}")
@@ -573,7 +611,8 @@ class PluginClient:
             log_status_warning("request_zugdetails", response)
             return False
         else:
-            self.zuggattungen.add(zug.gattung)
+            if zug.gattung:
+                self.zuggattungen.add(zug.gattung)
 
         return True
 
@@ -593,7 +632,9 @@ class PluginClient:
         """
         zids = set(zids).difference(self.registrierte_ereignisse[art])
         for zid in zids:
-            if zid in self.zugliste and (art == "einfahrt" or self.zugliste[zid].sichtbar):
+            if zid in self.zugliste and (
+                art == "einfahrt" or self.zugliste[zid].sichtbar
+            ):
                 await self._send_request("ereignis", art=art, zid=zid)
                 self.registrierte_ereignisse[art].add(zid)
 
@@ -610,7 +651,7 @@ class PluginClient:
         """
 
         if zid is not None:
-            zids = [zid]
+            zids: Iterable[int] = [zid] if isinstance(zid, int) else zid
         else:
             zids = self.zugliste.keys()
         for zid in sorted(map(int, zids)):
@@ -699,17 +740,23 @@ class PluginClient:
             zug.ziel_index = akt_ziel_index
             return True
 
-        for zeile_alt, zeile_neu in zip(reversed(zug.fahrplan), reversed(neuer_fahrplan)):
+        for zeile_alt, zeile_neu in zip(
+            reversed(zug.fahrplan), reversed(neuer_fahrplan)
+        ):
             if zeile_neu.plan == zeile_alt.plan:
                 zeile_alt.gleis = zeile_neu.gleis
             else:
-                logger.warning(f"ersetze fahrplan von {zug}, weil {zeile_alt.plan} ungleich {zeile_neu.plan}")
+                logger.warning(
+                    f"ersetze fahrplan von {zug}, weil {zeile_alt.plan} ungleich {zeile_neu.plan}"
+                )
                 zug.fahrplan = neuer_fahrplan
                 zug.ziel_index = akt_ziel_index
                 break
         else:
             if akt_ziel_index is not None:
-                zug.ziel_index = akt_ziel_index + len(zug.fahrplan) - len(neuer_fahrplan)
+                zug.ziel_index = (
+                    akt_ziel_index + len(zug.fahrplan) - len(neuer_fahrplan)
+                )
             else:
                 zug.ziel_index = None
 
@@ -745,7 +792,7 @@ class PluginClient:
         try:
             for zug in response.zugliste.zug:
                 try:
-                    zid = int(zug['zid'])
+                    zid = int(zug["zid"])
                     if zid in self.zugliste:
                         self.zugliste[zid].update(zug)
                     else:
@@ -764,9 +811,9 @@ class PluginClient:
             except IndexError:
                 pass
             else:
-                if 'E' in letztes_ziel.flags:
+                if "E" in letztes_ziel.flags:
                     attr = dict(zug.__dict__)
-                    attr['art'] = "ersatz"
+                    attr["art"] = "ersatz"
                     ereignis = Ereignis().update(attr)
                     ereignis.zeit = zeit
                     ereignis.sichtbar = False
@@ -818,7 +865,7 @@ class PluginClient:
             zid: Einzelne Zug-ID, Iterable von Zug-IDs, oder None (alle in der Liste).
         """
         if zid is not None:
-            zids = [int(zid)]
+            zids: list[int] = [zid] if isinstance(zid, int) else list(zid)
         else:
             zids = list(self.zugliste.keys())
 
@@ -898,10 +945,18 @@ class PluginClient:
         for knoten in self.wege.values():
             knoten.zuege.clear()
 
-        einfahrten = {knoten.name: knoten for knoten in self.wege_nach_typ[6]}
-        ausfahrten = {knoten.name: knoten for knoten in self.wege_nach_typ[7]}
-        bahnsteige = {knoten.name: knoten for knoten in self.wege_nach_typ[5]}
-        haltepunkte = {knoten.name: knoten for knoten in self.wege_nach_typ[12]}
+        einfahrten = {
+            knoten.name: knoten for knoten in self.wege_nach_typ[Knoten.Typ.EINFAHRT]
+        }
+        ausfahrten = {
+            knoten.name: knoten for knoten in self.wege_nach_typ[Knoten.Typ.AUSFAHRT]
+        }
+        bahnsteige = {
+            knoten.name: knoten for knoten in self.wege_nach_typ[Knoten.Typ.BAHNSTEIG]
+        }
+        haltepunkte = {
+            knoten.name: knoten for knoten in self.wege_nach_typ[Knoten.Typ.HALTEPUNKT]
+        }
         haltepunkte.update(bahnsteige)
 
         for zid in self.zugliste.keys():
@@ -943,6 +998,7 @@ def zugsortierschluessel(gleis: str, attr: str, default: datetime.time) -> Calla
             return getattr(zugdetails.find_fahrplanzeile(gleis), attr)
         except AttributeError:
             return default
+
     return caller
 
 
@@ -966,6 +1022,7 @@ def einfahrt_sortierschluessel(attr: str, default: datetime.time) -> Callable:
             return getattr(zugdetails.fahrplan[0], attr)
         except (AttributeError, IndexError):
             return default
+
     return caller
 
 
@@ -1003,6 +1060,7 @@ class TaskDone(Exception):
     der ansonsten unbestimmt auf andere Tasks warten würde.
     Die Exception muss ausserhalb des Kontexts abgefangen werden.
     """
+
     pass
 
 
@@ -1018,7 +1076,9 @@ async def test(*args, **kwargs) -> PluginClient:
     Returns:
         `PluginClient`-Instanz
     """
-    client = PluginClient(name='test', autor='tester', version='0.0', text='testing the plugin client')
+    client = PluginClient(
+        name="test", autor="tester", version="0.0", text="testing the plugin client"
+    )
     await client.connect()
 
     try:
@@ -1049,14 +1109,20 @@ async def test(*args, **kwargs) -> PluginClient:
         print("  nachbarn: ", ", ".join(sorted(bi.nachbarn_namen)))
 
     print("\neinfahrten\n")
-    for knoten in client.wege_nach_typ[6]:
+    for knoten in client.wege_nach_typ[Knoten.Typ.EINFAHRT]:
         print(knoten)
-        print("  nachbarn: ", ", ".join(sorted((n.key for n in knoten.nachbarn.values()))))
+        print(
+            "  nachbarn: ",
+            ", ".join(sorted(str(n.key) for n in knoten.nachbarn.values())),
+        )
 
     print("\nausfahrten\n")
-    for knoten in client.wege_nach_typ[7]:
+    for knoten in client.wege_nach_typ[Knoten.Typ.AUSFAHRT]:
         print(knoten)
-        print("  nachbarn: ", ", ".join(sorted((n.key for n in knoten.nachbarn.values()))))
+        print(
+            "  nachbarn: ",
+            ", ".join(sorted(str(n.key) for n in knoten.nachbarn.values())),
+        )
 
     print("\nzüge\n")
     for zid, zug in client.zugliste.items():
@@ -1065,5 +1131,5 @@ async def test(*args, **kwargs) -> PluginClient:
     return client
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     trio.run(test)
