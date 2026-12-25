@@ -6,7 +6,7 @@ from jsonschema import validate, ValidationError
 import logging
 from pathlib import Path
 import sys
-from typing import Any
+from typing import Any, cast
 
 from stskit.model.bahnhofgraph import BahnhofGraph, BahnhofElement
 from stskit.utils.export import json_object_hook
@@ -150,18 +150,22 @@ class Config(UserDict):
         """
         if isinstance(data, dict):
             # Sort dictionary by keys
-            sorted_dict = {}
-            for key in sorted(data.keys()):
-                sorted_dict[key] = self.sort_config(data[key])
-            return sorted_dict
+            typed_data = cast(dict[str, Any], data)
+            sorted_dict: dict[str, Any] = {}
+            for key in sorted(typed_data.keys()):
+                sorted_dict[key] = self.sort_config(typed_data[key])
+            return cast(T, sorted_dict)
         elif isinstance(data, list):
             # Check if all items in the list are dictionaries with a 'name' key
             if data and isinstance(data[0], dict) and 'name' in data[0]:
                 # Sort list of dictionaries by name
-                return sorted([self.sort_config(item) for item in data], key=lambda x: x.get('name', ''))
+                sorted_list = sorted([self.sort_config(item) for item in data],
+                                     key=lambda x: x.get('name', ''))
+                return cast(T, sorted_list)
             else:
                 # For other lists, sort recursively but don't sort by name
-                return [self.sort_config(item) for item in data]
+                sorted_list = [self.sort_config(item) for item in data]
+                return cast(T, sorted_list)
         else:
             # For simple values (string, int, bool, None), return as is
             return data
