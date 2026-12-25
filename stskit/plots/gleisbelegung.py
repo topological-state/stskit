@@ -129,19 +129,21 @@ class Slot:
 
         return gleis, fid[0], fid[1]
 
-    def __eq__(self, other: Slot) -> bool:
+    def __eq__(self, value: object, /) -> bool:
         """
         Gleichheit von Slots
 
         Die Gleichheit von Slots wird anhand ihrer `key`-Properties bestimmt.
 
         Args:
-            other: zu vergleichendes `Slot`-Objekt
+            value: zu vergleichendes `Slot`-Objekt
 
         Returns:
             True, wenn beide Objekte denselben Slot bezeichnen.
         """
-        return self.key == other.key
+        if isinstance(value, Slot):
+            return self.key == value.key
+        return False
 
     def __lt__(self, other: Slot) -> bool:
         """
@@ -268,8 +270,10 @@ class SlotWarnung:
 
         return frozenset((s.key for s in self.slots))
 
-    def __eq__(self, other: SlotWarnung) -> bool:
-        return self.key == other.key
+    def __eq__(self, value: object) -> bool:
+        if isinstance(value, SlotWarnung):
+            return self.key == value.key
+        return False
 
     def __lt__(self, other) -> bool:
         return self.key < other.key
@@ -861,7 +865,7 @@ class GleisbelegungPlot:
         if self.nachlaufzeit > 0:
             self._axes.axhline(y=zeit, color=mpl.rcParams['axes.edgecolor'], linewidth=mpl.rcParams['axes.linewidth'])
 
-        self._axes.figure.tight_layout()
+        self._axes.figure.tight_layout()  # ty:ignore[possibly-missing-attribute]
         self._axes.figure.canvas.draw()
 
     def _plot_sperrungen(self, 
@@ -895,9 +899,9 @@ class GleisbelegungPlot:
             self._axes.add_patch(r)
 
     def _plot_verspaetungen(self, 
-                            slots: Sequence[Slot], 
-                            x_pos: Sequence[float], 
-                            colors: Sequence[str],
+                            slots: Iterable[Slot],
+                            x_pos: Iterable[float],
+                            colors: Iterable[str],
                             ) -> None:
         for x, c, slot in zip(x_pos, colors, slots):
             if slot.verbunden:
@@ -913,11 +917,11 @@ class GleisbelegungPlot:
             self._axes.plot(pos_x, pos_y, color=c, ls=ls, lw=2, marker=None, alpha=0.5)
 
     def _plot_abhaengigkeiten(self,
-                              slots: Sequence[Slot],
-                              x_pos: Sequence[float],
-                              x_labels: Sequence[str],
-                              x_labels_pos: Sequence[float],
-                              colors: Sequence[str],
+                              slots: Iterable[Slot],
+                              x_pos: Iterable[float],
+                              x_labels: Iterable[str],
+                              x_labels_pos: Iterable[float],
+                              colors: Iterable[str],
                               ) -> None:
         pass
 
@@ -937,8 +941,12 @@ class GleisbelegungPlot:
             except ValueError:
                 continue
             h = warnung.dauer
-            r = mpl.patches.Rectangle(xy, w, h, fill=False, linestyle=warnung.linestyle, linewidth=warnung.linewidth,
-                                      edgecolor=warnung.randfarbe, picker=True)
+            r = Rectangle(xy, w, h,
+                          fill=False,
+                          linestyle=warnung.linestyle,
+                          linewidth=warnung.linewidth,
+                          edgecolor=warnung.randfarbe,
+                          picker=True,)
             self._axes.add_patch(r)
 
     def on_resize(self, event: Event, ) -> None:
@@ -1001,7 +1009,7 @@ class GleisbelegungPlot:
 
         if isinstance(event.artist, Rectangle):
             try:
-                slot = event.artist.slot
+                slot = event.artist.slot  # ty:ignore[unresolved-attribute]
             except AttributeError:
                 pass
             else:
@@ -1011,7 +1019,7 @@ class GleisbelegungPlot:
                     auswahl.append(slot)
         elif isinstance(event.artist, FancyArrowPatch):
             try:
-                auswahl = [event.artist.ziel_slot, event.artist.ref_slot]
+                auswahl = [event.artist.ziel_slot, event.artist.ref_slot]  # ty:ignore[unresolved-attribute]
             except AttributeError:
                 pass
 
