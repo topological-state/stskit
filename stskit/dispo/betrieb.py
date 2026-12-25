@@ -12,15 +12,16 @@ Dank der zentralen Schnittstelle werden:
 - ...
 """
 
+from __future__ import annotations
 import copy
 import logging
 import math
 import os
 from pathlib import Path
-from typing import Any, Optional, Set, Tuple, Union
+from typing import NamedTuple
 
 from stskit.dispo.anlage import Anlage
-from stskit.model.journal import JournalEntry, JournalIDType, JournalEntryGroup, Journal
+from stskit.model.journal import JournalEntry, JournalEntryGroup, Journal
 from stskit.model.bahnhofgraph import BahnhofElement
 from stskit.model.ereignisgraph import EreignisGraph, EreignisGraphNode, EreignisGraphEdge, EreignisLabelType
 from stskit.model.zielgraph import ZielGraph, ZielGraphEdge, ZielGraphNode, ZielLabelType
@@ -30,6 +31,26 @@ from stskit.utils.observer import Observable
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
+
+
+class JournalIDType(NamedTuple):
+    """
+    Identifikation von Journaleinträgen
+
+    Ein Journal wird durch Typ, Zug, Bst identifiziert.
+
+    Attributes:
+        typ: Betriebshalt, Ankunft, Abfahrt, Kreuzung
+        zid: Zug-ID
+        bst: Bahnhof oder Anschlussstelle
+    """
+
+    typ: str
+    zid: int
+    bst: BahnhofElement
+
+    def __str__(self):
+        return f"{self.typ}, {self.zid}, {self.bst}"
 
 
 class Betrieb:
@@ -71,8 +92,8 @@ class Betrieb:
         self.ereignisgraph.sim_ereignis_uebernehmen(ereignis)
 
     def abfahrt_abwarten(self,
-                         wartende_abfahrt: Union[EreignisLabelType, EreignisGraphNode, ZielLabelType, ZielGraphNode],
-                         abzuwartende_abfahrt: Union[EreignisLabelType, EreignisGraphNode, ZielLabelType, ZielGraphNode],
+                         wartende_abfahrt: EreignisLabelType | EreignisGraphNode | ZielLabelType | ZielGraphNode,
+                         abzuwartende_abfahrt: EreignisLabelType | EreignisGraphNode | ZielLabelType | ZielGraphNode,
                          wartezeit: int = 1,
                          journal: JournalEntryGroup | None = None,
                          dry_run: bool = False) -> JournalEntryGroup:
@@ -120,8 +141,8 @@ class Betrieb:
         return journal
 
     def ankunft_abwarten(self,
-                         wartende_abfahrt: Union[EreignisLabelType, EreignisGraphNode, ZielLabelType, ZielGraphNode],
-                         abzuwartende_ankunft: Union[EreignisLabelType, EreignisGraphNode, ZielLabelType, ZielGraphNode],
+                         wartende_abfahrt: EreignisLabelType | EreignisGraphNode | ZielLabelType | ZielGraphNode,
+                         abzuwartende_ankunft: EreignisLabelType | EreignisGraphNode | ZielLabelType | ZielGraphNode,
                          wartezeit: int = 0,
                          journal: JournalEntryGroup | None = None,
                          dry_run: bool = False) -> JournalEntryGroup:
@@ -206,7 +227,7 @@ class Betrieb:
         return jid
 
     def kreuzung_abwarten(self,
-                          *knoten: Union[EreignisLabelType, EreignisGraphNode, ZielLabelType, ZielGraphNode],
+                          *knoten: EreignisLabelType | EreignisGraphNode | ZielLabelType | ZielGraphNode,
                           wartezeit: int = 0,
                           journal: JournalEntryGroup | None = None,
                           dry_run: bool = False) -> JournalEntryGroup:
@@ -425,7 +446,7 @@ class Betrieb:
             self.journal.delete_entry(jid)
 
     def vorzeitige_abfahrt(self,
-                           target: Union[EreignisLabelType, EreignisGraphNode, ZielLabelType, ZielGraphNode],
+                           target: EreignisLabelType | EreignisGraphNode | ZielLabelType | ZielGraphNode,
                            ) -> None:
         """
         Vorzeitige Abfahrt
@@ -463,7 +484,7 @@ class Betrieb:
 
     def wartezeit_aendern(self,
                           target: EreignisLabelType | EreignisGraphNode | ZielLabelType | ZielGraphNode,
-                          kante: Tuple[EreignisLabelType, EreignisLabelType] | None,
+                          kante: tuple[EreignisLabelType, EreignisLabelType] | None,
                           wartezeit: float,
                           relativ: bool = False):
         """
@@ -511,7 +532,7 @@ class Betrieb:
     def _wartezeit_aendern(self,
                            journal: JournalEntryGroup,
                            target: EreignisLabelType,
-                           kante: Tuple[EreignisLabelType, EreignisLabelType],
+                           kante: tuple[EreignisLabelType, EreignisLabelType],
                            wartezeit: float,
                            relativ: bool = False):
         """

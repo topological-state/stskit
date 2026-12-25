@@ -7,14 +7,14 @@ um den Betriebszustand wiederherzustellen.
 from __future__ import annotations
 from collections import defaultdict
 from collections.abc import Hashable, Mapping
-from typing import NamedTuple
+from typing import Any, cast
 
 import networkx as nx
 
-from stskit.model.bahnhofgraph import BahnhofElement
+D = dict[str, Any]
 
 
-class JournalEntry[G, N, D]:
+class JournalEntry[G, N]:
     """
     Journal von Änderungen an einem Graphen.
 
@@ -35,8 +35,16 @@ class JournalEntry[G, N, D]:
     Die Einträge Einfügen und Löschen wirken auf den gesamten Knoten bzw. Kante inklusive aller Attribute.
     Änderungen wirken auf einzelne Attribute. Die Änderungen werden gesammelt.
     
-    Der generische Typ G ist die Graphklasse, N der Knotenlabeltyp und D der Knotendatentyp,
+    Der generische Typ G ist die Graphklasse und N der Knotenlabeltyp,
     die in dem Eintrag verwendet werden können.
+    Anstelle von einem echten nx.Graph kann für G auch ein Label angegeben werden,
+    das zur Abspielzeit auf einen nx.Graph abgebildet wird.
+
+    Attributes:
+        target_graph: Zielgraph, auf den das Journal abgespielt wird.
+            Dies muss nicht zwingend ein Graph sein,
+            wenn die Zuordnung zu einem Graphen zur Abspielzeit über ein Mapping erfolgt.
+        target_node: Label des Zielknotens, auf den dieser Journaleintrag abgespielt wird.
     """
 
     def __init__(self,
@@ -51,7 +59,7 @@ class JournalEntry[G, N, D]:
         self.added_edges: dict[tuple[N, N], D] = {}
         self.changed_edges: dict[tuple[N, N], D] = {}
 
-    def nodes(self) -> set[tuple[G, N]]:
+    def nodes(self) -> set[tuple[G | None, N]]:
         """
         Betroffene Knoten auflisten
         """
@@ -67,6 +75,7 @@ class JournalEntry[G, N, D]:
         _nodes.update((e[0] for e in self.changed_edges))
         _nodes.update((e[1] for e in self.changed_edges))
         _nodes.discard(None)
+        _nodes = cast(set[N], _nodes)
         _nodes = set(((self.target_graph, node) for node in _nodes))
 
         return _nodes
@@ -131,7 +140,7 @@ class JournalEntry[G, N, D]:
 
         self.removed_edges.add((u, v))
 
-    def add_node(self, n: N, **data):
+    def add_node(self, n: N, **data: Any):
         """
         Knoten hinzufügen
 
@@ -141,7 +150,7 @@ class JournalEntry[G, N, D]:
 
         self.added_nodes[n] = data
 
-    def add_edge(self, u: N, v: N, **data):
+    def add_edge(self, u: N, v: N, **data: Any):
         """
         Kante hinzufügen
 
@@ -151,7 +160,7 @@ class JournalEntry[G, N, D]:
 
         self.added_edges[(u, v)] = data
 
-    def change_node(self, n: N, **data):
+    def change_node(self, n: N, **data: Any):
         """
         Knoten ändern
 
@@ -166,7 +175,7 @@ class JournalEntry[G, N, D]:
         else:
             self.changed_nodes[n] = data
 
-    def change_edge(self, u: N, v: N, **data):
+    def change_edge(self, u: N, v: N, **data: Any):
         """
         Kantenanttribute ändern
 
@@ -201,9 +210,19 @@ class JournalEntry[G, N, D]:
         for node, data in other.changed_nodes.items():
             self.change_node(node, **data)
 
-    def replay(self, graph: nx.Graph | None = None, graph_map: Mapping[G, nx.Graph] | None = None) -> dict[str, set[N]]:
+    def replay(self,
+               graph: nx.Graph | G | None = None,
+               graph_map: Mapping[G, nx.Graph] | None = None,
+               ) -> dict[str, set[N]]:
         """
         Journal abspielen
+
+        Der Zielgraph wird wie folgt bestimmt:
+
+        1. graph, wenn graph ein nx.Graph ist.
+        2. self.target_graph, wenn ein nx.Graph ist.
+        3. graph_map[graph], wenn graph_map angegeben ist und graph darauf verweist.
+        4. graph_map[target_graph], wenn graph_map angegeben ist und target_graph darauf verweist.
 
         Die Abspielreihenfolge ist:
 
@@ -222,6 +241,10 @@ class JournalEntry[G, N, D]:
            Die Kante muss existieren, ansonsten bleibt die Änderung wirkungslos.
            Im Änderungseintrag erfasste Attribute werden überschrieben, die übrigen bleiben bestehen.
 
+        Args:
+            graph: Zielgraph, auf den das Journal abgespielt wird.
+            graph_map: Mapping von Graphlabels auf nx.Graph-Objekte.
+
         Returns:
             Dictionary mit Fehlermeldungen.
             Mögliche Keys: 'remove_edge', 'add_edge', 'change_edge', 'remove_node', 'add_node', 'change_node'.
@@ -235,45 +258,53 @@ class JournalEntry[G, N, D]:
             else:
                 fails[operation] = {item}
 
-        if graph is None:
-            graph = self.target_graph
-        if not isinstance(graph, nx.Graph):
-            graph = graph_map.get(graph)
-        if graph is None:
+        if isinstance(graph, nx.Graph):
+            _graph = graph
+        elif isinstance(self.target_graph, nx.Graph):
+            _graph = self.target_graph
+        elif graph_map is not None:
+            _graph_key = cast(G, graph)
+            _graph_target_key = cast(G, self.target_graph)
+            _graph = graph_map.get(_graph_key) or graph_map.get(_graph_target_key)
+        else:
+            _graph = None
+            
+        if _graph is None:
             _failed('unresolved_target', self.target_graph)
+            return fails
 
         for edge in self.removed_edges:
             try:
-                graph.remove_edge(*edge)
+                _graph.remove_edge(*edge)
             except (AttributeError, nx.NetworkXError):
                 _failed('remove_edge', edge)
 
         for label in self.removed_nodes:
             try:
-                graph.remove_node(label)
+                _graph.remove_node(label)
             except (AttributeError, nx.NetworkXError):
                 _failed('remove_node', label)
 
         for label, data in self.added_nodes.items():
             try:
-                if graph.has_node(label):
-                    graph.nodes[label].clear()
-                graph.add_node(label, **data)
+                if _graph.has_node(label):
+                    _graph.nodes[label].clear()
+                _graph.add_node(label, **data)
             except (AttributeError, nx.NetworkXError):
                 _failed('add_node', label)
 
         for edge, data in self.added_edges.items():
             try:
-                if graph.has_edge(*edge):
-                    graph.edges[edge].clear()
-                graph.add_edge(*edge, **data)
+                if _graph.has_edge(*edge):
+                    _graph.edges[edge].clear()
+                _graph.add_edge(*edge, **data)
             except (AttributeError, nx.NetworkXError):
                 _failed('add_edge', edge)
 
         for label, data in self.changed_nodes.items():
             try:
-                if graph.has_node(label):
-                    graph.add_node(label, **data)
+                if _graph.has_node(label):
+                    _graph.add_node(label, **data)
                 else:
                     _failed('change_node', label)
             except (AttributeError, nx.NetworkXError):
@@ -281,8 +312,8 @@ class JournalEntry[G, N, D]:
 
         for edge, data in self.changed_edges.items():
             try:
-                if graph.has_edge(*edge):
-                    graph.add_edge(*edge, **data)
+                if _graph.has_edge(*edge):
+                    _graph.add_edge(*edge, **data)
                 else:
                     _failed('change_edge', edge)
             except (AttributeError, nx.NetworkXError):
@@ -345,23 +376,6 @@ class JournalEntryGroup:
                 summary[n].update(entry_summary[n])
 
         return summary
-
-
-class JournalIDType(NamedTuple):
-    """
-    Identifikation des Journals
-
-    Ein Journal wird durch Typ, Zug, Bst identifiziert.
-    """
-
-    # todo : diese klasse passt nicht in dieses modul
-
-    typ: str  # Betriebshalt, Ankunft, Abfahrt, Kreuzung
-    zid: int
-    bst: BahnhofElement  # Bahnhof oder Anschlussstelle
-
-    def __str__(self):
-        return f"{self.typ}, {self.zid}, {self.bst}"
 
 
 class Journal:
