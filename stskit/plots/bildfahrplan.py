@@ -1,21 +1,21 @@
-import math
+from matplotlib import ticker
+from matplotlib.patches import Rectangle
+from collections.abc import Iterable
 import logging
-from typing import Any, Dict, List, Optional, Sequence, Tuple, Union
+from typing import Any
 
 import matplotlib as mpl
 import numpy as np
 import numpy.typing as npt
+from matplotlib.backends.backend_template import FigureCanvas
 from matplotlib.lines import Line2D
-from matplotlib.image import AxesImage
 from matplotlib.text import Text
 import networkx as nx
 
 from stskit.model.bahnhofgraph import BahnhofElement
 from stskit.model.ereignisgraph import EreignisGraph, EreignisGraphNode, EreignisGraphEdge, EreignisLabelType
 from stskit.model.journal import Journal, JournalEntry
-from stskit.model.zuggraph import ZugGraphNode
 from stskit.model.zugschema import Zugbeschriftung
-from stskit.plugin.stsobj import format_verspaetung, format_minutes
 from stskit.plots.plotbasics import hour_minutes_formatter
 from stskit.utils.observer import Observable
 from stskit.zentrale import DatenZentrale
@@ -26,15 +26,15 @@ logger.addHandler(logging.NullHandler())
 
 
 class BildfahrplanPlot:
-    def __init__(self, zentrale: DatenZentrale, canvas: mpl.backend_bases.FigureCanvasBase):
+    def __init__(self, zentrale: DatenZentrale, canvas: FigureCanvas):
         self.zentrale = zentrale
         self.anlage = zentrale.anlage
 
         self.strecken_axis = "top"
         self.strecken_name: str = ""
-        self.strecke_von: Optional[BahnhofElement] = None
-        self.strecke_via: Optional[BahnhofElement] = None
-        self.strecke_nach: Optional[BahnhofElement] = None
+        self.strecke_von: BahnhofElement | None = None
+        self.strecke_via: BahnhofElement | None = None
+        self.strecke_nach: BahnhofElement | None = None
         self.zugbeschriftung = Zugbeschriftung(self.anlage)
 
         self.markierungs_farben = {
@@ -48,19 +48,19 @@ class BildfahrplanPlot:
         self.streckengraph = nx.MultiDiGraph()
 
         # bahnhofname -> distanz [minuten]
-        self.strecke: List[BahnhofElement] = []
+        self.strecke: list[BahnhofElement] = []
         self.distanz: npt.NDArray[np.float64] = np.array([])
-        self.linienstil: List[str] = []
+        self.linienstil: list[str] = []
 
         self.zeit = 0
         self.vorlaufzeit = 55
         self.nachlaufzeit = 5
 
         self.auswahl_geaendert = Observable(self)
-        self.auswahl_text: List[str] = []
-        self.auswahl_kanten: List[Tuple[EreignisLabelType, ...]] = []
-        self.auswahl_knoten: List[EreignisLabelType] = []
-        self.auswahl_bahnhoefe: List[BahnhofElement] = []
+        self.auswahl_text: list[str] = []
+        self.auswahl_kanten: list[tuple[EreignisLabelType, ...]] = []
+        self.auswahl_knoten: list[EreignisLabelType] = []
+        self.auswahl_bahnhoefe: list[BahnhofElement] = []
         self._auswahl_journal: Journal = Journal()
 
         self._canvas = canvas
@@ -94,16 +94,18 @@ class BildfahrplanPlot:
                 _laengste_strecke = ""
             return _laengste_strecke
 
+        strecke = []
         try:
-            self.strecken_name = self.anlage.strecken.hauptstrecke
-            strecke = self.anlage.strecken.strecken[self.anlage.strecken.hauptstrecke]
+            strecken_name = self.anlage.strecken.hauptstrecke
+            if strecken_name:
+                strecke = self.anlage.strecken.strecken[strecken_name]
+                self.strecken_name = strecken_name
         except KeyError:
             self.strecken_name = laengste_strecke()
             try:
                 strecke = self.anlage.strecken.strecken[self.strecken_name]
             except KeyError:
                 self.strecken_name = ""
-                strecke = []
 
         try:
             self.strecke_von = strecke[0]
@@ -153,11 +155,11 @@ class BildfahrplanPlot:
                 strecke = self.anlage.liniengraph.strecke(von_gleis, nach_gleis)
 
         else:
-            strecke = []
+            strecke: list[BahnhofElement] = []
 
-        self.strecke = strecke
-        if strecke:
-            sd = self.anlage.liniengraph.strecken_zeitachse(strecke, metrik='fahrzeit_schnitt')
+        self.strecke = [be for be in strecke]
+        if self.strecke:
+            sd = self.anlage.liniengraph.strecken_zeitachse(self.strecke, metrik='fahrzeit_schnitt')
             self.distanz = np.array(sd)
 
             for ia, a in enumerate(zip(self.strecke, self.distanz)):
@@ -227,18 +229,17 @@ class BildfahrplanPlot:
         ':' (gepunktet) Abhängigkeit
         """
 
-        def _bst_von_gleis(gl: Union[str, BahnhofElement]) -> Optional[BahnhofElement]:
-            bst = None
-            try:
-                if isinstance(gl, BahnhofElement):
-                    bst = gl
-                else:
-                    bst = self.anlage.bahnhofgraph.find_name(gl)
-                if bst.typ not in {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}:
-                    bst = self.anlage.bahnhofgraph.find_superior(bst, {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST})
+        def _bst_von_gleis(gl: str | BahnhofElement) -> BahnhofElement | None:
+            if isinstance(gl, BahnhofElement):
+                bst = gl
+            else:
+                bst = self.anlage.bahnhofgraph.find_name(gl)
+                
+            if bst is not None and bst.typ not in {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}:
+                bst = self.anlage.bahnhofgraph.find_superior(bst, {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST})
                 return bst
-            except (AttributeError, IndexError, KeyError) as e:
-                logger.error(f"Error in bst_von_gleis: {gl} -> {bst}", exc_info=e)
+            else:
+                logger.error(f"Error in bst_von_gleis: {gl} -> {bst}")
                 return None
 
         def _add_node(ereignis_label: EreignisLabelType,
@@ -322,7 +323,7 @@ class BildfahrplanPlot:
 
         self.update_selection()
 
-    def line_args(self, start: EreignisGraphNode, ziel: EreignisGraphNode, data: EreignisGraphEdge) -> Dict[str, Any]:
+    def line_args(self, start: EreignisGraphNode, ziel: EreignisGraphNode, data: EreignisGraphEdge) -> dict[str, Any]:
         args = {'color': data.farbe,
                 'linewidth': data.linewidth,
                 'linestyle': data.linestyle}
@@ -341,7 +342,7 @@ class BildfahrplanPlot:
 
         return args
 
-    def marker_args(self, start: EreignisGraphNode) -> Dict[str, Any]:
+    def marker_args(self, start: EreignisGraphNode) -> dict[str, Any]:
         args = {'c': start.farbe,
                 'marker': start.marker,
                 }
@@ -373,8 +374,8 @@ class BildfahrplanPlot:
             self._axes.set_xticks(x_labels_pos, x_labels, rotation=45, horizontalalignment='right')
             self._axes.tick_params(top=False, bottom=True, labeltop=False, labelbottom=True)
         self._axes.yaxis.set_major_formatter(hour_minutes_formatter)
-        self._axes.yaxis.set_minor_locator(mpl.ticker.MultipleLocator(1))
-        self._axes.yaxis.set_major_locator(mpl.ticker.MultipleLocator(5))
+        self._axes.yaxis.set_minor_locator(ticker.MultipleLocator(1))
+        self._axes.yaxis.set_major_locator(ticker.MultipleLocator(5))
         self._axes.yaxis.grid(True, which='major')
 
         ylim = (self.zeit - self.nachlaufzeit, self.zeit + self.vorlaufzeit)
@@ -417,8 +418,8 @@ class BildfahrplanPlot:
                                                     picker=True,
                                                     pickradius=5,
                                                     **self.line_args(u_data, v_data, data))
-                        mpl_lines[0].strecken_edge = (s_u, s_v, s_key)
-                        mpl_lines[0].ereignis_edge = (u, v)
+                        mpl_lines[0].strecken_edge = (s_u, s_v, s_key)  # ty:ignore[invalid-assignment]
+                        mpl_lines[0].ereignis_edge = (u, v)  # ty:ignore[invalid-assignment]
 
                         if not data.titel:
                             continue
@@ -431,11 +432,11 @@ class BildfahrplanPlot:
                         if ylim[0] < cy < ylim[1]:
                             if abs(pix[1][0] - pix[0][0]) > 30:
                                 try:
-                                    ang = math.degrees(math.atan(dy / dx))
+                                    ang = np.degrees(np.atan(dy / dx))
                                 except ZeroDivisionError:
                                     pass
                                 else:
-                                    self._axes.text(cx, cy, data.titel, rotation=ang, **label_args)
+                                    self._axes.text(cx, cy, data.titel, rotation=ang, **label_args)  # ty:ignore[invalid-argument-type]
             except AttributeError as e:
                 logger.debug("Fehlendes Attribut im Bildgraph beim Kantenzeichnen", exc_info=e)
                 logger.debug(u)
@@ -458,13 +459,13 @@ class BildfahrplanPlot:
         for item in (self._axes.get_xticklabels() + self._axes.get_yticklabels()):
             item.set_fontsize('small')
 
-        self._axes.figure.tight_layout()
+        self._axes.figure.tight_layout()  # ty:ignore[possibly-missing-attribute]
         self._axes.figure.canvas.draw()
 
     def _stationen_markieren(self,
-                             x_labels: Sequence[str],
-                             x_labels_pos: Sequence[Union[int, float]],
-                             x_labels_stil: Optional[Sequence[str]]):
+                             x_labels: Iterable[str],
+                             x_labels_pos: Iterable[int | float],
+                             x_labels_stil: Iterable[str]):
         """
         Stationen mit vertikalen Linien markieren
 
@@ -516,7 +517,7 @@ class BildfahrplanPlot:
 
             color = self.markierungs_farben.get(art)
             if color:
-                r = mpl.patches.Rectangle(xy, w, h, color=color, alpha=0.1, linewidth=None)
+                r = Rectangle(xy, w, h, color=color, alpha=0.1, linewidth=None)
                 self._axes.add_patch(r)
 
     def on_resize(self, event):
@@ -591,10 +592,10 @@ class BildfahrplanPlot:
             self.auswahl_text = [self.format_zuginfo(*tr) for tr in self.auswahl_kanten]
 
     def select_trasse(self,
-                      strecken_edge: Tuple[BahnhofElement, BahnhofElement, int],
-                      ereignis_edge: Tuple[EreignisLabelType, EreignisLabelType],
-                      x: Optional[float],
-                      t: Optional[float]):
+                      strecken_edge: tuple[BahnhofElement, BahnhofElement, int],
+                      ereignis_edge: tuple[EreignisLabelType, EreignisLabelType],
+                      x: float | None,
+                      t: float | None):
         """
         Zugtrasse selektieren
 
