@@ -252,7 +252,7 @@ class LinienGraph(nx.Graph):
     def strecken_zeitachse(self,
                            strecke: Sequence[BahnhofElement],
                            metrik: str = 'fahrzeit_min',
-                           ) -> Sequence[int | float]:
+                           ) -> list[int | float]:
         """
         Distanzen entlang einer Strecke berechnen
 
@@ -325,7 +325,7 @@ class LinienGraph(nx.Graph):
             else:
                 logger.warning(f"Streckenmarkierung zwischen {station1} und {station2} konnte nicht zugeordnet werden.")
 
-    def export_konfiguration(self) -> Sequence[dict[str, str | int | float | bool]]:
+    def export_konfiguration(self) -> list[dict[str, str | int | float | bool]]:
         """
         Streckenmarkierung in Konfigurationsformat exportieren
         """
@@ -368,7 +368,7 @@ class Strecken:
     def __init__(self):
         super().__init__()
         self.liniengraph: LinienGraph | None = None
-        self.strecken: dict[str, Sequence[BahnhofElement]] = {}
+        self.strecken: dict[str, list[BahnhofElement]] = {}
         self.ordnung: dict[str, int] = {}
         self.auto: dict[str, bool] = {}
         self._hauptstrecke: str | None = None
@@ -488,7 +488,7 @@ class Strecken:
         Streckendefinition aus der Konfiguration übernehmen
         """
 
-        strecken: dict[str, Sequence[BahnhofElement]] = {}
+        strecken: dict[str, list[BahnhofElement]] = {}
         haupt: dict[str, bool] = {}
         ordnung: dict[str, int] = {}
         auto: dict[str, bool] = {}

@@ -1,44 +1,30 @@
+from __future__ import annotations
+from collections.abc import Iterable, Sequence
 import copy
-
 from dataclasses import dataclass
-from stskit.model.liniengraph import LinienGraphEdge, LinienGraph, LinienGraphNode
 import bisect
 import logging
 import pickle
-from typing import (
-    Any,
-    Dict,
-    Iterable,
-    List,
-    Mapping,
-    Optional,
-    Sequence,
-    Set,
-    Tuple,
-    Union,
-    cast,
-)
+from typing import Any, cast
 
 import networkx as nx
-from PySide6 import QtCore, QtWidgets
+from PySide6 import QtCore
 from PySide6.QtCore import (
     Slot,
     Signal,
     QAbstractListModel,
     QAbstractTableModel,
     QModelIndex,
-    QItemSelectionModel,
-    QStringListModel,
     QObject,
     QMimeData,
-    QByteArray,
 )
-from PySide6.QtWidgets import QWidget, QAbstractItemView, QStyledItemDelegate, QComboBox
-from PySide6.QtGui import QFont, QTextCharFormat, QColor
+from PySide6.QtWidgets import QAbstractItemView, QStyledItemDelegate, QComboBox
+from PySide6.QtGui import QTextCharFormat
 
 from stskit.dispo.anlage import Anlage
 from stskit.model.bahnhofgraph import BahnhofElement
-from stskit.model.journal import JournalEntry, Journal, JournalEntryGroup
+from stskit.model.journal import JournalEntry, Journal
+from stskit.model.liniengraph import LinienGraphEdge, LinienGraph, LinienGraphNode
 from stskit.qt.ui_einstellungen import Ui_EinstellungenWindow
 
 
@@ -80,10 +66,10 @@ class StreckenListModel(QAbstractListModel):
     def __init__(self, anlage: Anlage, parent=None):
         super().__init__(parent)
         self.anlage: Anlage = anlage
-        self._namen: List[str] = []
-        self._checked: Set[str] = set()
-        self._edited: Set[str] = set()
-        self._auto: Set[str] = set()
+        self._namen: list[str] = []
+        self._checked: set[str] = set()
+        self._edited: set[str] = set()
+        self._auto: set[str] = set()
 
     def rowCount(self, parent=QtCore.QModelIndex()):
         return len(self._namen)
@@ -154,7 +140,7 @@ class StreckenListModel(QAbstractListModel):
             )
             name = self._namen[index.row()]
             self.set_checked(name, checked)
-            self.dataChanged.emit(index, value)
+            self.dataChanged.emit(index, index)
             return True
 
         # nicht editierbar
@@ -192,10 +178,10 @@ class StreckenListModel(QAbstractListModel):
 
     def update(
         self,
-        strecken: List[str],
-        auto: Optional[Iterable[str]] = None,
-        checked: Optional[Iterable[str]] = None,
-        edited: Optional[Iterable[str]] = None,
+        strecken: list[str],
+        auto: Iterable[str] | None = None,
+        checked: Iterable[str] | None = None,
+        edited: Iterable[str] | None = None,
     ):
         self.beginResetModel()
         self._namen = sorted(strecken)
@@ -383,11 +369,11 @@ class StreckenEditorModel(QAbstractTableModel):
         self.mit_liniendaten = mit_liniendaten
         self.sorted = sortierung and not mit_liniendaten
         if self.mit_liniendaten:
-            self.columns: List[str] = ["Station", "Markierung", "Fahrzeit"]
+            self.columns: list[str] = ["Station", "Markierung", "Fahrzeit"]
         else:
-            self.columns: List[str] = ["Station"]
-        self.rows: List[BahnhofElement] = []
-        self.segments: List[StreckenSegment] = []
+            self.columns: list[str] = ["Station"]
+        self.rows: list[BahnhofElement] = []
+        self.segments: list[StreckenSegment] = []
         self._drag_data = {}
 
     def update(self, strecke: Sequence[BahnhofElement]) -> None:
@@ -817,15 +803,15 @@ class StreckenEditor(QObject):
         self.ui = ui
         self.in_update = True
 
-        self.anlage_bst: List[BahnhofElement] = []
-        self.anlage_strecken: Dict[str, List[BahnhofElement]] = {}
-        self.alle_strecken: Dict[str, List[BahnhofElement]] = {}
-        self.auto_strecken: Set[str] = set()
-        self.edited_strecken: Set[str] = set()
-        self.deleted_strecken: Set[str] = set()
-        self.strecken_liste: List[str] = []
+        self.anlage_bst: list[BahnhofElement] = []
+        self.anlage_strecken: dict[str, list[BahnhofElement]] = {}
+        self.alle_strecken: dict[str, list[BahnhofElement]] = {}
+        self.auto_strecken: set[str] = set()
+        self.edited_strecken: set[str] = set()
+        self.deleted_strecken: set[str] = set()
+        self.strecken_liste: list[str] = []
         self.strecken_name: str = ""
-        self.hauptstrecken_name: Optional[str] = None
+        self.hauptstrecken_name: str | None = None
 
         self.auswahl_model = StreckenEditorModel(anlage, True, False, parent)
         self.ui.strecken_auswahl_list.setModel(self.auswahl_model)
@@ -1026,7 +1012,7 @@ class StreckenEditor(QObject):
         self.edited_strecken = set()
         self.deleted_strecken = set()
 
-    def _default_strecke(self) -> Optional[str]:
+    def _default_strecke(self) -> str | None:
         if self.hauptstrecken_name in self.alle_strecken:
             return self.hauptstrecken_name
         try:
@@ -1299,7 +1285,7 @@ class StreckenEditor(QObject):
         else:
             self.hauptstrecken_name = None
 
-    def get_hauptstrecke(self) -> Optional[str]:
+    def get_hauptstrecke(self) -> str | None:
         for name in self.alle_strecken:
             if self.strecken_model.get_checked(name):
                 return name
