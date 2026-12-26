@@ -3,13 +3,20 @@ dieses Qt-fenster stellt den fahrplan (zugliste und detailfahrplan eines zuges) 
 """
 
 import logging
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, cast
 
 from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
 from matplotlib.figure import Figure
 
 from PySide6 import QtCore, QtGui, QtWidgets
-from PySide6.QtCore import Slot, QModelIndex, QSortFilterProxyModel, QItemSelectionModel
+from PySide6.QtCore import (
+    Slot,
+    QModelIndex,
+    QPersistentModelIndex,
+    QItemSelection,
+    QSortFilterProxyModel,
+    QItemSelectionModel,
+)
 from PySide6.QtWidgets import QAbstractItemView
 
 from stskit.dispo.anlage import Anlage
@@ -40,14 +47,24 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
     es wird davon ausgegangen, dass die zugliste nicht häufing verändert wird
     und dass änderungen sofort über set_zugliste angezeigt werden.
     """
+
     def __init__(self, anlage: Anlage, betrieb: Betrieb):
         super().__init__()
 
         self.anlage = anlage
         self.betrieb = betrieb
         self.zid_liste: List[int] = []
-        self._columns: List[str] = ['Zug', 'Status', 'Von', 'Nach', 'Einfahrt', 'Ausfahrt', 'Gleis', 'Verspätung']
-        self.zugschema = None
+        self._columns: List[str] = [
+            "Zug",
+            "Status",
+            "Von",
+            "Nach",
+            "Einfahrt",
+            "Ausfahrt",
+            "Gleis",
+            "Verspätung",
+        ]
+        self.zugschema = self.anlage.zugschema
 
     @property
     def zuggraph(self) -> ZugGraph:
@@ -91,7 +108,9 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         else:
             return "?"
 
-    def columnCount(self, parent: QModelIndex = ...) -> int:
+    def columnCount(
+        self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
+    ) -> int:
         """
         anzahl spalten in der tabelle
 
@@ -100,7 +119,9 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         """
         return len(self._columns)
 
-    def rowCount(self, parent: QModelIndex = ...) -> int:
+    def rowCount(
+        self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
+    ) -> int:
         """
         anzahl zeilen (züge)
 
@@ -109,7 +130,11 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         """
         return len(self.zid_liste)
 
-    def data(self, index: QModelIndex, role: int = ...) -> Any:
+    def data(
+        self,
+        index: QModelIndex | QPersistentModelIndex,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
         """
         daten pro zelle ausgeben.
 
@@ -132,89 +157,89 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         except (IndexError, KeyError):
             return None
 
-        if role == QtCore.Qt.UserRole:
-            if col == 'ID':
+        if role == QtCore.Qt.ItemDataRole.UserRole:
+            if col == "ID":
                 return zug.zid
-            elif col == 'Einfahrt':
+            elif col == "Einfahrt":
                 try:
                     fid = self.zielgraph.zuganfaenge[zug.zid]
                     ziel = self.zielgraph.nodes[fid]
                     return ziel.p_an
                 except (AttributeError, KeyError):
                     return None
-            elif col == 'Ausfahrt':
+            elif col == "Ausfahrt":
                 try:
                     fid = self.zielgraph.zugenden[zug.zid]
                     ziel = self.zielgraph.nodes[fid]
                     return ziel.p_ab
                 except (AttributeError, KeyError):
                     return None
-            elif col == 'Zug':
+            elif col == "Zug":
                 return zug.nummer
-            elif col == 'Verspätung':
+            elif col == "Verspätung":
                 return zug.verspaetung
-            elif col == 'Von':
+            elif col == "Von":
                 return zug.von
-            elif col == 'Nach':
+            elif col == "Nach":
                 return zug.nach
-            elif col == 'Gleis':
+            elif col == "Gleis":
                 return zug.gleis
-            elif col == 'Status':
+            elif col == "Status":
                 return self.zug_status(zug)
             else:
                 return None
-        
-        if role == QtCore.Qt.DisplayRole:
-            if col == 'ID':
+
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if col == "ID":
                 return zug.zid
-            elif col == 'Einfahrt':
+            elif col == "Einfahrt":
                 try:
                     fid = self.zielgraph.zuganfaenge[zug.zid]
                     ziel = self.zielgraph.nodes[fid]
                     return format_minutes(ziel.p_an)
                 except (AttributeError, KeyError, TypeError):
                     return None
-            elif col == 'Ausfahrt':
+            elif col == "Ausfahrt":
                 try:
                     fid = self.zielgraph.zugenden[zug.zid]
                     ziel = self.zielgraph.nodes[fid]
                     return format_minutes(ziel.p_ab)
                 except (AttributeError, KeyError, TypeError):
                     return None
-            elif col == 'Zug':
+            elif col == "Zug":
                 return zug.name
-            elif col == 'Verspätung':
+            elif col == "Verspätung":
                 try:
                     return format_verspaetung(zug.verspaetung)
                 except AttributeError:
                     return ""
-            elif col == 'Von':
+            elif col == "Von":
                 return zug.von
-            elif col == 'Nach':
+            elif col == "Nach":
                 return zug.nach
-            elif col == 'Gleis' and zug.gleis:
+            elif col == "Gleis" and zug.gleis:
                 if zug.gleis == zug.plangleis:
                     return zug.gleis
                 else:
                     return f"{zug.gleis} /{zug.plangleis}/"
-            elif col == 'Status':
+            elif col == "Status":
                 return self.zug_status(zug)
             else:
                 return None
 
-        elif role == QtCore.Qt.CheckStateRole:
-            if col == 'Gleis' and zug.gleis:
+        elif role == QtCore.Qt.ItemDataRole.CheckStateRole:
+            if col == "Gleis" and zug.gleis:
                 if zug.amgleis:
-                    return QtCore.Qt.Checked
+                    return QtCore.Qt.CheckState.Checked
                 else:
-                    return QtCore.Qt.Unchecked
-            elif col == 'Status':
+                    return QtCore.Qt.CheckState.Unchecked
+            elif col == "Status":
                 if zug.sichtbar:
-                    return QtCore.Qt.Checked
+                    return QtCore.Qt.CheckState.Checked
                 else:
-                    return QtCore.Qt.Unchecked
+                    return QtCore.Qt.CheckState.Unchecked
 
-        elif role == QtCore.Qt.ForegroundRole:
+        elif role == QtCore.Qt.ItemDataRole.ForegroundRole:
             if zug.sichtbar:
                 rgb = self.zugschema.zugfarbe_rgb(zug)
                 farbe = QtGui.QColor(*rgb)
@@ -225,10 +250,18 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
                 farbe = QtGui.QColor("gray")
             return farbe
 
-        elif role == QtCore.Qt.TextAlignmentRole:
-            return QtCore.Qt.AlignHCenter + QtCore.Qt.AlignVCenter
+        elif role == QtCore.Qt.ItemDataRole.TextAlignmentRole:
+            return (
+                QtCore.Qt.AlignmentFlag.AlignHCenter
+                + QtCore.Qt.AlignmentFlag.AlignVCenter
+            )
 
-    def headerData(self, section: int, orientation: QtCore.Qt.Orientation, role: int = ...) -> Any:
+    def headerData(
+        self,
+        section: int,
+        orientation: QtCore.Qt.Orientation,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
         """
         gibt den text der kopfzeile und -spalte aus.
         :param section: element-index
@@ -236,16 +269,15 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         :param role: DisplayRole gibt den spaltentitel oder die zug-id aus.
         :return:
         """
-        if role == QtCore.Qt.DisplayRole:
-            if orientation == QtCore.Qt.Horizontal:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if orientation == QtCore.Qt.Orientation.Horizontal:
                 return self._columns[section]
-            elif orientation == QtCore.Qt.Vertical:
+            elif orientation == QtCore.Qt.Orientation.Vertical:
                 return self.zid_liste[section]
 
 
 class ZuglisteFilterProxy(QSortFilterProxyModel):
-
-    def __init__(self, parent=...):
+    def __init__(self, parent=None):
         super().__init__(parent)
         self._simzeit: int = 0
         self._vorlaufzeit: int = 0
@@ -308,7 +340,10 @@ class ZuglisteFilterProxy(QSortFilterProxyModel):
                 pass
             else:
                 try:
-                    if anfang.p_an + min(0, anfang.v_an) > self.simzeit + self._vorlaufzeit:
+                    if (
+                        anfang.p_an + min(0, anfang.v_an)
+                        > self.simzeit + self._vorlaufzeit
+                    ):
                         return False
                 except AttributeError:
                     pass
@@ -341,16 +376,25 @@ class FahrplanModell(QtCore.QAbstractTableModel):
 
     der anzuzeigende zug wird durch set_zug gesetzt.
     """
+
     def __init__(self, anlage: Anlage, betrieb: Betrieb):
         super().__init__()
 
         self.anlage = anlage
         self.betrieb = betrieb
-        self.zid: int = 0
+        self.zid: int | None = 0
         self.zug: Optional[ZugGraphNode] = None
         self.zugpfad: List[ZielLabelType] = []
         self.zweige: Dict[ZielLabelType, ZielLabelType] = {}
-        self._columns: List[str] = ['Gleis', 'An', 'VAn', 'Ab', 'VAb', 'Flags', 'Vermerke']
+        self._columns: List[str] = [
+            "Gleis",
+            "An",
+            "VAn",
+            "Ab",
+            "VAb",
+            "Flags",
+            "Vermerke",
+        ]
 
     @property
     def zuggraph(self) -> ZugGraph:
@@ -360,11 +404,11 @@ class FahrplanModell(QtCore.QAbstractTableModel):
     def zielgraph(self) -> ZielGraph:
         return self.betrieb.zielgraph
 
-    def set_zug(self, zid: int):
+    def set_zug(self, zid: int | None):
         """
         Anzuzeigenden Zug setzen.
 
-        :param zid: Zug-ID. 0 = leerer Fahrplan.
+        :param zid: Zug-ID. 0 oder None = leerer Fahrplan.
         :return: None
         """
         self.zid = zid
@@ -389,7 +433,9 @@ class FahrplanModell(QtCore.QAbstractTableModel):
                 if d.typ in {"E", "K", "F"}:
                     self.zweige[fid] = v
 
-    def columnCount(self, parent: QModelIndex = ...) -> int:
+    def columnCount(
+        self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
+    ) -> int:
         """
         spaltenzahl
 
@@ -398,7 +444,9 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         """
         return len(self._columns)
 
-    def rowCount(self, parent: QModelIndex = ...) -> int:
+    def rowCount(
+        self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
+    ) -> int:
         """
         zeilenzahl (anzahl fahrplanziele)
 
@@ -407,7 +455,11 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         """
         return len(self.zugpfad)
 
-    def data(self, index: QModelIndex, role: int = ...) -> Any:
+    def data(
+        self,
+        index: QModelIndex | QPersistentModelIndex,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
         """
         daten pro zelle ausgeben.
 
@@ -426,40 +478,42 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         except IndexError:
             return None
 
-        if role == QtCore.Qt.DisplayRole:
-            if col == 'Gleis' and ziel.gleis:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if col == "Gleis" and ziel.gleis:
                 if ziel.gleis == ziel.plan:
                     return ziel.gleis
                 else:
                     return f"{ziel.gleis} /{ziel.plan}/"
-            elif col == 'An':
+            elif col == "An":
                 try:
                     return format_minutes(ziel.p_an)
                 except AttributeError:
                     return None
-            elif col == 'Ab':
+            elif col == "Ab":
                 try:
                     return format_minutes(ziel.p_ab)
                 except AttributeError:
                     return None
-            elif col == 'VAn':
+            elif col == "VAn":
                 try:
                     return format_verspaetung(ziel.v_an)
                 except AttributeError:
                     return ""
-            elif col == 'VAb':
+            elif col == "VAb":
                 try:
                     return format_verspaetung(ziel.v_ab)
                 except AttributeError:
                     return ""
-            elif col == 'Flags':
+            elif col == "Flags":
                 return str(ziel.flags)
-            elif col == 'Vermerke':
+            elif col == "Vermerke":
                 return self.format_vermerke(ziel)
             else:
                 return None
 
-        elif role == QtCore.Qt.ForegroundRole:
+        elif role == QtCore.Qt.ItemDataRole.ForegroundRole:
+            if self.zug is None:
+                return None
             if self.zug.sichtbar:
                 if ziel.status == "ab":
                     return QtGui.QColor("darkCyan")
@@ -479,8 +533,11 @@ class FahrplanModell(QtCore.QAbstractTableModel):
             else:
                 return QtGui.QColor("red")
 
-        elif role == QtCore.Qt.TextAlignmentRole:
-            return QtCore.Qt.AlignHCenter + QtCore.Qt.AlignVCenter
+        elif role == QtCore.Qt.ItemDataRole.TextAlignmentRole:
+            return (
+                QtCore.Qt.AlignmentFlag.AlignHCenter
+                + QtCore.Qt.AlignmentFlag.AlignVCenter
+            )
 
     def format_vermerke(self, ziel: ZielGraphNode) -> str:
         """
@@ -515,7 +572,12 @@ class FahrplanModell(QtCore.QAbstractTableModel):
 
         return ", ".join(operations)
 
-    def headerData(self, section: int, orientation: QtCore.Qt.Orientation, role: int = ...) -> Any:
+    def headerData(
+        self,
+        section: int,
+        orientation: QtCore.Qt.Orientation,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
         """
         gibt den text der kopfzeile aus.
 
@@ -526,8 +588,8 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         :param role: DisplayRole gibt den spaltentitel aus.
         :return: spaltentitel
         """
-        if role == QtCore.Qt.DisplayRole:
-            if orientation == QtCore.Qt.Horizontal:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if orientation == QtCore.Qt.Orientation.Horizontal:
                 return self._columns[section]
 
 
@@ -539,6 +601,7 @@ class FahrplanWindow(QtWidgets.QWidget):
     der zug kann in der zugliste durch anklicken ausgewählt werden.
     die zugliste kann durch klicken auf die kopfzeile sortiert werden.
     """
+
     def __init__(self, zentrale: DatenZentrale, *args, **kwargs):
         super().__init__(*args, **kwargs)
 
@@ -554,22 +617,27 @@ class FahrplanWindow(QtWidgets.QWidget):
         self.display_canvas = FigureCanvas(Figure(figsize=(3, 5)))
         self._axes = self.display_canvas.figure.subplots()
 
-        self.ui.display_layout = QtWidgets.QHBoxLayout(self.ui.grafik_widget)
-        self.ui.display_layout.setObjectName("display_layout")
-        self.ui.display_layout.addWidget(self.display_canvas)
+        display_layout = QtWidgets.QHBoxLayout(self.ui.grafik_widget)
+        display_layout.setObjectName("display_layout")
+        display_layout.addWidget(self.display_canvas)
 
         self.zugliste_modell = ZuglisteModell(zentrale.anlage, zentrale.betrieb)
 
         self.zugliste_modell.zugschema = self.zentrale.anlage.zugschema
         self.zugliste_sort_filter = ZuglisteFilterProxy(self)
         self.zugliste_sort_filter.setSourceModel(self.zugliste_modell)
-        self.zugliste_sort_filter.setSortRole(QtCore.Qt.UserRole)
+        self.zugliste_sort_filter.setSortRole(QtCore.Qt.ItemDataRole.UserRole)
         self.ui.zugliste_view.setModel(self.zugliste_sort_filter)
         self.ui.zugliste_view.selectionModel().selectionChanged.connect(
-            self.zugliste_selection_changed)
-        self.ui.zugliste_view.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.ui.zugliste_view.setSelectionBehavior(QAbstractItemView.SelectRows)
-        self.ui.zugliste_view.sortByColumn(0, QtCore.Qt.AscendingOrder)
+            self.zugliste_selection_changed
+        )
+        self.ui.zugliste_view.setSelectionMode(
+            QAbstractItemView.SelectionMode.SingleSelection
+        )
+        self.ui.zugliste_view.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
+        self.ui.zugliste_view.sortByColumn(0, QtCore.Qt.SortOrder.AscendingOrder)
         self.ui.zugliste_view.setSortingEnabled(True)
 
         self.ui.vorlaufzeit_spin.setValue(self.zugliste_sort_filter.vorlaufzeit)
@@ -582,14 +650,22 @@ class FahrplanWindow(QtWidgets.QWidget):
 
         self.fahrplan_modell = FahrplanModell(zentrale.anlage, zentrale.betrieb)
         self.ui.fahrplan_view.setModel(self.fahrplan_modell)
-        self.ui.fahrplan_view.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.ui.fahrplan_view.setSelectionBehavior(QAbstractItemView.SelectRows)
+        self.ui.fahrplan_view.setSelectionMode(
+            QAbstractItemView.SelectionMode.SingleSelection
+        )
+        self.ui.fahrplan_view.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
         self.ui.fahrplan_view.verticalHeader().setVisible(False)
 
         self.folgezug_modell = FahrplanModell(zentrale.anlage, zentrale.betrieb)
         self.ui.folgezug_view.setModel(self.folgezug_modell)
-        self.ui.folgezug_view.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.ui.folgezug_view.setSelectionBehavior(QAbstractItemView.SelectRows)
+        self.ui.folgezug_view.setSelectionMode(
+            QAbstractItemView.SelectionMode.SingleSelection
+        )
+        self.ui.folgezug_view.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
         self.ui.folgezug_view.verticalHeader().setVisible(False)
 
         self.zielplot = ZielPlot(zentrale.anlage, zentrale.betrieb)
@@ -599,11 +675,16 @@ class FahrplanWindow(QtWidgets.QWidget):
         self.dispo_sort_filter.setSourceModel(self.dispo_modell)
         self.ui.dispo_table.setModel(self.dispo_sort_filter)
         self.ui.dispo_table.selectionModel().selectionChanged.connect(
-            self.dispo_selection_changed)
-        self.ui.dispo_table.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.ui.dispo_table.setSelectionBehavior(QAbstractItemView.SelectRows)
+            self.dispo_selection_changed
+        )
+        self.ui.dispo_table.setSelectionMode(
+            QAbstractItemView.SelectionMode.SingleSelection
+        )
+        self.ui.dispo_table.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
         self.ui.dispo_table.verticalHeader().setVisible(False)
-        self.ui.dispo_table.sortByColumn(0, QtCore.Qt.AscendingOrder)
+        self.ui.dispo_table.sortByColumn(0, QtCore.Qt.SortOrder.AscendingOrder)
         self.ui.dispo_table.setSortingEnabled(True)
 
     def closeEvent(self, event, /):
@@ -643,20 +724,26 @@ class FahrplanWindow(QtWidgets.QWidget):
         # restore selection
         if zug_index:
             view_index = self.zugliste_sort_filter.mapFromSource(zug_index)
-            self.ui.zugliste_view.selectionModel().select(view_index, QItemSelectionModel.SelectionFlag.Select |
-                                                       QItemSelectionModel.SelectionFlag.Rows)
+            self.ui.zugliste_view.selectionModel().select(
+                view_index,
+                QItemSelectionModel.SelectionFlag.Select
+                | QItemSelectionModel.SelectionFlag.Rows,
+            )
 
         if dispo_index:
             view_index = self.dispo_sort_filter.mapFromSource(dispo_index)
-            self.ui.dispo_table.selectionModel().select(view_index, QItemSelectionModel.SelectionFlag.Select |
-                                                       QItemSelectionModel.SelectionFlag.Rows)
+            self.ui.dispo_table.selectionModel().select(
+                view_index,
+                QItemSelectionModel.SelectionFlag.Select
+                | QItemSelectionModel.SelectionFlag.Rows,
+            )
 
         self.ui.zugliste_view.resizeColumnsToContents()
         self.ui.zugliste_view.resizeRowsToContents()
         self.ui.dispo_table.resizeColumnsToContents()
         self.ui.dispo_table.resizeRowsToContents()
 
-    @QtCore.Slot('QItemSelection', 'QItemSelection')
+    @Slot(QItemSelection, QItemSelection)
     def zugliste_selection_changed(self, selected, deselected):
         """
         fahrplan eines angewählten zuges darstellen.
@@ -670,7 +757,7 @@ class FahrplanWindow(QtWidgets.QWidget):
             index = self.zugliste_sort_filter.mapToSource(index)
             row = index.row()
             zug = self.zugliste_modell.get_zug(row)
-            zid = zug.zid
+            zid = zug.zid if zug is not None else None
         except IndexError:
             zid = None
         else:
@@ -683,17 +770,19 @@ class FahrplanWindow(QtWidgets.QWidget):
             folge_zid = None
 
         if self.ui.zugliste_widget.currentIndex() == 0:
-            self.update_zugfahrplan('stamm', zid, 'Stammzug')
-            self.update_zugfahrplan('folge', folge_zid, 'Folgezug')
+            self.update_zugfahrplan("stamm", zid, "Stammzug")
+            self.update_zugfahrplan("folge", folge_zid, "Folgezug")
             self.grafik_update()
 
     def get_folgezug(self, zid: int) -> int | None:
-        for node in self.zentrale.betrieb.ereignisgraph.zugpfad(zid, ersatz=True, kuppeln=True):
+        for node in self.zentrale.betrieb.ereignisgraph.zugpfad(
+            zid, ersatz=True, kuppeln=True
+        ):
             if node.zid != zid:
                 return node.zid
         return None
 
-    @QtCore.Slot('QItemSelection', 'QItemSelection')
+    @Slot(QItemSelection, QItemSelection)
     def dispo_selection_changed(self, selected, deselected):
         """
         fahrplan eines angewählten zuges darstellen.
@@ -714,24 +803,35 @@ class FahrplanWindow(QtWidgets.QWidget):
             self.ui.dispo_table.resizeRowsToContents()
 
         if self.ui.zugliste_widget.currentIndex() == 1:
-            self.update_zugfahrplan('stamm', dispo.get('zid'), 'Zug')
-            self.update_zugfahrplan('folge', dispo.get('rzid'), 'Gegenzug')
+            zid = dispo.get("zid")
+            rzid = dispo.get("rzid")
+            self.update_zugfahrplan(
+                "stamm", zid if isinstance(zid, int) else None, "Zug"
+            )
+            self.update_zugfahrplan(
+                "folge", rzid if isinstance(rzid, int) else None, "Gegenzug"
+            )
             self.grafik_update()
 
-    def update_zugfahrplan(self, panel: str, zid: int | None, title: str, ):
+    def update_zugfahrplan(
+        self,
+        panel: str,
+        zid: int | None,
+        title: str,
+    ):
         if self.zentrale.anlage.zuggraph.has_node(zid):
             zug = self.zentrale.anlage.zuggraph.nodes[zid]
             title = f"{title} {zug.name}"
         else:
             title = f"Kein {title}"
 
-        if panel == 'stamm':
+        if panel == "stamm":
             self.ui.fahrplan_label.setText(title)
             self.fahrplan_modell.set_zug(zid)
-            self.zielplot.select_zug(zid)
+            self.zielplot.select_zug(cast(int, zid))
             self.ui.fahrplan_view.resizeColumnsToContents()
             self.ui.fahrplan_view.resizeRowsToContents()
-        elif panel == 'folge':
+        elif panel == "folge":
             self.ui.folgezug_label.setText(title)
             self.folgezug_modell.set_zug(zid)
             self.ui.folgezug_view.resizeColumnsToContents()
@@ -774,13 +874,22 @@ class FahrplanWindow(QtWidgets.QWidget):
 
         column = self.zugliste_modell._columns.index("Zug")
         start = self.zugliste_sort_filter.index(0, column)
-        matches = self.zugliste_sort_filter.match(start, QtCore.Qt.DisplayRole, text, 1, QtCore.Qt.MatchContains)
+        matches = self.zugliste_sort_filter.match(
+            start,
+            QtCore.Qt.ItemDataRole.DisplayRole,
+            text,
+            1,
+            QtCore.Qt.MatchFlag.MatchContains,
+        )
 
         for index in matches:
             if index.column() == column:
                 self.ui.zugliste_view.selectionModel().clear()
-                self.ui.zugliste_view.selectionModel().select(index, QItemSelectionModel.SelectionFlag.Select |
-                                                              QItemSelectionModel.SelectionFlag.Rows)
+                self.ui.zugliste_view.selectionModel().select(
+                    index,
+                    QItemSelectionModel.SelectionFlag.Select
+                    | QItemSelectionModel.SelectionFlag.Rows,
+                )
                 break
         else:
             self.ui.zugliste_view.selectionModel().clear()
