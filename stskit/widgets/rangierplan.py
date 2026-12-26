@@ -132,7 +132,8 @@ class Lokstatus:
 
         Der Gleisfehler muss von extern gesetzt werden, die Klasse selber kann ihn nicht erkennen.
 
-        :return: True, wenn ein Gleisfehler vorliegt, sonst False.
+        Returns:
+            True, wenn ein Gleisfehler vorliegt, sonst False.
         """
 
         return self._gleisfehler
@@ -146,17 +147,21 @@ class Lokstatus:
         """
         In Qt-Farbe codierter Status.
 
-        :return: QColor
+        Returns:
+            Status als QColor.
         """
 
         return self.DARSTELLUNGSFARBE[self.status]
 
     def update_von_zug(self, lok: ZugGraphNode):
         """
-        lokstqtus aus Zugdaten aktualisieren.
+        Lokstatus aus Zugdaten aktualisieren.
 
-        :param lok:
-        :return: Neuer Statuswert
+        Args:
+            lok: Daten der Lok.
+
+        Returns:
+            Neuer Statuswert.
         """
 
         if self.status in {"erledigt", "halt"}:
@@ -176,8 +181,11 @@ class Lokstatus:
         """
         Lokstatus aus Ereignisdaten aktualisieren.
 
-        :param ereignis:
-        :return: Neuer Statuswert
+        Args:
+            ereignis: Plugin-Ereignis.
+
+        Returns:
+            Neuer Statuswert.
         """
 
         if self.status in {"erledigt"}:
@@ -263,15 +271,24 @@ class Zugstatus:
 
     @property
     def qt_farbe(self) -> QColor:
+        """
+        In Qt-Farbe codierter Status.
+
+        Returns:
+            Status als QColor.
+        """
         return self.DARSTELLUNGSFARBE[self.status]
 
     def update_von_zug(self, zug: ZugGraphNode, plangleis: str) -> str:
         """
         Status anhand von Zugdaten aktualisieren.
 
-        :param zug: Zugdaten
-        :param plangleis: Geplantes Gleis des Rangiervorgangs
-        :return: Neuer Status
+        Args:
+            zug: Zugdaten.
+            plangleis: Geplantes Gleis des Rangiervorgangs.
+
+        Returns:
+            Neuer Status.
         """
 
         if self.status in {"erledigt", "halt", "bereit"}:
@@ -291,6 +308,17 @@ class Zugstatus:
         return self.status
 
     def update_von_ereignis(self, ereignis: Ereignis, plangleis: str) -> str:
+        """
+        Status anhand von Plugin-Ereignis aktualisieren.
+
+        Args:
+            ereignis: Plugin-Ereignis.
+            plangleis: Geplantes Gleis des Rangiervorgangs.
+
+        Returns:
+            Neuer Status.
+        """
+
         if self.status in {"erledigt"}:
             return self.status
 
@@ -316,36 +344,33 @@ class Rangiervorgang:
     """
     Zug- und Lokdaten für einen Rangiervorgang.
 
-    Attribute
-    ---------
-    vorgang: "Lokwechsel" oder "Lokumlauf" gemäss Sim-Flag.
-    zid: Zug-ID vom Sim.
-    name: Zugname (Gattung und Nummer)
-    von: Name des Einfahrtsgleises
-    nach: Name des Ausfahrtsgleises
-
-    fid: Ziel-ID (zid, Zeit, Ort) entsprechenden dem Label im Zielgraphen.
-    gleis: Name des effektiven Zielgleises, wo der Vorgang stattfindet.
-    plan: Name des fahrplanmässigen Zielgleises, wo der Vorgang stattfindet.
-    p_an, p_ab: Planmässige Ankunfts- und Abfahrtszeit am Zielgleis in Minuten.
-    v_an, v_ab: Ankunfts- und Abfahrtsverspätung am Zielgleis in Minuten.
-    t_an: Geschätzte oder erfolgte Ankunftszeit am Zielgleis in Minuten.
-    t_erledigt: Zeitpunkt der vollständigen Erledigung am Zielgleis in Minuten.
-        Vollständig heisst: Ersatzlok gekuppelt, Ursprungslok ausgefahren.
-
-    zug_status: Status des Zuges.
-    lok_zid: Zug-ID der Ursprungslok, verfügbar nach dem Abkuppeln. lok_zid sind negativ.
-    lok_nach: Name des Ziel-Anschlussgleises der Ursprungslok.
-    lok_status: Status der Ursprungslok.
-    ersatzlok_zid: Zug-ID der Ersatzlok, verfügbar nach dem ersten Annahmeangebot. ersatzlok_zid sind negativ.
-    ersatzlok_von: Name des Herkunfts-Anschlussgleis der Ersatzlok.
-    ersatzlok_status: Status der Ersatzlok.
+    Attributes:
+        vorgang: "Lokwechsel" oder "Lokumlauf" gemäss Sim-Flag.
+        zid: Zug-ID vom Sim.
+        name: Zugname (Gattung und Nummer).
+        von: Name des Einfahrtsgleises.
+        nach: Name des Ausfahrtsgleises.
+        fid: Ziel-ID (zid, Zeit, Ort), entsprechend dem Label im Zielgraphen.
+        gleis: Name des effektiven Zielgleises, wo der Vorgang stattfindet.
+        plan: Name des fahrplanmässigen Zielgleises, wo der Vorgang stattfindet.
+        p_an, p_ab: Planmässige Ankunfts- und Abfahrtszeit am Zielgleis in Minuten.
+        v_an, v_ab: Ankunfts- und Abfahrtsverspätung am Zielgleis in Minuten.
+        t_an: Geschätzte oder erfolgte Ankunftszeit am Zielgleis in Minuten.
+        t_erledigt: Zeitpunkt der vollständigen Erledigung am Zielgleis in Minuten.
+            Vollständig heisst: Ersatzlok gekuppelt, Ursprungslok ausgefahren.
+        zug_status: Status des Zuges.
+        lok_zid: Zug-ID der Ursprungslok, verfügbar nach dem Abkuppeln; negativ.
+        lok_nach: Name des Ziel-Anschlussgleises der Ursprungslok.
+        lok_status: Status der Ursprungslok.
+        ersatzlok_zid: Zug-ID der Ersatzlok, verfügbar nach dem ersten Annahmeangebot; negativ.
+        ersatzlok_von: Name des Herkunfts-Anschlussgleises der Ersatzlok.
+        ersatzlok_status: Status der Ersatzlok.
 
     Bemerkung:
-    Das Lokziel und Ersatzlokherkunft werden im Fahrplan numerisch als enr angegeben.
-    Es wird in mehreren Stellwerken beobachtet, dass diese enr im Signalgraphen nicht verzeichnet ist.
-    Wenn der Gleisname verzeichnet ist, enthalten die lok_nach und ersatzlok_von den Gleisnamen,
-    ansonsten in Klammern die enr.
+        Das Lokziel und der Ersatzlokherkunft werden im Fahrplan numerisch als enr angegeben.
+        Es wird in mehreren Stellwerken beobachtet, dass diese enr im Signalgraphen nicht verzeichnet ist.
+        Wenn der Gleisname verzeichnet ist, enthalten lok_nach und ersatzlok_von den Gleisnamen,
+        ansonsten in Klammern die enr.
     """
 
     vorgang: str = ""
@@ -408,11 +433,12 @@ class Rangierplan:
         self, zug: ZugGraphNode, ziel: ZielGraphNode, **kwargs
     ) -> Rangiervorgang:
         """
-        unveraenderliche attribute einmalig initialisieren
-        :param zug:
-        :param ziel:
-        :param kwargs:
-        :return:
+        Unveränderliche Attribute einmalig initialisieren.
+
+        Args:
+            zug: Zugdaten.
+            ziel: Zieldaten.
+            kwargs: Startwerte für die Attribute des Rangiervorgangs.
         """
 
         rd = Rangiervorgang(**kwargs)
@@ -558,12 +584,13 @@ class Rangierplan:
 
     def gleisfehler_pruefen(self, rd: Rangiervorgang):
         """
-        Rangiervoraang auf Gleisfehler prüfen.
+        Rangiervorgang auf Gleisfehler prüfen.
 
         Prüft, ob die Ersatzlok auf das gleiche Gleis wie ihr Zielzug programmiert ist.
         Wenn nicht wird ein Gleisfehler gemeldet, so dass der Fdl die Lok auf das richtige Gleis leiten kann.
 
-        :param rd: Rangierdaten des Zuges.
+        Args:
+            rd: Rangierdaten des Zuges.
         """
 
         if rd.ersatzlok_zid not in self.betrieb.zielgraph.zuganfaenge:
@@ -607,6 +634,9 @@ class Rangierplan:
         Lokstatus nach Plugin-Ereignis aktualisieren.
 
         Verteilt die Ereignisnachricht auf die lok_ereignis- und zug_ereignis-Methoden.
+
+        Returns:
+            fids der geänderten Rangierdatensätze.
         """
 
         rd_ids = set()
@@ -622,8 +652,12 @@ class Rangierplan:
         """
         Lok- bzw. Ersatzlokstatus gemäss Plugin-Ereignis aktualisieren.
 
-        :param ereignis:
-        :return: fid der geänderten Rangierdatensätze oder None, wenn das Ereignis keine Auswirkung hatte.
+        Args:
+            ereignis: Plugin-Ereignis.
+
+        Returns:
+            fids der geänderten Rangierdatensätze;
+            leer, wenn das Ereignis keine Auswirkung hatte.
         """
 
         rd_ids = set()
@@ -651,8 +685,12 @@ class Rangierplan:
         """
         Zugstatus gemäss Plugin-Ereignis aktualisieren.
 
-        :param ereignis:
-        :return: fid der geänderten Rangierdatensätze oder None, wenn das Ereignis keine Auswirkung hatte.
+        Args:
+            ereignis: Plugin-Ereignis.
+
+        Returns:
+            fids der geänderten Rangierdatensätze;
+            leer, wenn das Ereignis keine Auswirkung hatte.
         """
 
         rd_ids = set()
@@ -697,12 +735,21 @@ class RangiertabelleModell(QAbstractTableModel):
         self.rangierplan = Rangierplan(anlage, betrieb)
 
     def update(self):
+        """
+        Rangierplan neu berechnen und die Rangierzielliste aktualisieren.
+        """
         self.beginResetModel()
         self.rangierplan.update()
         self.rangierziele = list(self.rangierplan.rangierliste.keys())
         self.endResetModel()
 
     def plugin_ereignis(self, ereignis: Ereignis):
+        """
+        Rangiertabelle gemäss Plugin-Ereignis aktualisieren.
+
+        Args:
+            ereignis: Plugin-Ereignis.
+        """
         fids = self.rangierplan.plugin_ereignis(ereignis)
         self.emit_changes(ziele=fids)
 
@@ -712,9 +759,13 @@ class RangiertabelleModell(QAbstractTableModel):
         spalten: Iterable[str] | None = None,
     ):
         """
-        änderungen an den rangierdaten an den viewer melden
+        Änderungen an den Rangierdaten an den Viewer melden.
 
-        ruft das entsprechende qt-ereignis auf
+        Ruft das entsprechende Qt-Ereignis auf.
+
+        Args:
+            ziele: fid's der betroffenen Ziele; alle Zeilen, wenn None.
+            spalten: Namen der betroffenen Spalten; alle Spalten, wenn None.
         """
 
         if ziele:
@@ -757,16 +808,19 @@ class RangiertabelleModell(QAbstractTableModel):
         role: int = Qt.ItemDataRole.DisplayRole.value,
     ) -> Any:
         """
-        daten pro zelle ausgeben.
+        Daten pro Zelle ausgeben.
 
-        :param index: enthält spalte und zeile der gewünschten zelle
-        :param role: gewünschtes datenfeld:
-            - UserRole gibt die originaldaten aus (zum sortieren benötigt).
-            - DisplayRole gibt die daten formatiert als str oder int aus.
-            - CheckStateRole gibt an, ob ein zug am gleis steht.
-            - ForegroundRole färbt die eingefahrenen, ausgefahrenen und noch unsichtbaren züge unterschiedlich ein.
-            - TextAlignmentRole richtet den text aus.
-        :return: verschiedene
+        Args:
+            index: Enthält Spalte und Zeile der gewünschten Zelle.
+            role: Gewünschtes Datenfeld:
+                - UserRole gibt die Originaldaten aus (zum Sortieren benötigt).
+                - DisplayRole gibt die Daten formatiert als str oder int aus.
+                - CheckStateRole gibt an, ob ein Zug am Gleis steht.
+                - ForegroundRole färbt die eingefahrenen, ausgefahrenen und noch unsichtbaren Züge unterschiedlich ein.
+                - TextAlignmentRole richtet den Text aus.
+
+        Returns:
+            Verschiedene Qt-Daten.
         """
 
         if not index.isValid():
@@ -868,11 +922,12 @@ class RangiertabelleModell(QAbstractTableModel):
         role: int = Qt.ItemDataRole.DisplayRole.value,
     ) -> Any:
         """
-        gibt den text der kopfzeile und -spalte aus.
-        :param section: element-index
-        :param orientation: wahl zeile oder spalte
-        :param role: DisplayRole gibt den spaltentitel oder die zug-id aus.
-        :return:
+        Den Text der Kopfzeile und -spalte ausgeben.
+
+        Args:
+            section: Element-Index.
+            orientation: Wahl Zeile oder Spalte.
+            role: DisplayRole gibt den Spaltentitel oder die Zug-ID aus.
         """
         if role == Qt.ItemDataRole.DisplayRole:
             if orientation == Qt.Orientation.Horizontal:
@@ -1083,7 +1138,8 @@ class RangierplanWindow(QWidget):
         """
         Ausgewählten Rangiervorgang ermitteln.
 
-        :return: Rangiervorgang-Objekt oder None.
+        Returns:
+            Das Rangiervorgang-Objekt oder None.
         """
 
         try:
@@ -1102,9 +1158,9 @@ class RangierplanWindow(QWidget):
         """
         Fahrplan eines angewählten Zuges darstellen.
 
-        :param selected: nicht verwendet (die auswahl wird aus dem widget ausgelesen).
-        :param deselected: nicht verwendet
-        :return: None
+        Args:
+            selected: Nicht verwendet (die Auswahl wird aus dem Widget ausgelesen).
+            deselected: Nicht verwendet.
         """
 
         if rd := self.selected_rangiervorgang():
