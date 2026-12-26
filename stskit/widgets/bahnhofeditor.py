@@ -1,19 +1,8 @@
 from collections import Counter
+from collections.abc import Iterable, Mapping
 import logging
 import re
-from typing import (
-    Any,
-    Dict,
-    Iterable,
-    List,
-    Mapping,
-    Optional,
-    Sequence,
-    Set,
-    Tuple,
-    Union,
-    cast,
-)
+from typing import Any, cast
 
 import networkx as nx
 from PySide6 import QtCore, QtWidgets
@@ -23,11 +12,10 @@ from PySide6.QtCore import (
     QModelIndex,
     QItemSelection,
     QSortFilterProxyModel,
-    QItemSelectionModel,
     QStringListModel,
     QObject,
 )
-from PySide6.QtWidgets import QWidget, QAbstractItemView
+from PySide6.QtWidgets import QAbstractItemView
 
 from stskit.utils.observer import Observable
 from stskit.dispo.anlage import Anlage
@@ -45,32 +33,31 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
 
     The inheriting class must set the `_columns` and `_gleistyp` attributes in its constructor.
 
-    Attributes
-    ==========
+    Attributes:
 
-    - _gleistyp : BahnhofElement.Typ.GL or BahnhofElement.Typ.AGL, depending on which tree is edited.
-    - _columns : Column names displayed in the header row.
-        Supported column names are:
-        BahnhofElement.Typ.GL, 'Bs´, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF, BahnhofElement.Typ.AGL, BahnhofElement.Typ.ANST, 'Sperrung', 'Stil', 'Sichtbar', 'N'
-    - bahnhofgraph : BahnhofGraph instance to be edited.
-    - rows: List of Gl or Agl elements to be displayed in rows.
-        This is a sorted list of the dictionary keys of row_data.
-    - row_data: Element data to be displayed in rows.
-        The dictionary keys correspond to `rows`, without order.
-        Each value contains a dictionary where the key corresponds to the column name
-        and value the data to be displayed in the cell.
-    - changed: Indicates whether data have changed.
+        _gleistyp : BahnhofElement.Typ.GL or BahnhofElement.Typ.AGL, depending on which tree is edited.
+        _columns : Column names displayed in the header row.
+            Supported column names are:
+            BahnhofElement.Typ.GL, 'Bs´, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF, BahnhofElement.Typ.AGL, BahnhofElement.Typ.ANST, 'Sperrung', 'Stil', 'Sichtbar', 'N'
+        bahnhofgraph : BahnhofGraph instance to be edited.
+        rows: List of Gl or Agl elements to be displayed in rows.
+            This is a sorted list of the dictionary keys of row_data.
+        row_data: Element data to be displayed in rows.
+            The dictionary keys correspond to `rows`, without order.
+            Each value contains a dictionary where the key corresponds to the column name
+            and value the data to be displayed in the cell.
+        changed: Indicates whether data have changed.
     """
 
     def __init__(self, bahnhofgraph: BahnhofGraph, parent=None):
         super().__init__(parent)
 
-        self._columns: List[str] = []
+        self._columns: list[str] = []
         self._gleistyp: BahnhofElement.Typ = BahnhofElement.Typ.GL
         self.bahnhofgraph: BahnhofGraph = bahnhofgraph
-        self.row_data: Dict[BahnhofElement, Any] = {}
-        self.row_index: Dict[BahnhofElement, Tuple[Union[int, str], ...]] = {}
-        self.rows: List[BahnhofElement] = []
+        self.row_data: dict[BahnhofElement, Any] = {}
+        self.row_index: dict[BahnhofElement, tuple[int | str, ...]] = {}
+        self.rows: list[BahnhofElement] = []
         self.changed = False
 
     def update(self):
@@ -115,7 +102,7 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
         self.row_index = self.bahnhofgraph.hierarchical_index(elemente.keys())
         self.rows = list(elemente.keys())
 
-    def _get_index(self, element: BahnhofElement) -> Tuple[QModelIndex, QModelIndex]:
+    def _get_index(self, element: BahnhofElement) -> tuple[QModelIndex, QModelIndex]:
         """
         Returns the QModelIndex of the first and last rows corresponding to a given element.
 
@@ -126,7 +113,7 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
             element (BahnhofElement): The element for which to find the indexes.
 
         Returns:
-            Tuple[QModelIndex, QModelIndex]: A tuple containing the QModelIndex of the first and last rows.
+            tuple[QModelIndex, QModelIndex]: A tuple containing the QModelIndex of the first and last rows.
             The first index points to column 0, the second index to the last column.
 
         Raises:
@@ -259,22 +246,20 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
 
     def group_elements(
         self,
-        gleise: Set[BahnhofElement],
+        gleise: set[BahnhofElement],
         level: BahnhofElement.Typ,
-        element: Optional[str] = None,
-    ) -> Set[BahnhofElement]:
+        element: str | None = None,
+    ) -> set[BahnhofElement]:
         """
         Groups elements based on the given criteria.
 
-        :param gleise: Set of BahnhofElement objects to be grouped.
-        :type gleise: Set[BahnhofElement]
-        :param level: Level at which to perform the grouping.
-        :type level: str
-        :param element: Optional parameter specifying the specific element to group by; if None, the most common element is used.
-        :type element: Optional[str]
+        Args:
+            gleise: Set of BahnhofElement objects to be grouped.
+            level: Level at which to perform the grouping.
+            element: Optional parameter specifying the specific element to group by; if None, the most common element is used.
 
-        :return: Set of BahnhofElement objects (Gl or Agl) that were replaced or inserted.
-        :rtype: Set[BahnhofElement]
+        Returns:
+            Set of BahnhofElement objects (Gl or Agl) that were replaced or inserted.
         """
 
         if element is None:
@@ -293,9 +278,9 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
 
     def ungroup_elements(
         self,
-        elements: Set[BahnhofElement],
+        elements: set[BahnhofElement],
         level: BahnhofElement.Typ,
-    ) -> Set[BahnhofElement]:
+    ) -> set[BahnhofElement]:
         """
         Ungroups elements based on a given level.
 
@@ -303,11 +288,11 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
         if the corresponding parent does not exist in the bahnhofgraph.
 
         Parameters:
-            elements (Set[BahnhofElement]): A set of BahnhofElement objects to be ungrouped.
+            elements (set[BahnhofElement]): A set of BahnhofElement objects to be ungrouped.
             level (str): The level at which to create new BahnhofElement objects.
 
         Returns:
-            Set[BahnhofElement]: A set containing the new BahnhofElement objects that were created and added to the bahnhofgraph.
+            set[BahnhofElement]: A set containing the new BahnhofElement objects that were created and added to the bahnhofgraph.
 
         This method modifies the bahnhofgraph by replacing parent-child relationships as necessary. If no replacements are made, an empty set is returned.
         """
@@ -433,7 +418,7 @@ class AnschlussEditorModel(AbstractBahnhofEditorModel):
     def __init__(self, bahnhofgraph: BahnhofGraph, parent=None):
         super().__init__(bahnhofgraph, parent)
 
-        self._columns: List[str] = [
+        self._columns: list[str] = [
             BahnhofElement.Typ.AGL,
             BahnhofElement.Typ.ANST,
             "Sperrung",
@@ -463,7 +448,7 @@ class BahnhofEditorModel(AbstractBahnhofEditorModel):
     def __init__(self, bahnhofgraph: BahnhofGraph, parent=None):
         super().__init__(bahnhofgraph, parent)
 
-        self._columns: List[str] = [
+        self._columns: list[str] = [
             BahnhofElement.Typ.GL,
             BahnhofElement.Typ.BS,
             BahnhofElement.Typ.BFT,
@@ -476,7 +461,7 @@ class BahnhofEditorModel(AbstractBahnhofEditorModel):
 class BahnhofEditorFilterProxy(QSortFilterProxyModel):
     def __init__(self, parent):
         super().__init__(parent)
-        self.filter_text: Optional[str] = None
+        self.filter_text: str | None = None
 
     def _get_source_model(self):
         model = self.sourceModel()
@@ -613,7 +598,7 @@ class BahnhofEditor(QObject):
         self.adjust_geometry()
         self.in_update = False
 
-    def update_lists_and_states(self, levels: Optional[Set[BahnhofElement.Typ]] = None):
+    def update_lists_and_states(self, levels: set[BahnhofElement.Typ] | None = None):
         """
         Fully update the widgets based on the current state of self.bahnhofgraph.
         """
@@ -649,7 +634,7 @@ class BahnhofEditor(QObject):
 
     def update_lists(
         self,
-        levels: Set[BahnhofElement.Typ] | None = None,
+        levels: set[BahnhofElement.Typ] | None = None,
     ) -> None:
         """
         Update the lists of the combo boxes according to the current selection..
@@ -755,7 +740,7 @@ class BahnhofEditor(QObject):
         self.agl_table_model.changed = False
         self.changed_Event.notify()
 
-    def get_gl_selection(self) -> Set[BahnhofElement]:
+    def get_gl_selection(self) -> set[BahnhofElement]:
         """
         Gibt die aktuell ausgewählten Gleise zurück.
 
@@ -773,7 +758,7 @@ class BahnhofEditor(QObject):
 
         return selection
 
-    def get_agl_selection(self) -> Set[BahnhofElement]:
+    def get_agl_selection(self) -> set[BahnhofElement]:
         """
         Gibt die aktuell ausgewählten Anschlussgleise zurück.
 
@@ -1033,7 +1018,7 @@ class BahnhofEditor(QObject):
         )
         self.ui.anst_rename_button.setEnabled(en)
 
-    def group_elements(self, level: BahnhofElement.Typ, element: Optional[str] = None):
+    def group_elements(self, level: BahnhofElement.Typ, element: str | None = None):
         """
         Gruppiert die ausgewählten Elemente zu einer übergeordneten Gruppe.
         """
