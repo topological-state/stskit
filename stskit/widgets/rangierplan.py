@@ -2,19 +2,10 @@
 Qt-Fenster Rangierplan
 """
 
+from __future__ import annotations
+from collections.abc import Iterable
 from dataclasses import dataclass, field
-from typing import (
-    Any,
-    Dict,
-    Iterable,
-    List,
-    Mapping,
-    Optional,
-    Sequence,
-    Set,
-    Tuple,
-    Union,
-)
+from typing import Any
 
 from PySide6 import QtCore
 from PySide6.QtCore import (
@@ -358,29 +349,29 @@ class Rangiervorgang:
     """
 
     vorgang: str = ""
-    zid: Optional[int] = None
+    zid: int | None = None
     name: str = ""
     von: str = ""
     nach: str = ""
 
-    fid: Optional[ZielLabelType] = None
+    fid: ZielLabelType | None = None
     gleis: str = ""
     plan: str = ""
-    p_an: Union[int, float] = 0
-    p_ab: Optional[Union[int, float]] = 0
-    v_an: Union[int, float] = 0
-    v_ab: Union[int, float] = 0
-    t_an: Union[int, float] = 0
-    t_erledigt: Union[int, float] = 0
+    p_an: float | int = 0
+    p_ab: float | int | None = 0
+    v_an: float | int = 0
+    v_ab: float | int = 0
+    t_an: float | int = 0
+    t_erledigt: float | int = 0
 
     zug_status: Zugstatus = field(default_factory=Zugstatus)
     # die lok-id wird erst beim abkuppeln bekannt
-    lok_zid: Optional[int] = None
-    lok_nach: Optional[str] = None
+    lok_zid: int | None = None
+    lok_nach: str | None = None
     lok_status: Lokstatus = field(default_factory=Lokstatus)
     # die ersatzlok wird erst bei der abfrage bekannt
-    ersatzlok_zid: Optional[int] = None
-    ersatzlok_von: Optional[str] = None
+    ersatzlok_zid: int | None = None
+    ersatzlok_von: str | None = None
     ersatzlok_status: Lokstatus = field(default_factory=Lokstatus)
 
 
@@ -388,15 +379,15 @@ class Rangierplan:
     def __init__(self, anlage: Anlage, betrieb: Betrieb):
         self.anlage = anlage
         self.betrieb: Betrieb = betrieb
-        self.rangierliste: Dict[ZielLabelType, Rangiervorgang] = {}
+        self.rangierliste: dict[ZielLabelType, Rangiervorgang] = {}
         # zugname, zid
-        self.loks: Dict[str, int] = {}
+        self.loks: dict[str, int] = {}
         # zugname, zid
-        self.ersatzloks: Dict[str, int] = {}
+        self.ersatzloks: dict[str, int] = {}
         # lok-zid, key of rangierliste (loks und ersatzloks)
-        self.lok_index: Dict[int, ZielLabelType] = {}
+        self.lok_index: dict[int, ZielLabelType] = {}
         # zug-zid, keys of rangierliste
-        self.zug_index: Dict[int, Set[ZielLabelType]] = {}
+        self.zug_index: dict[int, set[ZielLabelType]] = {}
 
     def update(self):
         """
@@ -534,7 +525,8 @@ class Rangierplan:
                 except KeyError:
                     pass
                 else:
-                    self.lok_index[rd.lok_zid] = fid
+                    if rd.lok_zid is not None:
+                        self.lok_index[rd.lok_zid] = fid
             if rd.lok_zid is not None:
                 rd.lok_status.update_von_zug(self.anlage.zuggraph.nodes[rd.lok_zid])
 
@@ -545,7 +537,8 @@ class Rangierplan:
                 except KeyError:
                     pass
                 else:
-                    self.lok_index[rd.ersatzlok_zid] = fid
+                    if rd.ersatzlok_zid is not None:
+                        self.lok_index[rd.ersatzlok_zid] = fid
             if rd.ersatzlok_zid is not None:
                 rd.ersatzlok_status.update_von_zug(
                     self.anlage.zuggraph.nodes[rd.ersatzlok_zid]
@@ -609,7 +602,7 @@ class Rangierplan:
                 zug_name = " ".join(parts[1:])
                 self.ersatzloks[zug_name] = zid
 
-    def plugin_ereignis(self, ereignis: Ereignis) -> Set[ZielLabelType]:
+    def plugin_ereignis(self, ereignis: Ereignis) -> set[ZielLabelType]:
         """
         Lokstatus nach Plugin-Ereignis aktualisieren.
 
@@ -625,7 +618,7 @@ class Rangierplan:
 
         return rd_ids
 
-    def lok_ereignis(self, ereignis: Ereignis) -> Set[ZielLabelType]:
+    def lok_ereignis(self, ereignis: Ereignis) -> set[ZielLabelType]:
         """
         Lok- bzw. Ersatzlokstatus gemäss Plugin-Ereignis aktualisieren.
 
@@ -654,7 +647,7 @@ class Rangierplan:
 
         return rd_ids
 
-    def zug_ereignis(self, ereignis: Ereignis) -> Set[ZielLabelType]:
+    def zug_ereignis(self, ereignis: Ereignis) -> set[ZielLabelType]:
         """
         Zugstatus gemäss Plugin-Ereignis aktualisieren.
 
@@ -686,7 +679,7 @@ class RangiertabelleModell(QAbstractTableModel):
     def __init__(self, anlage: Anlage, betrieb: Betrieb):
         super().__init__()
 
-        self._columns: List[str] = [
+        self._columns: list[str] = [
             "Zug",
             "Von",
             "An",
@@ -700,7 +693,7 @@ class RangiertabelleModell(QAbstractTableModel):
             "E von",
             "E Status",
         ]
-        self.rangierziele: List[ZielLabelType] = []
+        self.rangierziele: list[ZielLabelType] = []
         self.rangierplan = Rangierplan(anlage, betrieb)
 
     def update(self):
@@ -715,8 +708,8 @@ class RangiertabelleModell(QAbstractTableModel):
 
     def emit_changes(
         self,
-        ziele: Optional[Iterable[ZielLabelType]] = None,
-        spalten: Optional[Iterable[str]] = None,
+        ziele: Iterable[ZielLabelType] | None = None,
+        spalten: Iterable[str] | None = None,
     ):
         """
         änderungen an den rangierdaten an den viewer melden
@@ -925,7 +918,7 @@ class RangiertabelleFilterProxy(QSortFilterProxyModel):
         if self.simzeit <= 0:
             return True
 
-        rangiertabelle_modell: Optional[RangiertabelleModell] = None
+        rangiertabelle_modell: RangiertabelleModell | None = None
         while rangiertabelle_modell is None:
             source = self.sourceModel()
             if isinstance(source, RangiertabelleModell):
@@ -1086,7 +1079,7 @@ class RangierplanWindow(QWidget):
     def suche_loeschen_clicked(self):
         self.ui.suche_zug_edit.clear()
 
-    def selected_rangiervorgang(self) -> Optional[Rangiervorgang]:
+    def selected_rangiervorgang(self) -> Rangiervorgang | None:
         """
         Ausgewählten Rangiervorgang ermitteln.
 
