@@ -3,10 +3,30 @@ Qt-Fenster Rangierplan
 """
 
 from dataclasses import dataclass, field
-from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Set, Tuple, Union
+from typing import (
+    Any,
+    Dict,
+    Iterable,
+    List,
+    Mapping,
+    Optional,
+    Sequence,
+    Set,
+    Tuple,
+    Union,
+)
 
 from PySide6 import QtCore
-from PySide6.QtCore import Slot, QModelIndex, QSortFilterProxyModel, QItemSelectionModel, QAbstractTableModel, Qt
+from PySide6.QtCore import (
+    Slot,
+    QModelIndex,
+    QPersistentModelIndex,
+    QSortFilterProxyModel,
+    QItemSelection,
+    QItemSelectionModel,
+    QAbstractTableModel,
+    Qt,
+)
 from PySide6.QtGui import QColor, QKeySequence, QShortcut
 from PySide6.QtWidgets import QWidget, QAbstractItemView
 
@@ -32,40 +52,45 @@ class Lokstatus:
     Die Gleisfehlerwarnung überlagert den Fahrzustand.
     """
 
-    WERTEBEREICH = {"unbekannt",  # zustand unbekannt
-                    "gleisfehler",  # lokgleis stimmt nicht mit zuggleis überein (können wir das erkennen?)
-                    "unsichtbar",  # zug ist noch nicht im stellwerk
-                    "unterwegs",  # zug/lok fährt
-                    "halt",  # zug/lok hält vor signal oder sonstwo
-                    "am gleis",  # zug ist am gleis, wo der rangiervorgang stattfinden soll
-                    "erledigt"}
+    WERTEBEREICH = {
+        "unbekannt",  # zustand unbekannt
+        "gleisfehler",  # lokgleis stimmt nicht mit zuggleis überein (können wir das erkennen?)
+        "unsichtbar",  # zug ist noch nicht im stellwerk
+        "unterwegs",  # zug/lok fährt
+        "halt",  # zug/lok hält vor signal oder sonstwo
+        "am gleis",  # zug ist am gleis, wo der rangiervorgang stattfinden soll
+        "erledigt",
+    }
 
-    DARSTELLUNGSTEXT = {"unbekannt": "",
-                        "gleisfehler": "Gleisfehler",
-                        "unsichtbar": "",
-                        "unterwegs": "unterwegs",
-                        "halt": "Halt",
-                        "am gleis": "am Gleis",
-                        "erledigt": "erledigt"}
+    DARSTELLUNGSTEXT = {
+        "unbekannt": "",
+        "gleisfehler": "Gleisfehler",
+        "unsichtbar": "",
+        "unterwegs": "unterwegs",
+        "halt": "Halt",
+        "am gleis": "am Gleis",
+        "erledigt": "erledigt",
+    }
 
     # SVG colors: https://www.w3.org/TR/SVG11/types.html#ColorKeywords
-    DARSTELLUNGSFARBE = {"unbekannt": QColor("white"),
-                         "gleisfehler": QColor("orangered"),
-                         "unsichtbar": QColor("white"),
-                         "unterwegs": QColor("limegreen"),
-                         "halt": QColor("tomato"),
-                         "am gleis": QColor("skyblue"),
-                         "erledigt": QColor("gray")}
+    DARSTELLUNGSFARBE = {
+        "unbekannt": QColor("white"),
+        "gleisfehler": QColor("orangered"),
+        "unsichtbar": QColor("white"),
+        "unterwegs": QColor("limegreen"),
+        "halt": QColor("tomato"),
+        "am gleis": QColor("skyblue"),
+        "erledigt": QColor("gray"),
+    }
 
     EREIGNIS_STATUS_MAP = {
-        'einfahrt': 'unterwegs',
-        'ausfahrt': 'erledigt',
-        'ankunft': 'am gleis',
-        'abfahrt': 'unterwegs',
-        'rothalt': 'halt',
-        'wurdegruen': 'unterwegs',
-        'kuppeln': 'erledigt'
-
+        "einfahrt": "unterwegs",
+        "ausfahrt": "erledigt",
+        "ankunft": "am gleis",
+        "abfahrt": "unterwegs",
+        "rothalt": "halt",
+        "wurdegruen": "unterwegs",
+        "kuppeln": "erledigt",
     }
 
     def __init__(self):
@@ -167,7 +192,7 @@ class Lokstatus:
         if self.status in {"erledigt"}:
             pass
         else:
-            status = self.EREIGNIS_STATUS_MAP.get(ereignis.art, '')
+            status = self.EREIGNIS_STATUS_MAP.get(ereignis.art, "")
             if status:
                 self.status = status
 
@@ -189,37 +214,43 @@ class Zugstatus:
     Status des rangierenden Zuges
     """
 
-    WERTEBEREICH = {"unbekannt",
-                    "unsichtbar",
-                    "unterwegs",
-                    "halt",
-                    "am gleis",
-                    "bereit",
-                    "erledigt"}
+    WERTEBEREICH = {
+        "unbekannt",
+        "unsichtbar",
+        "unterwegs",
+        "halt",
+        "am gleis",
+        "bereit",
+        "erledigt",
+    }
 
-    DARSTELLUNGSTEXT = {"unbekannt": "",
-                        "unsichtbar": "",
-                        "unterwegs": "Fahrt",
-                        "halt": "Halt",
-                        "am gleis": "am Gleis",
-                        "bereit": "bereit",
-                        "erledigt": "erledigt"}
+    DARSTELLUNGSTEXT = {
+        "unbekannt": "",
+        "unsichtbar": "",
+        "unterwegs": "Fahrt",
+        "halt": "Halt",
+        "am gleis": "am Gleis",
+        "bereit": "bereit",
+        "erledigt": "erledigt",
+    }
 
-    DARSTELLUNGSFARBE = {"unbekannt": QColor("white"),
-                         "unsichtbar": QColor("white"),
-                         "bereit": QColor("khaki"),
-                         "unterwegs": QColor("limegreen"),
-                         "halt": QColor("tomato"),
-                         "am gleis": QColor("skyblue"),
-                         "erledigt": QColor("gray")}
+    DARSTELLUNGSFARBE = {
+        "unbekannt": QColor("white"),
+        "unsichtbar": QColor("white"),
+        "bereit": QColor("khaki"),
+        "unterwegs": QColor("limegreen"),
+        "halt": QColor("tomato"),
+        "am gleis": QColor("skyblue"),
+        "erledigt": QColor("gray"),
+    }
 
     EREIGNIS_STATUS_MAP = {
-        'einfahrt': 'unterwegs',
-        'ausfahrt': 'erledigt',
-        'ankunft': 'unterwegs', # ausser ankunft am zielgleis -> am gleis
-        'abfahrt': 'unterwegs', # ausser abfahrt vom zielgleis -> bereit oder erledigt
-        'rothalt': 'halt',
-        'wurdegruen': 'unterwegs',
+        "einfahrt": "unterwegs",
+        "ausfahrt": "erledigt",
+        "ankunft": "unterwegs",  # ausser ankunft am zielgleis -> am gleis
+        "abfahrt": "unterwegs",  # ausser abfahrt vom zielgleis -> bereit oder erledigt
+        "rothalt": "halt",
+        "wurdegruen": "unterwegs",
     }
 
     def __init__(self):
@@ -268,22 +299,21 @@ class Zugstatus:
         self.status = status
         return self.status
 
-
     def update_von_ereignis(self, ereignis: Ereignis, plangleis: str) -> str:
         if self.status in {"erledigt"}:
             return self.status
 
-        status = self.EREIGNIS_STATUS_MAP.get(ereignis.art, '')
+        status = self.EREIGNIS_STATUS_MAP.get(ereignis.art, "")
 
-        if ereignis.art == 'ankunft':
+        if ereignis.art == "ankunft":
             self._letztes_gleis = ereignis.plangleis
             if ereignis.amgleis and ereignis.plangleis == plangleis:
-                status = 'am gleis'
-        elif ereignis.art == 'abfahrt' and self._letztes_gleis == plangleis:
+                status = "am gleis"
+        elif ereignis.art == "abfahrt" and self._letztes_gleis == plangleis:
             if ereignis.amgleis:
-                status = 'bereit'
+                status = "bereit"
             else:
-                status = 'erledigt'
+                status = "erledigt"
 
         if status:
             self.status = status
@@ -328,16 +358,16 @@ class Rangiervorgang:
     """
 
     vorgang: str = ""
-    zid: int = None
+    zid: Optional[int] = None
     name: str = ""
     von: str = ""
     nach: str = ""
 
-    fid: ZielLabelType = None
+    fid: Optional[ZielLabelType] = None
     gleis: str = ""
     plan: str = ""
     p_an: Union[int, float] = 0
-    p_ab: Union[int, float] = 0
+    p_ab: Optional[Union[int, float]] = 0
     v_an: Union[int, float] = 0
     v_ab: Union[int, float] = 0
     t_an: Union[int, float] = 0
@@ -383,10 +413,9 @@ class Rangierplan:
         self.zuege_suchen()
         self.zuege_aktualisieren()
 
-    def _vorang_erstellen(self,
-                          zug: ZugGraphNode,
-                          ziel: ZielGraphNode,
-                          **kwargs) -> Rangiervorgang:
+    def _vorang_erstellen(
+        self, zug: ZugGraphNode, ziel: ZielGraphNode, **kwargs
+    ) -> Rangiervorgang:
         """
         unveraenderliche attribute einmalig initialisieren
         :param zug:
@@ -436,12 +465,17 @@ class Rangierplan:
                 zug = self.anlage.zuggraph.nodes[fid.zid]
                 rd = self._vorang_erstellen(zug, ziel, vorgang="Lokwechsel")
                 # anhand der enr herausfinden, welches die ersatzlok ist!
-                abstellgleise = {enr: self.anlage.bahnhofgraph.find_gleis_enr(enr) or
-                                      BahnhofElement(BahnhofElement.Typ.AGL, f"({enr})")
-                                      for enr in enrs}
-                typen = {enr: self.anlage.signalgraph.nodes[enr]['typ']
-                              if self.anlage.signalgraph.has_node(enr) else 999
-                              for enr in enrs}
+                abstellgleise = {
+                    enr: self.anlage.bahnhofgraph.find_gleis_enr(enr)
+                    or BahnhofElement(BahnhofElement.Typ.AGL, f"({enr})")
+                    for enr in enrs
+                }
+                typen = {
+                    enr: self.anlage.signalgraph.nodes[enr]["typ"]
+                    if self.anlage.signalgraph.has_node(enr)
+                    else 999
+                    for enr in enrs
+                }
                 sortierte_enrs = sorted(enrs, key=lambda enr: typen[enr])
 
                 for enr, renr in zip(sortierte_enrs, reversed(sortierte_enrs)):
@@ -513,13 +547,20 @@ class Rangierplan:
                 else:
                     self.lok_index[rd.ersatzlok_zid] = fid
             if rd.ersatzlok_zid is not None:
-                rd.ersatzlok_status.update_von_zug(self.anlage.zuggraph.nodes[rd.ersatzlok_zid])
+                rd.ersatzlok_status.update_von_zug(
+                    self.anlage.zuggraph.nodes[rd.ersatzlok_zid]
+                )
                 self.gleisfehler_pruefen(rd)
 
             if rd.t_erledigt == 0:
-                if (rd.zug_status.status == "erledigt" and
-                        (rd.lok_zid is None or rd.lok_status.status == "erledigt") and
-                        (rd.ersatzlok_zid is None or rd.ersatzlok_status.status == "erledigt")):
+                if (
+                    rd.zug_status.status == "erledigt"
+                    and (rd.lok_zid is None or rd.lok_status.status == "erledigt")
+                    and (
+                        rd.ersatzlok_zid is None
+                        or rd.ersatzlok_status.status == "erledigt"
+                    )
+                ):
                     rd.t_erledigt = self.anlage.simzeit_minuten
 
     def gleisfehler_pruefen(self, rd: Rangiervorgang):
@@ -601,15 +642,15 @@ class Rangierplan:
             return rd_ids
 
         if ereignis.zid in self.loks.values():
-            if rd.lok_status.status != 'erledigt':
+            if rd.lok_status.status != "erledigt":
                 rd.lok_status.update_von_ereignis(ereignis)
                 rd_ids.add(fid)
         elif ereignis.zid in self.ersatzloks.values():
-            if rd.ersatzlok_status.status != 'erledigt':
+            if rd.ersatzlok_status.status != "erledigt":
                 rd.ersatzlok_status.update_von_ereignis(ereignis)
                 rd_ids.add(fid)
-        if rd_ids and ereignis.art == 'kuppeln':
-            rd.zug_status.status = 'erledigt'
+        if rd_ids and ereignis.art == "kuppeln":
+            rd.zug_status.status = "erledigt"
 
         return rd_ids
 
@@ -630,11 +671,12 @@ class Rangierplan:
 
         for fid in fids:
             rd = self.rangierliste[fid]
-            if rd.zug_status.status != 'erledigt':
+            if rd.zug_status.status != "erledigt":
                 rd.zug_status.update_von_ereignis(ereignis, rd.plan)
                 rd_ids.add(fid)
 
         return rd_ids
+
 
 class RangiertabelleModell(QAbstractTableModel):
     """
@@ -644,18 +686,20 @@ class RangiertabelleModell(QAbstractTableModel):
     def __init__(self, anlage: Anlage, betrieb: Betrieb):
         super().__init__()
 
-        self._columns: List[str] = ['Zug',
-                                    'Von',
-                                    'An',
-                                    'Ab',
-                                    'Gleis',
-                                    'Status',
-                                    'VAn',
-                                    'Vorgang',
-                                    'L nach',
-                                    'L Status',
-                                    'E von',
-                                    'E Status']
+        self._columns: List[str] = [
+            "Zug",
+            "Von",
+            "An",
+            "Ab",
+            "Gleis",
+            "Status",
+            "VAn",
+            "Vorgang",
+            "L nach",
+            "L Status",
+            "E von",
+            "E Status",
+        ]
         self.rangierziele: List[ZielLabelType] = []
         self.rangierplan = Rangierplan(anlage, betrieb)
 
@@ -669,7 +713,11 @@ class RangiertabelleModell(QAbstractTableModel):
         fids = self.rangierplan.plugin_ereignis(ereignis)
         self.emit_changes(ziele=fids)
 
-    def emit_changes(self, ziele: Optional[Iterable[ZielLabelType]] = None, spalten: Optional[Iterable[str]] = None):
+    def emit_changes(
+        self,
+        ziele: Optional[Iterable[ZielLabelType]] = None,
+        spalten: Optional[Iterable[str]] = None,
+    ):
         """
         änderungen an den rangierdaten an den viewer melden
 
@@ -687,7 +735,9 @@ class RangiertabelleModell(QAbstractTableModel):
 
         if spalten:
             spalten = set(spalten)
-            cols = [col for col, spalte in enumerate(self._columns) if spalte in spalten]
+            cols = [
+                col for col, spalte in enumerate(self._columns) if spalte in spalten
+            ]
             col_min = min(cols)
             col_max = max(cols)
         else:
@@ -698,13 +748,21 @@ class RangiertabelleModell(QAbstractTableModel):
         index2 = self.index(row_max, col_max)
         self.dataChanged.emit(index1, index2)
 
-    def columnCount(self, parent: QModelIndex = ...) -> int:
+    def columnCount(
+        self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
+    ) -> int:
         return len(self._columns)
 
-    def rowCount(self, parent: QModelIndex = ...) -> int:
+    def rowCount(
+        self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
+    ) -> int:
         return len(self.rangierziele)
 
-    def data(self, index: QModelIndex, role: int = ...) -> Any:
+    def data(
+        self,
+        index: QModelIndex | QPersistentModelIndex,
+        role: int = Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
         """
         daten pro zelle ausgeben.
 
@@ -728,89 +786,94 @@ class RangiertabelleModell(QAbstractTableModel):
         except (IndexError, KeyError):
             return None
 
-        if role == Qt.UserRole:
-            if col == 'ID':
+        if role == Qt.ItemDataRole.UserRole:
+            if col == "ID":
                 return rd.zid
-            elif col == 'Zug':
+            elif col == "Zug":
                 return rd.name
-            elif col == 'Von':
+            elif col == "Von":
                 return rd.von
-            elif col == 'An':
+            elif col == "An":
                 return rd.t_an
-            elif col == 'Ab':
+            elif col == "Ab":
                 return rd.p_ab
-            elif col == 'Gleis':
+            elif col == "Gleis":
                 return rd.gleis
-            elif col == 'Status':
+            elif col == "Status":
                 return rd.zug_status.status
-            elif col == 'VAn':
+            elif col == "VAn":
                 return rd.v_an
-            elif col == 'Vorgang':
+            elif col == "Vorgang":
                 return rd.vorgang
-            elif col == 'L nach':
+            elif col == "L nach":
                 return rd.lok_nach
-            elif col == 'L Status':
+            elif col == "L Status":
                 return rd.lok_status.status
-            elif col == 'E von':
+            elif col == "E von":
                 return rd.ersatzlok_von
-            elif col == 'E Status':
+            elif col == "E Status":
                 return rd.ersatzlok_status.status
             else:
                 return None
 
-        if role == Qt.DisplayRole:
-            if col == 'ID':
+        if role == Qt.ItemDataRole.DisplayRole:
+            if col == "ID":
                 return rd.zid
-            elif col == 'Zug':
+            elif col == "Zug":
                 return rd.name
-            elif col == 'Von':
+            elif col == "Von":
                 return rd.von
-            elif col == 'An':
+            elif col == "An":
                 return format_minutes(rd.t_an)
-            elif col == 'Ab':
+            elif col == "Ab":
                 if rd.p_ab is not None:
                     return format_minutes(rd.p_ab)
-            elif col == 'Gleis':
+            elif col == "Gleis":
                 return rd.gleis
-            elif col == 'Status':
+            elif col == "Status":
                 return str(rd.zug_status)
-            elif col == 'VAn':
+            elif col == "VAn":
                 return format_verspaetung(rd.v_an)
-            elif col == 'Vorgang':
+            elif col == "Vorgang":
                 return rd.vorgang
-            elif col == 'L nach':
+            elif col == "L nach":
                 return rd.lok_nach
-            elif col == 'L Status':
+            elif col == "L Status":
                 return str(rd.lok_status)
-            elif col == 'E von':
+            elif col == "E von":
                 if rd.ersatzlok_von is not None:
                     return rd.ersatzlok_von
-            elif col == 'E Status':
+            elif col == "E Status":
                 return str(rd.ersatzlok_status)
             else:
                 return None
 
-        elif role == Qt.ForegroundRole:
+        elif role == Qt.ItemDataRole.ForegroundRole:
             # rgb = self.zugschema.zugfarbe_rgb(zug)
             # farbe = QtGui.QColor(*rgb)
 
-            if col == 'ID':
+            if col == "ID":
                 return None
-            elif col == 'Status':
+            elif col == "Status":
                 return rd.zug_status.qt_farbe
-            elif col == 'L Status':
+            elif col == "L Status":
                 return rd.lok_status.qt_farbe
-            elif col == 'E Status':
+            elif col == "E Status":
                 return rd.ersatzlok_status.qt_farbe
             else:
                 return None
 
-        elif role == Qt.TextAlignmentRole:
-            return Qt.AlignHCenter + Qt.AlignVCenter
+        elif role == Qt.ItemDataRole.TextAlignmentRole:
+            return Qt.AlignmentFlag.AlignHCenter + Qt.AlignmentFlag.AlignVCenter
 
         return None
 
-    def headerData(self, section: int, orientation: Qt.Orientation, role: int = ...) -> Any:
+    def headerData(
+        self,
+        section: int,
+        orientation: Qt.Orientation,
+        role: int = Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
         """
         gibt den text der kopfzeile und -spalte aus.
         :param section: element-index
@@ -818,18 +881,17 @@ class RangiertabelleModell(QAbstractTableModel):
         :param role: DisplayRole gibt den spaltentitel oder die zug-id aus.
         :return:
         """
-        if role == Qt.DisplayRole:
-            if orientation == Qt.Horizontal:
+        if role == Qt.ItemDataRole.DisplayRole:
+            if orientation == Qt.Orientation.Horizontal:
                 return self._columns[section]
-            elif orientation == Qt.Vertical:
+            elif orientation == Qt.Orientation.Vertical:
                 return self.rangierziele[section]
 
         return None
 
 
 class RangiertabelleFilterProxy(QSortFilterProxyModel):
-
-    def __init__(self, parent=...):
+    def __init__(self, parent=None):
         super().__init__(parent)
         self._simzeit: int = 0
         self._vorlaufzeit: int = 60
@@ -913,22 +975,31 @@ class RangierplanWindow(QWidget):
 
         self.setWindowTitle("Rangierplan")
 
-        self.rangiertabelle_modell = RangiertabelleModell(zentrale.anlage, zentrale.betrieb)
-        self.rangiertabelle_modell.zugschema = self.zentrale.anlage.zugschema
+        self.rangiertabelle_modell = RangiertabelleModell(
+            zentrale.anlage, zentrale.betrieb
+        )
 
         self.rangiertabelle_sort_filter = RangiertabelleFilterProxy(self)
         self.rangiertabelle_sort_filter.setSourceModel(self.rangiertabelle_modell)
-        self.rangiertabelle_sort_filter.setSortRole(Qt.UserRole)
+        self.rangiertabelle_sort_filter.setSortRole(Qt.ItemDataRole.UserRole)
         self.ui.zugliste_view.setModel(self.rangiertabelle_sort_filter)
         self.ui.zugliste_view.selectionModel().selectionChanged.connect(
-            self.zugliste_selection_changed)
-        self.ui.zugliste_view.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.ui.zugliste_view.setSelectionBehavior(QAbstractItemView.SelectRows)
-        self.ui.zugliste_view.sortByColumn(self.rangiertabelle_modell._columns.index('An'), QtCore.Qt.AscendingOrder)
+            self.zugliste_selection_changed
+        )
+        self.ui.zugliste_view.setSelectionMode(
+            QAbstractItemView.SelectionMode.SingleSelection
+        )
+        self.ui.zugliste_view.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
+        self.ui.zugliste_view.sortByColumn(
+            self.rangiertabelle_modell._columns.index("An"),
+            QtCore.Qt.SortOrder.AscendingOrder,
+        )
         self.ui.zugliste_view.setSortingEnabled(True)
-        self.toggle_lok_status_shortcut = QShortcut(QKeySequence('L'), self)
+        self.toggle_lok_status_shortcut = QShortcut(QKeySequence("L"), self)
         self.toggle_lok_status_shortcut.activated.connect(self.toggle_lok_status)
-        self.toggle_ersatz_status_shortcut = QShortcut(QKeySequence('E'), self)
+        self.toggle_ersatz_status_shortcut = QShortcut(QKeySequence("E"), self)
         self.toggle_ersatz_status_shortcut.activated.connect(self.toggle_ersatz_status)
 
         self.ui.vorlaufzeit_spin.setValue(self.rangiertabelle_sort_filter.vorlaufzeit)
@@ -940,10 +1011,14 @@ class RangierplanWindow(QWidget):
         self.ui.suche_loeschen_button.clicked.connect(self.suche_loeschen_clicked)
 
         self.fahrplan_modell = FahrplanModell(zentrale.anlage, zentrale.betrieb)
-        self.fahrplan_modell._columns = ['An', 'VAn', 'Gleis', 'Flags']
+        self.fahrplan_modell._columns = ["An", "VAn", "Gleis", "Flags"]
         self.ui.fahrplan_view.setModel(self.fahrplan_modell)
-        self.ui.fahrplan_view.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.ui.fahrplan_view.setSelectionBehavior(QAbstractItemView.SelectRows)
+        self.ui.fahrplan_view.setSelectionMode(
+            QAbstractItemView.SelectionMode.SingleSelection
+        )
+        self.ui.fahrplan_view.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
         self.ui.fahrplan_view.verticalHeader().setVisible(False)
 
         self.ui.splitter.setSizes([800, 200])
@@ -968,14 +1043,18 @@ class RangierplanWindow(QWidget):
     @Slot()
     def vorlaufzeit_changed(self):
         try:
-            self.rangiertabelle_sort_filter.vorlaufzeit = self.ui.vorlaufzeit_spin.value()
+            self.rangiertabelle_sort_filter.vorlaufzeit = (
+                self.ui.vorlaufzeit_spin.value()
+            )
         except ValueError:
             pass
 
     @Slot()
     def nachlaufzeit_changed(self):
         try:
-            self.rangiertabelle_sort_filter.nachlaufzeit = self.ui.nachlaufzeit_spin.value()
+            self.rangiertabelle_sort_filter.nachlaufzeit = (
+                self.ui.nachlaufzeit_spin.value()
+            )
         except ValueError:
             pass
 
@@ -987,13 +1066,18 @@ class RangierplanWindow(QWidget):
 
         column = self.rangiertabelle_modell._columns.index("Zug")
         start = self.rangiertabelle_sort_filter.index(0, column)
-        matches = self.rangiertabelle_sort_filter.match(start, Qt.DisplayRole, text, 1, Qt.MatchContains)
+        matches = self.rangiertabelle_sort_filter.match(
+            start, Qt.ItemDataRole.DisplayRole, text, 1, Qt.MatchFlag.MatchContains
+        )
 
         for index in matches:
             if index.column() == column:
                 self.ui.zugliste_view.selectionModel().clear()
-                self.ui.zugliste_view.selectionModel().select(index, QItemSelectionModel.SelectionFlag.Select |
-                                                              QItemSelectionModel.SelectionFlag.Rows)
+                self.ui.zugliste_view.selectionModel().select(
+                    index,
+                    QItemSelectionModel.SelectionFlag.Select
+                    | QItemSelectionModel.SelectionFlag.Rows,
+                )
                 break
         else:
             self.ui.zugliste_view.selectionModel().clear()
@@ -1020,7 +1104,7 @@ class RangierplanWindow(QWidget):
 
         return rd
 
-    @Slot('QItemSelection', 'QItemSelection')
+    @Slot(QItemSelection, QItemSelection)
     def zugliste_selection_changed(self, selected, deselected):
         """
         Fahrplan eines angewählten Zuges darstellen.
@@ -1031,7 +1115,8 @@ class RangierplanWindow(QWidget):
         """
 
         if rd := self.selected_rangiervorgang():
-            self.fahrplan_modell.set_zug(rd.zid)
+            if rd.zid is not None:
+                self.fahrplan_modell.set_zug(rd.zid)
             self.ui.fahrplan_label.setText(rd.name)
             self.ui.fahrplan_view.resizeColumnsToContents()
             self.ui.fahrplan_view.resizeRowsToContents()
@@ -1041,11 +1126,17 @@ class RangierplanWindow(QWidget):
         if rd := self.selected_rangiervorgang():
             if rd.lok_zid:
                 rd.lok_status.toggle_status()
-                self.rangiertabelle_modell.emit_changes(ziele=[rd.fid], spalten=['L Status'])
+                if rd.fid is not None:
+                    self.rangiertabelle_modell.emit_changes(
+                        ziele=[rd.fid], spalten=["L Status"]
+                    )
 
     @Slot()
     def toggle_ersatz_status(self):
         if rd := self.selected_rangiervorgang():
             if rd.ersatzlok_zid:
                 rd.ersatzlok_status.toggle_status()
-                self.rangiertabelle_modell.emit_changes(ziele=[rd.fid], spalten=['E Status'])
+                if rd.fid is not None:
+                    self.rangiertabelle_modell.emit_changes(
+                        ziele=[rd.fid], spalten=["E Status"]
+                    )
