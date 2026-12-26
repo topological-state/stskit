@@ -5,12 +5,34 @@ from stskit.model.liniengraph import LinienGraphEdge, LinienGraph, LinienGraphNo
 import bisect
 import logging
 import pickle
-from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Set, Tuple, Union
+from typing import (
+    Any,
+    Dict,
+    Iterable,
+    List,
+    Mapping,
+    Optional,
+    Sequence,
+    Set,
+    Tuple,
+    Union,
+    cast,
+)
 
 import networkx as nx
 from PySide6 import QtCore, QtWidgets
-from PySide6.QtCore import (Slot, Signal, QAbstractListModel, QAbstractTableModel, QModelIndex, QItemSelectionModel,
-                            QStringListModel, QObject, QMimeData, QByteArray)
+from PySide6.QtCore import (
+    Slot,
+    Signal,
+    QAbstractListModel,
+    QAbstractTableModel,
+    QModelIndex,
+    QItemSelectionModel,
+    QStringListModel,
+    QObject,
+    QMimeData,
+    QByteArray,
+)
 from PySide6.QtWidgets import QWidget, QAbstractItemView, QStyledItemDelegate, QComboBox
 from PySide6.QtGui import QFont, QTextCharFormat, QColor
 
@@ -24,19 +46,20 @@ logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
 
 
-ROLE_ITALIC = QtCore.Qt.UserRole + 1
-ROLE_STRIKETHROUGH = QtCore.Qt.UserRole + 2
+ROLE_ITALIC = QtCore.Qt.ItemDataRole.UserRole + 1
+ROLE_STRIKETHROUGH = QtCore.Qt.ItemDataRole.UserRole + 2
 
 
 class StyledTextDelegate(QStyledItemDelegate):
-    def __init__(self, /, parent=...):
+    def __init__(self, /, parent=None):
         super().__init__(parent)
 
     def initStyleOption(self, option, index):
         super().initStyleOption(option, index)
-        if self.parent().model().data(index, ROLE_ITALIC):
+        model = cast(QAbstractItemView, self.parent()).model()
+        if model.data(index, ROLE_ITALIC):
             option.font.setItalic(True)
-        if self.parent().model().data(index, ROLE_STRIKETHROUGH):
+        if model.data(index, ROLE_STRIKETHROUGH):
             format = QTextCharFormat()
             # format.setForeground(QColor("gray"))
             format.setFontStrikeOut(True)
@@ -49,7 +72,10 @@ class StreckenListModel(QAbstractListModel):
 
     """
 
-    CHECK_STATE = {False: QtCore.Qt.Unchecked, True: QtCore.Qt.Checked}
+    CHECK_STATE = {
+        False: QtCore.Qt.CheckState.Unchecked,
+        True: QtCore.Qt.CheckState.Checked,
+    }
 
     def __init__(self, anlage: Anlage, parent=None):
         super().__init__(parent)
@@ -62,34 +88,34 @@ class StreckenListModel(QAbstractListModel):
     def rowCount(self, parent=QtCore.QModelIndex()):
         return len(self._namen)
 
-    def headerData(self, section, orientation, role=QtCore.Qt.DisplayRole):
-        if role == QtCore.Qt.DisplayRole:
-            if orientation == QtCore.Qt.Horizontal:
+    def headerData(self, section, orientation, role=QtCore.Qt.ItemDataRole.DisplayRole):
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if orientation == QtCore.Qt.Orientation.Horizontal:
                 return "Strecke"
-            elif orientation == QtCore.Qt.Vertical:
+            elif orientation == QtCore.Qt.Orientation.Vertical:
                 return self._namen[section]
 
         return None
 
-    def data(self, index, role=QtCore.Qt.DisplayRole):
+    def data(self, index, role=QtCore.Qt.ItemDataRole.DisplayRole):
         if not index.isValid():
             return None
         row = index.row()
         name = self._namen[row]
 
-        if role == QtCore.Qt.UserRole:
+        if role == QtCore.Qt.ItemDataRole.UserRole:
             return name
 
-        elif role == QtCore.Qt.DisplayRole:
+        elif role == QtCore.Qt.ItemDataRole.DisplayRole:
             return name
 
-        elif role == QtCore.Qt.CheckStateRole:
+        elif role == QtCore.Qt.ItemDataRole.CheckStateRole:
             return self.CHECK_STATE[name in self._checked]
 
         elif role == ROLE_ITALIC:
             return self.get_auto(name)
 
-        elif role == QtCore.Qt.ToolTipRole:
+        elif role == QtCore.Qt.ItemDataRole.ToolTipRole:
             tt = f"Strecke {name}"
             if self.get_auto(name):
                 tt = f"{tt} (automatisch erstellt)"
@@ -97,26 +123,35 @@ class StreckenListModel(QAbstractListModel):
                 tt = f"{tt} (geändert)"
             return tt
 
-        elif role == QtCore.Qt.TextAlignmentRole:
-            return QtCore.Qt.AlignLeft + QtCore.Qt.AlignVCenter
+        elif role == QtCore.Qt.ItemDataRole.TextAlignmentRole:
+            return (
+                QtCore.Qt.AlignmentFlag.AlignLeft + QtCore.Qt.AlignmentFlag.AlignVCenter
+            )
 
         return None
 
     def flags(self, index):
         if not index.isValid():
-            return QtCore.Qt.NoItemFlags
+            return QtCore.Qt.ItemFlag.NoItemFlags
 
-        result = QtCore.Qt.ItemIsEnabled | QtCore.Qt.ItemIsSelectable | QtCore.Qt.ItemIsUserCheckable
+        result = (
+            QtCore.Qt.ItemFlag.ItemIsEnabled
+            | QtCore.Qt.ItemFlag.ItemIsSelectable
+            | QtCore.Qt.ItemFlag.ItemIsUserCheckable
+        )
 
         return result
 
-    def setData(self, index, value, role=QtCore.Qt.EditRole):
+    def setData(self, index, value, role=QtCore.Qt.ItemDataRole.EditRole):
         if not index.isValid():
             return False
 
-        if role == QtCore.Qt.CheckStateRole:
+        if role == QtCore.Qt.ItemDataRole.CheckStateRole:
             value = QtCore.Qt.CheckState(value)
-            checked = value in (QtCore.Qt.Checked, QtCore.Qt.PartiallyChecked)
+            checked = value in (
+                QtCore.Qt.CheckState.Checked,
+                QtCore.Qt.CheckState.PartiallyChecked,
+            )
             name = self._namen[index.row()]
             self.set_checked(name, checked)
             self.dataChanged.emit(index, value)
@@ -155,21 +190,24 @@ class StreckenListModel(QAbstractListModel):
                 pass
             self.endResetModel()
 
-    def update(self, strecken: List[str],
-               auto: Optional[Iterable[str]] = None,
-               checked: Optional[Iterable[str]] = None,
-               edited: Optional[Iterable[str]] = None):
+    def update(
+        self,
+        strecken: List[str],
+        auto: Optional[Iterable[str]] = None,
+        checked: Optional[Iterable[str]] = None,
+        edited: Optional[Iterable[str]] = None,
+    ):
         self.beginResetModel()
         self._namen = sorted(strecken)
-        self._auto = set(auto)
+        self._auto = set(auto or ())
         try:
-            _checked = list(checked)[0:1]
+            _checked = list(checked or [])[0:1]
         except TypeError:
             _checked = set()
         self._checked = set(_checked)
-        self._edited = set(edited)
+        self._edited = set(edited or ())
         self.endResetModel()
-        
+
     def get_auto(self, name: str) -> bool:
         return name in self._auto
 
@@ -233,25 +271,28 @@ class StreckenSegment:
 
 
 class StreckenItemDelegate(QStyledItemDelegate):
-    def __init__(self, /, parent=...):
+    def __init__(self, /, parent=None):
         super().__init__(parent)
 
     def initStyleOption(self, option, index):
         super().initStyleOption(option, index)
-        if self.parent().model().data(index, ROLE_ITALIC):
+        model = cast(QAbstractItemView, self.parent()).model()
+        if model.data(index, ROLE_ITALIC):
             option.font.setItalic(True)
 
     def createEditor(self, parent, option, index, /):
-        model = self.parent().model()
+        model = cast(QAbstractItemView, self.parent()).model()
         col = index.column()
-        col_key = model.headerData(col, QtCore.Qt.Horizontal)
+        col_key = model.headerData(col, QtCore.Qt.Orientation.Horizontal)
 
         match col_key:
-            case 'Markierung':
+            case "Markierung":
                 editor = QComboBox(parent)
                 editor.setFrame(False)
-                editor.addItems(list(model.MARKIERUNGEN.values()))
-            case 'Fahrzeit':
+                editor.addItems(
+                    list(cast(StreckenEditorModel, model).MARKIERUNGEN.values())
+                )
+            case "Fahrzeit":
                 editor = super().createEditor(parent, option, index)
             case _:
                 editor = None
@@ -259,13 +300,13 @@ class StreckenItemDelegate(QStyledItemDelegate):
         return editor
 
     def setEditorData(self, editor, index, /):
-        model = self.parent().model()
+        model = cast(QAbstractItemView, self.parent()).model()
         col = index.column()
-        col_key = model.headerData(col, QtCore.Qt.Horizontal)
+        col_key = model.headerData(col, QtCore.Qt.Orientation.Horizontal)
 
         match col_key:
-            case 'Markierung':
-                value = model.data(index, QtCore.Qt.EditRole)
+            case "Markierung":
+                value = model.data(index, QtCore.Qt.ItemDataRole.EditRole)
                 if isinstance(editor, QComboBox):
                     editor.setCurrentText(value)
             case _:
@@ -273,23 +314,23 @@ class StreckenItemDelegate(QStyledItemDelegate):
 
     def setModelData(self, editor, model, index, /):
         col = index.column()
-        col_key = model.headerData(col, QtCore.Qt.Horizontal)
+        col_key = model.headerData(col, QtCore.Qt.Orientation.Horizontal)
 
         match col_key:
-            case 'Markierung':
+            case "Markierung":
                 if isinstance(editor, QComboBox):
                     value = editor.currentText()
-                    model.setData(index, value, QtCore.Qt.EditRole)
+                    model.setData(index, value, QtCore.Qt.ItemDataRole.EditRole)
             case _:
                 super().setModelData(editor, model, index)
 
     def updateEditorGeometry(self, editor, option, index, /):
-        model = self.parent().model()
+        model = cast(QAbstractItemView, self.parent()).model()
         col = index.column()
-        col_key = model.headerData(col, QtCore.Qt.Horizontal)
+        col_key = model.headerData(col, QtCore.Qt.Orientation.Horizontal)
 
         match col_key:
-            case 'Markierung':
+            case "Markierung":
                 editor.setGeometry(option.rect)
             case _:
                 super().updateEditorGeometry(editor, option, index)
@@ -321,12 +362,20 @@ class StreckenEditorModel(QAbstractTableModel):
             Die Aenderungen betreffen die Kantenattribute markierung und fahrzeit_manuell.
     """
 
-    MARKIERUNGEN = {None: "", "H": "Gefahrgut", "G": "Gleis", "O": "Profil", "E": "Traktion"}
+    MARKIERUNGEN = {
+        None: "",
+        "H": "Gefahrgut",
+        "G": "Gleis",
+        "O": "Profil",
+        "E": "Traktion",
+    }
     FLAGS = {"": None, "Gefahrgut": "H", "Gleis": "G", "Profil": "O", "Traktion": "E"}
 
     drop_completed = Signal(str)
 
-    def __init__(self, anlage: Anlage, mit_liniendaten: bool, sortierung: bool, parent=None):
+    def __init__(
+        self, anlage: Anlage, mit_liniendaten: bool, sortierung: bool, parent=None
+    ):
         super().__init__(parent)
         self.anlage: Anlage = anlage
         self.liniengraph: LinienGraph = anlage.liniengraph.copy(as_view=True)
@@ -364,20 +413,22 @@ class StreckenEditorModel(QAbstractTableModel):
 
         if not self.mit_liniendaten:
             return
-        
+
         for segment1, segment2 in zip(self.segments, self.segments[1:]):
             if segment1.station2 != segment2.station1:
                 segment1.reset()
                 segment1.station2 = segment2.station1
 
             try:
-                liniendata: LinienGraphEdge = self.liniengraph.edges[segment1.station1, segment1.station2]
+                liniendata: LinienGraphEdge = self.liniengraph.edges[
+                    segment1.station1, segment1.station2
+                ]
             except KeyError:
                 continue
 
-            segment1.markierung = liniendata.get('markierung')
-            fahrzeit_manuell = liniendata.get('fahrzeit_manuell')
-            segment1.fahrzeit = fahrzeit_manuell or liniendata.get('fahrzeit_schnitt')
+            segment1.markierung = liniendata.get("markierung")
+            fahrzeit_manuell = liniendata.get("fahrzeit_manuell")
+            segment1.fahrzeit = fahrzeit_manuell or liniendata.get("fahrzeit_schnitt")
             segment1.fahrzeit_manuell = bool(fahrzeit_manuell)
 
         # letzte zeile ist nur endpunkt
@@ -387,23 +438,23 @@ class StreckenEditorModel(QAbstractTableModel):
             pass
         else:
             segment.reset()
-        
+
     def rowCount(self, parent=QtCore.QModelIndex()) -> int:
         return len(self.rows)
 
     def columnCount(self, parent=QtCore.QModelIndex()) -> int:
         return len(self.columns)
 
-    def headerData(self, section, orientation, role=QtCore.Qt.DisplayRole):
-        if role == QtCore.Qt.DisplayRole:
-            if orientation == QtCore.Qt.Horizontal:
+    def headerData(self, section, orientation, role=QtCore.Qt.ItemDataRole.DisplayRole):
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if orientation == QtCore.Qt.Orientation.Horizontal:
                 return self.columns[section]
-            elif orientation == QtCore.Qt.Vertical:
+            elif orientation == QtCore.Qt.Orientation.Vertical:
                 return self.rows[section]
 
         return None
 
-    def data(self, index, role=QtCore.Qt.DisplayRole):
+    def data(self, index, role=QtCore.Qt.ItemDataRole.DisplayRole):
         if not index.isValid():
             return None
         row = index.row()
@@ -412,76 +463,87 @@ class StreckenEditorModel(QAbstractTableModel):
         col = index.column()
         col_key = self.columns[col]
 
-        if role == QtCore.Qt.UserRole:
+        if role == QtCore.Qt.ItemDataRole.UserRole:
             match col_key:
-                case 'Station':
+                case "Station":
                     return station
-                case 'Markierung':
+                case "Markierung":
                     return segment.markierung
-                case 'Fahrzeit':
+                case "Fahrzeit":
                     return segment.fahrzeit
 
-        elif role == QtCore.Qt.DisplayRole:
+        elif role == QtCore.Qt.ItemDataRole.DisplayRole:
             match col_key:
-                case 'Station':
+                case "Station":
                     return str(station)
-                case 'Markierung':
+                case "Markierung":
                     return self.MARKIERUNGEN.get(segment.markierung, "")
-                case 'Fahrzeit':
+                case "Fahrzeit":
                     if segment.station2 is not None and segment.fahrzeit is not None:
                         return f"{segment.fahrzeit:.1f}"
 
-        elif role == QtCore.Qt.ToolTipRole:
+        elif role == QtCore.Qt.ItemDataRole.ToolTipRole:
             match col_key:
-                case 'Station':
+                case "Station":
                     return f"{station.typ.vollname} {station.name}"
 
-        elif role == QtCore.Qt.WhatsThisRole:
+        elif role == QtCore.Qt.ItemDataRole.WhatsThisRole:
             match col_key:
-                case 'Station':
+                case "Station":
                     return f"{station.typ.vollname} {station.name}"
 
-        elif role == QtCore.Qt.EditRole:
+        elif role == QtCore.Qt.ItemDataRole.EditRole:
             match col_key:
-                case 'Station':
+                case "Station":
                     return str(station)
-                case 'Markierung':
+                case "Markierung":
                     if segment.station2 is not None:
                         return self.MARKIERUNGEN.get(segment.markierung, "")
-                case 'Fahrzeit':
+                case "Fahrzeit":
                     if segment.station2 is not None and segment.fahrzeit is not None:
                         return f"{segment.fahrzeit:.1f}"
 
         elif role == ROLE_ITALIC:
             match col_key:
-                case 'Fahrzeit':
+                case "Fahrzeit":
                     if segment.station2 is not None:
                         return not segment.fahrzeit_manuell
 
-        elif role == QtCore.Qt.TextAlignmentRole:
-            if col_key in {'Markierung', 'Fahrzeit'}:
-                return QtCore.Qt.AlignHCenter + QtCore.Qt.AlignVCenter
+        elif role == QtCore.Qt.ItemDataRole.TextAlignmentRole:
+            if col_key in {"Markierung", "Fahrzeit"}:
+                return (
+                    QtCore.Qt.AlignmentFlag.AlignHCenter
+                    + QtCore.Qt.AlignmentFlag.AlignVCenter
+                )
             else:
-                return QtCore.Qt.AlignLeft + QtCore.Qt.AlignVCenter
+                return (
+                    QtCore.Qt.AlignmentFlag.AlignLeft
+                    + QtCore.Qt.AlignmentFlag.AlignVCenter
+                )
 
         return None
 
     def flags(self, index):
         if not index.isValid():
-            return QtCore.Qt.NoItemFlags
+            return QtCore.Qt.ItemFlag.NoItemFlags
 
         row = index.row()
         segment = self.segments[row]
         col = index.column()
         col_key = self.columns[col]
 
-        result = QtCore.Qt.ItemIsEnabled | QtCore.Qt.ItemIsSelectable | QtCore.Qt.ItemIsDragEnabled | QtCore.Qt.ItemIsDropEnabled
-        if segment.station2 is not None and col_key in {'Markierung', 'Fahrzeit'}:
-            result |= QtCore.Qt.ItemIsEditable
+        result = (
+            QtCore.Qt.ItemFlag.ItemIsEnabled
+            | QtCore.Qt.ItemFlag.ItemIsSelectable
+            | QtCore.Qt.ItemFlag.ItemIsDragEnabled
+            | QtCore.Qt.ItemFlag.ItemIsDropEnabled
+        )
+        if segment.station2 is not None and col_key in {"Markierung", "Fahrzeit"}:
+            result |= QtCore.Qt.ItemFlag.ItemIsEditable
 
         return result
 
-    def setData(self, index, value, role=QtCore.Qt.EditRole) -> bool:
+    def setData(self, index, value, role=QtCore.Qt.ItemDataRole.EditRole) -> bool:
         if not index.isValid():
             return False
 
@@ -490,17 +552,17 @@ class StreckenEditorModel(QAbstractTableModel):
         col = index.column()
         col_key = self.columns[col]
 
-        if role == QtCore.Qt.EditRole and segment.station2 is not None:
+        if role == QtCore.Qt.ItemDataRole.EditRole and segment.station2 is not None:
             match col_key:
-                case 'Markierung':
+                case "Markierung":
                     try:
                         value = self.FLAGS[value]
                     except KeyError:
                         value = ""
-                    if self.set_markierung(segment, value):
+                    if self.set_markierung(segment, value or ""):
                         self.dataChanged.emit(index, index)
                         return True
-                case 'Fahrzeit':
+                case "Fahrzeit":
                     if self.set_fahrzeit(segment, value):
                         self.dataChanged.emit(index, index)
                         return True
@@ -513,17 +575,19 @@ class StreckenEditorModel(QAbstractTableModel):
         except ValueError:
             return False
 
-        return self._set_segment_property(segment, 'markierung', value)
-    
+        return self._set_segment_property(segment, "markierung", value)
+
     def set_fahrzeit(self, segment: StreckenSegment, value: float) -> bool:
         try:
             value = float(value)
         except ValueError:
             return False
 
-        return self._set_segment_property(segment, 'fahrzeit_manuell', value)
+        return self._set_segment_property(segment, "fahrzeit_manuell", value)
 
-    def _set_segment_property(self, segment: StreckenSegment, name: str, value: Any) -> bool:
+    def _set_segment_property(
+        self, segment: StreckenSegment, name: str, value: Any
+    ) -> bool:
         if segment.station2 is None:
             return False
 
@@ -531,11 +595,15 @@ class StreckenEditorModel(QAbstractTableModel):
         data = {name: value}
 
         if not self.liniengraph.has_node(segment.station1):
-            node_data = LinienGraphNode(typ=segment.station1.typ, name=segment.station1.name, fahrten=0)
+            node_data = LinienGraphNode(
+                typ=segment.station1.typ, name=segment.station1.name, fahrten=0
+            )
             entry.add_node(segment.station1, **node_data)
 
         if not self.liniengraph.has_node(segment.station2):
-            node_data = LinienGraphNode(typ=segment.station2.typ, name=segment.station2.name, fahrten=0)
+            node_data = LinienGraphNode(
+                typ=segment.station2.typ, name=segment.station2.name, fahrten=0
+            )
             entry.add_node(segment.station1, **node_data)
 
         if not self.liniengraph.has_edge(segment.station1, segment.station2):
@@ -574,7 +642,7 @@ class StreckenEditorModel(QAbstractTableModel):
             row: Zielindex.
                 Hat keinen Einfluss, wenn die Liste sortiert ist.
             bst: Einzufügendes BahnhofElement.
-            
+
         Returns:
             True bei Erfolg, False bei falschem Index.
         """
@@ -591,7 +659,7 @@ class StreckenEditorModel(QAbstractTableModel):
             result = False
         else:
             self._update()
-            
+
         self.endInsertRows()
         return result
 
@@ -661,10 +729,10 @@ class StreckenEditorModel(QAbstractTableModel):
         return result
 
     def supportedDragActions(self, /):
-        return QtCore.Qt.MoveAction
+        return QtCore.Qt.DropAction.MoveAction
 
     def supportedDropActions(self, /):
-        return QtCore.Qt.MoveAction
+        return QtCore.Qt.DropAction.MoveAction
 
     def mimeTypes(self):
         return ["application/x-bahnhofelement"]
@@ -702,7 +770,7 @@ class StreckenEditorModel(QAbstractTableModel):
 
         if parent.isValid():
             row = parent.row()
-        
+
         try:
             if dada["sender"] == id(self):
                 for bst in reversed(dada["bst_list"]):
@@ -746,7 +814,6 @@ class StreckenEditor(QObject):
         self.anlage = anlage
         self.bahnhofgraph = anlage.bahnhofgraph.copy(as_view=False)
         self.changes: JournalEntry = JournalEntry()
-        self.parent = parent
         self.ui = ui
         self.in_update = True
 
@@ -759,42 +826,78 @@ class StreckenEditor(QObject):
         self.strecken_liste: List[str] = []
         self.strecken_name: str = ""
         self.hauptstrecken_name: Optional[str] = None
-        
+
         self.auswahl_model = StreckenEditorModel(anlage, True, False, parent)
         self.ui.strecken_auswahl_list.setModel(self.auswahl_model)
-        self.ui.strecken_auswahl_list.setItemDelegate(StreckenItemDelegate(parent=self.ui.strecken_auswahl_list))
-        self.ui.strecken_auswahl_list.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.ui.strecken_auswahl_list.setSelectionBehavior(QAbstractItemView.SelectRows)
-        #self.ui.strecken_auswahl_list.selectionModel().selectionChanged.connect(
+        self.ui.strecken_auswahl_list.setItemDelegate(
+            StreckenItemDelegate(parent=self.ui.strecken_auswahl_list)
+        )
+        self.ui.strecken_auswahl_list.setSelectionMode(
+            QAbstractItemView.SelectionMode.SingleSelection
+        )
+        self.ui.strecken_auswahl_list.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
+        # self.ui.strecken_auswahl_list.selectionModel().selectionChanged.connect(
         #    self.zugliste_selection_changed)
         self.ui.strecken_auswahl_list.setAcceptDrops(True)
 
         self.abwahl_model = StreckenEditorModel(anlage, False, True, parent)
         self.ui.strecken_abwahl_list.setModel(self.abwahl_model)
-        self.ui.strecken_abwahl_list.setSelectionMode(QAbstractItemView.SingleSelection)
+        self.ui.strecken_abwahl_list.setSelectionMode(
+            QAbstractItemView.SelectionMode.SingleSelection
+        )
         self.ui.strecken_abwahl_list.setAcceptDrops(True)
 
         self.strecken_model = StreckenListModel(anlage, parent)
         self.ui.strecken_liste.setModel(self.strecken_model)
-        self.ui.strecken_liste.setSelectionMode(QAbstractItemView.ExtendedSelection)
-        self.ui.strecken_liste.setItemDelegate(StyledTextDelegate(parent=self.ui.strecken_liste))
+        self.ui.strecken_liste.setSelectionMode(
+            QAbstractItemView.SelectionMode.ExtendedSelection
+        )
+        self.ui.strecken_liste.setItemDelegate(
+            StyledTextDelegate(parent=self.ui.strecken_liste)
+        )
         self.strecken_model.dataChanged.connect(self.strecken_model_data_changed)
 
-        self.ui.strecken_auswahl_button.clicked.connect(self.strecken_auswahl_button_clicked)
-        self.ui.strecken_abwahl_button.clicked.connect(self.strecken_abwahl_button_clicked)
+        self.ui.strecken_auswahl_button.clicked.connect(
+            self.strecken_auswahl_button_clicked
+        )
+        self.ui.strecken_abwahl_button.clicked.connect(
+            self.strecken_abwahl_button_clicked
+        )
         self.ui.strecken_hoch_button.clicked.connect(self.strecken_hoch_button_clicked)
-        self.ui.strecken_runter_button.clicked.connect(self.strecken_runter_button_clicked)
-        self.ui.strecken_ordnen_button.clicked.connect(self.strecken_ordnen_button_clicked)
-        self.ui.strecken_erstellen_button.clicked.connect(self.strecken_erstellen_button_clicked)
-        self.ui.strecken_umbenennen_button.clicked.connect(self.strecken_umbenennen_button_clicked)
-        self.ui.strecken_loeschen_button.clicked.connect(self.strecken_loeschen_button_clicked)
-        self.ui.strecken_interpolieren_button.clicked.connect(self.strecken_interpolieren_button_clicked)
+        self.ui.strecken_runter_button.clicked.connect(
+            self.strecken_runter_button_clicked
+        )
+        self.ui.strecken_ordnen_button.clicked.connect(
+            self.strecken_ordnen_button_clicked
+        )
+        self.ui.strecken_erstellen_button.clicked.connect(
+            self.strecken_erstellen_button_clicked
+        )
+        self.ui.strecken_umbenennen_button.clicked.connect(
+            self.strecken_umbenennen_button_clicked
+        )
+        self.ui.strecken_loeschen_button.clicked.connect(
+            self.strecken_loeschen_button_clicked
+        )
+        self.ui.strecken_interpolieren_button.clicked.connect(
+            self.strecken_interpolieren_button_clicked
+        )
 
-        self.ui.strecken_liste.selectionModel().selectionChanged.connect(self.streckenliste_auswahl_changed)
-        self.ui.strecken_auswahl_list.selectionModel().selectionChanged.connect(self.update_widget_states)
-        self.ui.strecken_abwahl_list.selectionModel().selectionChanged.connect(self.update_widget_states)
+        self.ui.strecken_liste.selectionModel().selectionChanged.connect(
+            self.streckenliste_auswahl_changed
+        )
+        self.ui.strecken_auswahl_list.selectionModel().selectionChanged.connect(
+            self.update_widget_states
+        )
+        self.ui.strecken_abwahl_list.selectionModel().selectionChanged.connect(
+            self.update_widget_states
+        )
         self.ui.strecken_name_edit.textChanged.connect(self.strecken_name_edit_changed)
-        self.ui.strecken_name_edit.returnPressed.connect(self.strecken_umbenennen_button_clicked)
+        self.ui.strecken_name_edit.returnPressed.connect(
+            self.strecken_umbenennen_button_clicked
+        )
 
         self.auswahl_model.rowsInserted.connect(self.auswahl_rows_inserted)
         self.auswahl_model.rowsMoved.connect(self.auswahl_rows_moved)
@@ -805,14 +908,14 @@ class StreckenEditor(QObject):
 
         self.in_update = False
         self.init_from_anlage()
-        self.strecken_name = self._default_strecke()
+        self.strecken_name = self._default_strecke() or ""
         self._streckenliste_changed()
         self._strecke_changed()
 
     def apply(self):
         """
         Apply changes to the anlage based on the current state of the widgets
-        
+
         Called by owner when the user clicks the Apply or OK button.
         """
 
@@ -821,13 +924,13 @@ class StreckenEditor(QObject):
     def reset(self):
         """
         Reset all widgets to Anlage
-        
+
         Called by owner when the user clicks the Reset button.
         """
 
         self.init_from_anlage()
         if self.strecken_name not in self.alle_strecken:
-            self.strecken_name = self._default_strecke()
+            self.strecken_name = self._default_strecke() or ""
         self._streckenliste_changed()
         self._strecke_changed()
         self.auswahl_model.journal.clear()
@@ -840,12 +943,18 @@ class StreckenEditor(QObject):
         Update anlage_bst and validate alle_strecken.
         """
 
-        self.anlage_bst = sorted(self.anlage.bahnhofgraph.list_by_type({BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}))
+        self.anlage_bst = sorted(
+            self.anlage.bahnhofgraph.list_by_type(
+                {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}
+            )
+        )
 
         neue_strecken = {}
         changed = False
         for name, strecke in self.alle_strecken.items():
-            neue_strecke = [station for station in strecke if station in self.anlage_bst]
+            neue_strecke = [
+                station for station in strecke if station in self.anlage_bst
+            ]
             neue_strecken[name] = neue_strecke
             if neue_strecke != strecke:
                 changed = True
@@ -868,7 +977,11 @@ class StreckenEditor(QObject):
         strecken_edit = self.ui.strecken_name_edit.text()
         en = len(strecken_auswahl) >= 1
         self.ui.strecken_loeschen_button.setEnabled(en)
-        en = len(strecken_auswahl) == 1 and len(strecken_edit) >= 1 and strecken_edit not in self.alle_strecken
+        en = (
+            len(strecken_auswahl) == 1
+            and len(strecken_edit) >= 1
+            and strecken_edit not in self.alle_strecken
+        )
         self.ui.strecken_umbenennen_button.setEnabled(en)
 
         en = bool(self.strecken_name) and len(self.auswahl_model.rows) >= 2
@@ -894,9 +1007,20 @@ class StreckenEditor(QObject):
         Wählt auch eine Strecke aus.
         """
 
-        self.anlage_bst = sorted(self.anlage.bahnhofgraph.list_by_type({BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}))
-        self.anlage_strecken = {k: self.anlage.strecken.strecken[k] for k in self.anlage.strecken.strecken}
-        self.auto_strecken = {k for k in self.anlage.strecken.strecken if self.anlage.strecken.auto.get(k, False)}
+        self.anlage_bst = sorted(
+            self.anlage.bahnhofgraph.list_by_type(
+                {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}
+            )
+        )
+        self.anlage_strecken = {
+            k: list(self.anlage.strecken.strecken[k])
+            for k in self.anlage.strecken.strecken
+        }
+        self.auto_strecken = {
+            k
+            for k in self.anlage.strecken.strecken
+            if self.anlage.strecken.auto.get(k, False)
+        }
         self.alle_strecken = self.anlage_strecken.copy()
         self.hauptstrecken_name = self.anlage.strecken.hauptstrecke
         self.edited_strecken = set()
@@ -915,7 +1039,9 @@ class StreckenEditor(QObject):
         for idx, name in enumerate(self.alle_strecken):
             ordnung = idx + 1 if name not in self.auto_strecken else auto_idx_0 + idx
             if name in self.edited_strecken:
-                self.anlage.strecken.add_strecke(name, self.alle_strecken[name], ordnung, auto=False)
+                self.anlage.strecken.add_strecke(
+                    name, self.alle_strecken[name], ordnung, auto=False
+                )
                 self.auto_strecken.discard(name)
             elif name in self.anlage.strecken.ordnung:
                 self.anlage.strecken.ordnung[name] = ordnung
@@ -938,16 +1064,24 @@ class StreckenEditor(QObject):
         def strecken_key(name: str) -> Any:
             return name in self.auto_strecken, name
 
-        self.strecken_liste = sorted((name for name, strecke in self.alle_strecken.items()), key=strecken_key)
+        self.strecken_liste = sorted(
+            (name for name, strecke in self.alle_strecken.items()), key=strecken_key
+        )
         if self.hauptstrecken_name:
             checked_strecken = {self.hauptstrecken_name}
         else:
             checked_strecken = None
-        self.strecken_model.update(self.strecken_liste, auto=self.auto_strecken, edited=self.edited_strecken,
-                                   checked=checked_strecken)
+        self.strecken_model.update(
+            self.strecken_liste,
+            auto=self.auto_strecken,
+            edited=self.edited_strecken,
+            checked=checked_strecken,
+        )
 
         try:
-            index = self.strecken_model.index(self.strecken_liste.index(self.strecken_name))
+            index = self.strecken_model.index(
+                self.strecken_liste.index(self.strecken_name)
+            )
         except ValueError:
             pass
         else:
@@ -973,7 +1107,9 @@ class StreckenEditor(QObject):
             return False
 
         try:
-            index = self.strecken_model.index(self.strecken_liste.index(self.strecken_name))
+            index = self.strecken_model.index(
+                self.strecken_liste.index(self.strecken_name)
+            )
         except ValueError:
             return False
 
@@ -1203,12 +1339,19 @@ class StreckenEditor(QObject):
         except IndexError:
             return
 
-        start_anlage = self.anlage.bahnhofgraph.map_from_other_graph(start, self.bahnhofgraph)
-        ziel_anlage =  self.anlage.bahnhofgraph.map_from_other_graph(ziel, self.bahnhofgraph)
+        start_anlage = self.anlage.bahnhofgraph.map_from_other_graph(
+            start, self.bahnhofgraph
+        )
+        ziel_anlage = self.anlage.bahnhofgraph.map_from_other_graph(
+            ziel, self.bahnhofgraph
+        )
         if start_anlage is None or ziel_anlage is None:
             return
         strecke_anlage = self.anlage.liniengraph.strecke(start_anlage, ziel_anlage)
-        strecke = [self.bahnhofgraph.map_from_other_graph(bst, self.anlage.bahnhofgraph) for bst in strecke_anlage]
+        strecke = [
+            self.bahnhofgraph.map_from_other_graph(bst, self.anlage.bahnhofgraph)
+            for bst in strecke_anlage
+        ]
         strecke = [bst for bst in strecke if bst is not None]
 
         if strecke:
@@ -1220,7 +1363,9 @@ class StreckenEditor(QObject):
     @Slot()
     def strecken_ordnen_button_clicked(self):
         def _bst_to_signal(bst: BahnhofElement):
-            for gl in self.anlage.bahnhofgraph.list_children(bst, {BahnhofElement.Typ.GL, BahnhofElement.Typ.AGL}):
+            for gl in self.anlage.bahnhofgraph.list_children(
+                bst, {BahnhofElement.Typ.GL, BahnhofElement.Typ.AGL}
+            ):
                 gl_node = self.anlage.bahnhofgraph.nodes[gl]
                 break
             else:
@@ -1251,8 +1396,14 @@ class StreckenEditor(QObject):
                 distanzen[station] = 0
             elif signal_ziel is not None:
                 try:
-                    pfad = nx.shortest_path(self.anlage.signalgraph, signal_start, signal_ziel)
-                except (KeyError, nx.exception.NetworkXError, nx.exception.NodeNotFound):
+                    pfad = nx.shortest_path(
+                        self.anlage.signalgraph, signal_start, signal_ziel
+                    )
+                except (
+                    KeyError,
+                    nx.exception.NetworkXError,
+                    nx.exception.NodeNotFound,
+                ):
                     d = i
                 else:
                     d = len(pfad)
@@ -1260,7 +1411,9 @@ class StreckenEditor(QObject):
             else:
                 distanzen[station] = i
 
-        self.alle_strecken[self.strecken_name] = sorted(distanzen.keys(), key=lambda _item: distanzen[_item])
+        self.alle_strecken[self.strecken_name] = sorted(
+            distanzen.keys(), key=lambda _item: distanzen[_item]
+        )
         self.edited_strecken.add(self.strecken_name)
         self._strecke_changed()
 
