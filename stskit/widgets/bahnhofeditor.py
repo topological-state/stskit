@@ -1,11 +1,32 @@
 from collections import Counter
 import logging
 import re
-from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Set, Tuple, Union
+from typing import (
+    Any,
+    Dict,
+    Iterable,
+    List,
+    Mapping,
+    Optional,
+    Sequence,
+    Set,
+    Tuple,
+    Union,
+    cast,
+)
 
 import networkx as nx
 from PySide6 import QtCore, QtWidgets
-from PySide6.QtCore import Slot, QAbstractTableModel, QModelIndex, QSortFilterProxyModel, QItemSelectionModel, QStringListModel, QObject
+from PySide6.QtCore import (
+    Slot,
+    QAbstractTableModel,
+    QModelIndex,
+    QItemSelection,
+    QSortFilterProxyModel,
+    QItemSelectionModel,
+    QStringListModel,
+    QObject,
+)
 from PySide6.QtWidgets import QWidget, QAbstractItemView
 
 from stskit.utils.observer import Observable
@@ -84,10 +105,10 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
             pfad = {t: n for t, n in self.bahnhofgraph.list_parents(gleis)}
             pfad[self._gleistyp] = gleis.name
             data = self.bahnhofgraph.nodes[gleis]
-            pfad['Sperrung'] = data.get('sperrung', False)
-            pfad['Stil'] = data.get('stil', ':')
-            pfad['Sichtbar'] = data.get('sichtbar', False)
-            pfad['N'] = data.get('gleise', 1)
+            pfad["Sperrung"] = data.get("sperrung", False)
+            pfad["Stil"] = data.get("stil", ":")
+            pfad["Sichtbar"] = data.get("sichtbar", False)
+            pfad["N"] = data.get("gleise", 1)
             elemente[gleis] = pfad
 
         self.row_data = elemente
@@ -125,7 +146,7 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
     def columnCount(self, parent=QtCore.QModelIndex()):
         return len(self._columns)
 
-    def data(self, index, role=QtCore.Qt.DisplayRole):
+    def data(self, index, role=QtCore.Qt.ItemDataRole.DisplayRole):
         if not index.isValid():
             return None
         row = index.row()
@@ -134,43 +155,49 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
         label = self.rows[row]
         data = self.row_data[label]
 
-        if role == QtCore.Qt.UserRole:
+        if role == QtCore.Qt.ItemDataRole.UserRole:
             try:
                 return data[col]
             except KeyError:
                 return None
 
-        elif role == QtCore.Qt.DisplayRole or role == QtCore.Qt.EditRole:
+        elif (
+            role == QtCore.Qt.ItemDataRole.DisplayRole
+            or role == QtCore.Qt.ItemDataRole.EditRole
+        ):
             try:
-                if col == 'Sperrung':
+                if col == "Sperrung":
                     return None
                 else:
                     return str(data[col])
             except KeyError:
                 return None
 
-        elif role == QtCore.Qt.CheckStateRole:
-            if col == 'Sperrung':
+        elif role == QtCore.Qt.ItemDataRole.CheckStateRole:
+            if col == "Sperrung":
                 if data[col]:
-                    return QtCore.Qt.Checked
+                    return QtCore.Qt.CheckState.Checked
                 else:
-                    return QtCore.Qt.Unchecked
+                    return QtCore.Qt.CheckState.Unchecked
 
-        elif role == QtCore.Qt.TextAlignmentRole:
-            return QtCore.Qt.AlignHCenter + QtCore.Qt.AlignVCenter
+        elif role == QtCore.Qt.ItemDataRole.TextAlignmentRole:
+            return (
+                QtCore.Qt.AlignmentFlag.AlignHCenter
+                + QtCore.Qt.AlignmentFlag.AlignVCenter
+            )
 
         return None
 
-    def headerData(self, section, orientation, role=QtCore.Qt.DisplayRole):
-        if role == QtCore.Qt.DisplayRole:
-            if orientation == QtCore.Qt.Horizontal:
+    def headerData(self, section, orientation, role=QtCore.Qt.ItemDataRole.DisplayRole):
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if orientation == QtCore.Qt.Orientation.Horizontal:
                 return self._columns[section]
-            elif orientation == QtCore.Qt.Vertical:
+            elif orientation == QtCore.Qt.Orientation.Vertical:
                 return self.rows[section]
 
         return None
 
-    def setData(self, index, value, role=QtCore.Qt.EditRole):
+    def setData(self, index, value, role=QtCore.Qt.ItemDataRole.EditRole):
         if not index.isValid():
             return False
 
@@ -179,16 +206,21 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
         label = self.rows[row]
         data = self.row_data[label]
 
-        if role == QtCore.Qt.EditRole:
-            if col in {BahnhofElement.Typ.BS, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}:
+        if role == QtCore.Qt.ItemDataRole.EditRole:
+            if col in {
+                BahnhofElement.Typ.BS,
+                BahnhofElement.Typ.BFT,
+                BahnhofElement.Typ.BF,
+                BahnhofElement.Typ.ANST,
+            }:
                 element = self.bahnhofgraph.find_superior(label, {col})
                 result = self.rename_element(col, element.name, value)
                 return result
 
-        elif role == QtCore.Qt.CheckStateRole:
+        elif role == QtCore.Qt.ItemDataRole.CheckStateRole:
             value = QtCore.Qt.CheckState(value)
-            if col in {'Sperrung', 'Sichtbar'}:
-                data[col] = value == QtCore.Qt.Checked
+            if col in {"Sperrung", "Sichtbar"}:
+                data[col] = value == QtCore.Qt.CheckState.Checked
                 self.bahnhofgraph.nodes[label][col.lower()] = data[col]
                 self.dataChanged.emit(index, index)
                 return True
@@ -197,26 +229,40 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
 
     def flags(self, index):
         if not index.isValid():
-            return QtCore.Qt.NoItemFlags
+            return QtCore.Qt.ItemFlag.NoItemFlags
 
         col = self._columns[index.column()]
 
-        result = QtCore.Qt.ItemIsEnabled
+        result = QtCore.Qt.ItemFlag.ItemIsEnabled
         if col in {BahnhofElement.Typ.GL, BahnhofElement.Typ.AGL}:
-            result |= QtCore.Qt.ItemIsSelectable
-        elif col in {'Sperrung', 'Sichtbar'}:
-            result |= QtCore.Qt.ItemIsUserCheckable | QtCore.Qt.ItemIsSelectable
-        elif col in {BahnhofElement.Typ.BS, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST, 'Stil', 'N'}:
-            result |= QtCore.Qt.ItemIsEditable | QtCore.Qt.ItemIsSelectable
+            result |= QtCore.Qt.ItemFlag.ItemIsSelectable
+        elif col in {"Sperrung", "Sichtbar"}:
+            result |= (
+                QtCore.Qt.ItemFlag.ItemIsUserCheckable
+                | QtCore.Qt.ItemFlag.ItemIsSelectable
+            )
+        elif col in {
+            BahnhofElement.Typ.BS,
+            BahnhofElement.Typ.BFT,
+            BahnhofElement.Typ.BF,
+            BahnhofElement.Typ.ANST,
+            "Stil",
+            "N",
+        }:
+            result |= (
+                QtCore.Qt.ItemFlag.ItemIsEditable | QtCore.Qt.ItemFlag.ItemIsSelectable
+            )
         else:
-            result = QtCore.Qt.NoItemFlags
+            result = QtCore.Qt.ItemFlag.NoItemFlags
 
         return result
 
-    def group_elements(self,
-                       gleise: Set[BahnhofElement],
-                       level: BahnhofElement.Typ,
-                       element: Optional[str] = None) -> Set[BahnhofElement]:
+    def group_elements(
+        self,
+        gleise: Set[BahnhofElement],
+        level: BahnhofElement.Typ,
+        element: Optional[str] = None,
+    ) -> Set[BahnhofElement]:
         """
         Groups elements based on the given criteria.
 
@@ -245,10 +291,11 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
 
         return set(replacements.keys())
 
-    def ungroup_elements(self, 
-                         elements: Set[BahnhofElement],
-                         level: BahnhofElement.Typ,
-                         ) -> Set[BahnhofElement]:
+    def ungroup_elements(
+        self,
+        elements: Set[BahnhofElement],
+        level: BahnhofElement.Typ,
+    ) -> Set[BahnhofElement]:
         """
         Ungroups elements based on a given level.
 
@@ -294,11 +341,12 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
             self._update()
             self.endResetModel()
 
-    def rename_element(self, 
-                       level: BahnhofElement.Typ, 
-                       old: str, 
-                       new: str,
-                       ) -> bool:
+    def rename_element(
+        self,
+        level: BahnhofElement.Typ,
+        old: str,
+        new: str,
+    ) -> bool:
         """
         Renames an element in the graph and updates the model accordingly.
 
@@ -313,27 +361,40 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
             bool: True if the operation was successful. False otherwise.
         """
 
-        if level not in {BahnhofElement.Typ.BS, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}:
-            return False   # Ungültiger Level
+        if level not in {
+            BahnhofElement.Typ.BS,
+            BahnhofElement.Typ.BFT,
+            BahnhofElement.Typ.BF,
+            BahnhofElement.Typ.ANST,
+        }:
+            return False  # Ungültiger Level
         if not new:
-            return False   # Leerer String
+            return False  # Leerer String
 
-        old = BahnhofElement(level, old)
-        new = BahnhofElement(level, new)
+        old_element = BahnhofElement(level, old)
+        new_element = BahnhofElement(level, new)
 
-        if old == new:
-            return False   # Alter und neuer Name sind identisch
-        if old not in self.bahnhofgraph.nodes():
-            return  False  # Element existiert nicht
-        if new in self.bahnhofgraph.nodes():
-            return  False  # Neuer Name existiert bereits
+        if old_element == new_element:
+            return False  # Alter und neuer Name sind identisch
+        if old_element not in self.bahnhofgraph.nodes():
+            return False  # Element existiert nicht
+        if new_element in self.bahnhofgraph.nodes():
+            return False  # Neuer Name existiert bereits
 
-        old_index_1, old_index_2 = self._get_index(old)
-        self._rename_element(old, new)
-        new_index_1, new_index_2 = self._get_index(new)
+        old_index_1, old_index_2 = self._get_index(old_element)
+        self._rename_element(old_element, new_element)
+        new_index_1, new_index_2 = self._get_index(new_element)
 
-        index_1 = self.index(min(old_index_1.row(), new_index_1.row()), old_index_1.column(), QModelIndex())
-        index_2 = self.index(min(old_index_2.row(), new_index_2.row()), old_index_2.column(), QModelIndex())
+        index_1 = self.index(
+            min(old_index_1.row(), new_index_1.row()),
+            old_index_1.column(),
+            QModelIndex(),
+        )
+        index_2 = self.index(
+            min(old_index_2.row(), new_index_2.row()),
+            old_index_2.column(),
+            QModelIndex(),
+        )
         self.dataChanged.emit(index_1, index_2)
 
         return True
@@ -346,8 +407,8 @@ class AbstractBahnhofEditorModel(QAbstractTableModel):
         """
 
         nx.relabel_nodes(self.bahnhofgraph, {old: new}, copy=False)
-        self.bahnhofgraph.nodes[new]['auto'] = False
-        self.bahnhofgraph.nodes[new]['name'] = new.name
+        self.bahnhofgraph.nodes[new]["auto"] = False
+        self.bahnhofgraph.nodes[new]["name"] = new.name
         self.changed = True
         self._update()
 
@@ -360,12 +421,23 @@ class AnschlussEditorModel(AbstractBahnhofEditorModel):
 
     """
 
-    ALL_COLUMNS = [BahnhofElement.Typ.AGL, BahnhofElement.Typ.ANST, 'Sperrung', 'Stil', 'Sichtbar', 'N']
+    ALL_COLUMNS = [
+        BahnhofElement.Typ.AGL,
+        BahnhofElement.Typ.ANST,
+        "Sperrung",
+        "Stil",
+        "Sichtbar",
+        "N",
+    ]
 
     def __init__(self, bahnhofgraph: BahnhofGraph, parent=None):
         super().__init__(bahnhofgraph, parent)
 
-        self._columns: List[str] = [BahnhofElement.Typ.AGL, BahnhofElement.Typ.ANST, 'Sperrung']
+        self._columns: List[str] = [
+            BahnhofElement.Typ.AGL,
+            BahnhofElement.Typ.ANST,
+            "Sperrung",
+        ]
         self._gleistyp: str = BahnhofElement.Typ.AGL
 
 
@@ -377,17 +449,31 @@ class BahnhofEditorModel(AbstractBahnhofEditorModel):
 
     """
 
-    ALL_COLUMNS = [BahnhofElement.Typ.GL, BahnhofElement.Typ.BS, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF, 'Sperrung', 'Stil', 'Sichtbar', 'N']
+    ALL_COLUMNS = [
+        BahnhofElement.Typ.GL,
+        BahnhofElement.Typ.BS,
+        BahnhofElement.Typ.BFT,
+        BahnhofElement.Typ.BF,
+        "Sperrung",
+        "Stil",
+        "Sichtbar",
+        "N",
+    ]
 
     def __init__(self, bahnhofgraph: BahnhofGraph, parent=None):
         super().__init__(bahnhofgraph, parent)
 
-        self._columns: List[str] = [BahnhofElement.Typ.GL, BahnhofElement.Typ.BS, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF, 'Sperrung']
+        self._columns: List[str] = [
+            BahnhofElement.Typ.GL,
+            BahnhofElement.Typ.BS,
+            BahnhofElement.Typ.BFT,
+            BahnhofElement.Typ.BF,
+            "Sperrung",
+        ]
         self._gleistyp: str = BahnhofElement.Typ.GL
 
 
 class BahnhofEditorFilterProxy(QSortFilterProxyModel):
-
     def __init__(self, parent):
         super().__init__(parent)
         self.filter_text: Optional[str] = None
@@ -396,9 +482,9 @@ class BahnhofEditorFilterProxy(QSortFilterProxyModel):
         model = self.sourceModel()
         while not isinstance(model, AbstractBahnhofEditorModel):
             try:
-                model = model.sourceModel()
+                model = cast(QSortFilterProxyModel, model).sourceModel()
             except AttributeError:
-                pass
+                break
         return model
 
     def filterAcceptsRow(self, source_row, source_parent):
@@ -419,12 +505,12 @@ class BahnhofEditorFilterProxy(QSortFilterProxyModel):
         key_right = model.row_index[model.rows[source_right.row()]]
         return key_left < key_right
 
+
 class BahnhofEditor(QObject):
     def __init__(self, anlage: Anlage, parent: QObject, ui: Ui_EinstellungenWindow):
         super().__init__()
         self.anlage = anlage
         self.bahnhofgraph = anlage.bahnhofgraph.copy(as_view=False)
-        self.parent = parent
         self.ui = ui
         self.changed_Event = Observable(self)
         self.in_update = True
@@ -433,9 +519,16 @@ class BahnhofEditor(QObject):
         self.gl_table_filter = BahnhofEditorFilterProxy(parent)
         self.gl_table_filter.setSourceModel(self.gl_table_model)
         self.ui.gl_table_view.setModel(self.gl_table_filter)
-        self.ui.gl_table_view.setSelectionMode(QAbstractItemView.ExtendedSelection)
-        self.ui.gl_table_view.setSelectionBehavior(QAbstractItemView.SelectRows)
-        self.ui.gl_table_view.sortByColumn(self.gl_table_model._columns.index(BahnhofElement.Typ.GL), QtCore.Qt.AscendingOrder)
+        self.ui.gl_table_view.setSelectionMode(
+            QAbstractItemView.SelectionMode.ExtendedSelection
+        )
+        self.ui.gl_table_view.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
+        self.ui.gl_table_view.sortByColumn(
+            self.gl_table_model._columns.index(BahnhofElement.Typ.GL),
+            QtCore.Qt.SortOrder.AscendingOrder,
+        )
         self.ui.gl_table_view.setSortingEnabled(True)
         self.gl_last_selection = set()
 
@@ -465,16 +558,24 @@ class BahnhofEditor(QObject):
         self.ui.bs_combo.editTextChanged.connect(self.bs_combo_text_changed)
         self.ui.gl_combo.editTextChanged.connect(self.gl_combo_text_changed)
         self.ui.gl_table_view.selectionModel().selectionChanged.connect(
-            self.gl_selection_changed)
+            self.gl_selection_changed
+        )
         self.gl_table_model.dataChanged.connect(self.gl_table_model_changed)
 
         self.agl_table_model = AnschlussEditorModel(self.bahnhofgraph)
         self.agl_table_filter = BahnhofEditorFilterProxy(parent)
         self.agl_table_filter.setSourceModel(self.agl_table_model)
         self.ui.agl_table_view.setModel(self.agl_table_filter)
-        self.ui.agl_table_view.setSelectionMode(QAbstractItemView.ExtendedSelection)
-        self.ui.agl_table_view.setSelectionBehavior(QAbstractItemView.SelectRows)
-        self.ui.agl_table_view.sortByColumn(self.agl_table_model._columns.index(BahnhofElement.Typ.AGL), QtCore.Qt.AscendingOrder)
+        self.ui.agl_table_view.setSelectionMode(
+            QAbstractItemView.SelectionMode.ExtendedSelection
+        )
+        self.ui.agl_table_view.setSelectionBehavior(
+            QAbstractItemView.SelectionBehavior.SelectRows
+        )
+        self.ui.agl_table_view.sortByColumn(
+            self.agl_table_model._columns.index(BahnhofElement.Typ.AGL),
+            QtCore.Qt.SortOrder.AscendingOrder,
+        )
         self.ui.agl_table_view.setSortingEnabled(True)
         self.agl_last_selection = set()
 
@@ -491,7 +592,8 @@ class BahnhofEditor(QObject):
         self.ui.agl_combo.currentIndexChanged.connect(self.agl_combo_index_changed)
         self.ui.agl_combo.editTextChanged.connect(self.agl_combo_text_changed)
         self.ui.agl_table_view.selectionModel().selectionChanged.connect(
-            self.agl_selection_changed)
+            self.agl_selection_changed
+        )
         self.agl_table_model.dataChanged.connect(self.agl_table_model_changed)
 
         self.in_update = False
@@ -511,7 +613,7 @@ class BahnhofEditor(QObject):
         self.adjust_geometry()
         self.in_update = False
 
-    def update_lists_and_states(self, levels: Optional[Set[str]] = None):
+    def update_lists_and_states(self, levels: Optional[Set[BahnhofElement.Typ]] = None):
         """
         Fully update the widgets based on the current state of self.bahnhofgraph.
         """
@@ -520,7 +622,14 @@ class BahnhofEditor(QObject):
 
         self.in_update = True
         self.update_lists(levels=levels)
-        if levels.intersection([BahnhofElement.Typ.GL, BahnhofElement.Typ.BS, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF]):
+        if levels.intersection(
+            [
+                BahnhofElement.Typ.GL,
+                BahnhofElement.Typ.BS,
+                BahnhofElement.Typ.BFT,
+                BahnhofElement.Typ.BF,
+            ]
+        ):
             self.update_gl_combo_index()
             self.update_gl_widget_states()
         if levels.intersection([BahnhofElement.Typ.AGL, BahnhofElement.Typ.ANST]):
@@ -531,16 +640,17 @@ class BahnhofEditor(QObject):
 
     @staticmethod
     def _make_filter_list(gl_list: Iterable[BahnhofElement]) -> Iterable[str]:
-        result = {''}
+        result = {""}
         for gl in gl_list:
-            mo = re.match(r'^[a-zA-Z]*', gl.name)
+            mo = re.match(r"^[a-zA-Z]*", gl.name)
             if mo:
                 result.add(mo[0])
         return result
 
-    def update_lists(self, 
-                     levels: Set[BahnhofElement.Typ] | None = None,
-                     ) -> None:
+    def update_lists(
+        self,
+        levels: Set[BahnhofElement.Typ] | None = None,
+    ) -> None:
         """
         Update the lists of the combo boxes according to the current selection..
 
@@ -553,11 +663,19 @@ class BahnhofEditor(QObject):
             levels = set(BahnhofElement.Typ)
 
         if BahnhofElement.Typ.GL in levels:
-            gl_filter = sorted(self._make_filter_list(self.bahnhofgraph.list_by_type({BahnhofElement.Typ.GL})))
+            gl_filter = sorted(
+                self._make_filter_list(
+                    self.bahnhofgraph.list_by_type({BahnhofElement.Typ.GL})
+                )
+            )
             self.gl_model.setStringList(gl_filter)
 
         if BahnhofElement.Typ.AGL in levels:
-            agl_filter = sorted(self._make_filter_list(self.bahnhofgraph.list_by_type({BahnhofElement.Typ.AGL})))
+            agl_filter = sorted(
+                self._make_filter_list(
+                    self.bahnhofgraph.list_by_type({BahnhofElement.Typ.AGL})
+                )
+            )
             self.agl_model.setStringList(agl_filter)
 
         gruppen_typen: list[BahnhofElement.Typ] = [
@@ -583,13 +701,21 @@ class BahnhofEditor(QObject):
                     uncles[typ].update(self.bahnhofgraph.list_siblings(parent))
 
             if BahnhofElement.Typ.BS in levels:
-                self.bs_model.setStringList(sorted((uncle.name for uncle in uncles[BahnhofElement.Typ.BS])))
+                self.bs_model.setStringList(
+                    sorted((uncle.name for uncle in uncles[BahnhofElement.Typ.BS]))
+                )
             if BahnhofElement.Typ.BFT in levels:
-                self.bft_model.setStringList(sorted((uncle.name for uncle in uncles[BahnhofElement.Typ.BFT])))
+                self.bft_model.setStringList(
+                    sorted((uncle.name for uncle in uncles[BahnhofElement.Typ.BFT]))
+                )
             if BahnhofElement.Typ.BF in levels:
-                self.bf_model.setStringList(sorted((uncle.name for uncle in uncles[BahnhofElement.Typ.BF])))
+                self.bf_model.setStringList(
+                    sorted((uncle.name for uncle in uncles[BahnhofElement.Typ.BF]))
+                )
             if BahnhofElement.Typ.ANST in levels:
-                self.anst_model.setStringList(sorted((uncle.name for uncle in uncles[BahnhofElement.Typ.ANST])))
+                self.anst_model.setStringList(
+                    sorted((uncle.name for uncle in uncles[BahnhofElement.Typ.ANST]))
+                )
 
     def adjust_geometry(self):
         """
@@ -684,7 +810,7 @@ class BahnhofEditor(QObject):
         else:
             return None
 
-    @Slot('QItemSelection', 'QItemSelection')
+    @Slot(QItemSelection, QItemSelection)
     def gl_selection_changed(self, selected, deselected):
         """
         Handles selection changes in the GL view and updates corresponding UI elements.
@@ -702,7 +828,13 @@ class BahnhofEditor(QObject):
                 The items that have been deselected in the GL view.
         """
 
-        self.update_lists(levels={BahnhofElement.Typ.BS, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BF})
+        self.update_lists(
+            levels={
+                BahnhofElement.Typ.BS,
+                BahnhofElement.Typ.BFT,
+                BahnhofElement.Typ.BF,
+            }
+        )
         self.update_gl_combo_index()
         self.update_gl_widget_states()
 
@@ -718,19 +850,25 @@ class BahnhofEditor(QObject):
             pass
         else:
             try:
-                self.ui.bf_combo.setCurrentIndex(self.bf_model.stringList().index(new_data[BahnhofElement.Typ.BF]))
+                self.ui.bf_combo.setCurrentIndex(
+                    self.bf_model.stringList().index(new_data[BahnhofElement.Typ.BF])
+                )
             except (KeyError, ValueError):
                 pass
             try:
-                self.ui.bft_combo.setCurrentIndex(self.bft_model.stringList().index(new_data[BahnhofElement.Typ.BFT]))
+                self.ui.bft_combo.setCurrentIndex(
+                    self.bft_model.stringList().index(new_data[BahnhofElement.Typ.BFT])
+                )
             except (KeyError, ValueError):
                 pass
             try:
-                self.ui.bs_combo.setCurrentIndex(self.bs_model.stringList().index(new_data[BahnhofElement.Typ.BS]))
+                self.ui.bs_combo.setCurrentIndex(
+                    self.bs_model.stringList().index(new_data[BahnhofElement.Typ.BS])
+                )
             except (KeyError, ValueError):
                 pass
 
-    @Slot('QItemSelection', 'QItemSelection')
+    @Slot(QItemSelection, QItemSelection)
     def agl_selection_changed(self, selected, deselected):
         """
         Handles selection changes in the AGL view and updates corresponding UI elements.
@@ -771,7 +909,9 @@ class BahnhofEditor(QObject):
             pass
         else:
             try:
-                self.ui.anst_combo.setCurrentIndex(self.bf_model.stringList().index(new_data[BahnhofElement.Typ.ANST]))
+                self.ui.anst_combo.setCurrentIndex(
+                    self.bf_model.stringList().index(new_data[BahnhofElement.Typ.ANST])
+                )
             except (KeyError, ValueError):
                 pass
 
@@ -781,9 +921,21 @@ class BahnhofEditor(QObject):
         """
 
         selection = self.get_gl_selection()
-        bs_sel = {self.gl_table_model.row_data[gl][BahnhofElement.Typ.BS] for gl in selection if BahnhofElement.Typ.BS in self.gl_table_model.row_data[gl]}
-        bft_sel = {self.gl_table_model.row_data[gl][BahnhofElement.Typ.BFT] for gl in selection if BahnhofElement.Typ.BFT in self.gl_table_model.row_data[gl]}
-        bf_sel = {self.gl_table_model.row_data[gl][BahnhofElement.Typ.BF] for gl in selection if BahnhofElement.Typ.BF in self.gl_table_model.row_data[gl]}
+        bs_sel = {
+            self.gl_table_model.row_data[gl][BahnhofElement.Typ.BS]
+            for gl in selection
+            if BahnhofElement.Typ.BS in self.gl_table_model.row_data[gl]
+        }
+        bft_sel = {
+            self.gl_table_model.row_data[gl][BahnhofElement.Typ.BFT]
+            for gl in selection
+            if BahnhofElement.Typ.BFT in self.gl_table_model.row_data[gl]
+        }
+        bf_sel = {
+            self.gl_table_model.row_data[gl][BahnhofElement.Typ.BF]
+            for gl in selection
+            if BahnhofElement.Typ.BF in self.gl_table_model.row_data[gl]
+        }
 
         # gleiswahl >= 1 , combo-text vorhanden und noch nicht vergeben
         # en = bool(selection)
@@ -791,15 +943,27 @@ class BahnhofEditor(QObject):
         #     tx = self.ui.bf_combo.currentText()
         #     be = BahnhofElement(BahnhofElement.Typ.BF, tx)
         #     en = bool(tx) and be in self.bahnhofgraph
-        en = len(bft_sel) == 1 and bool(tx := self.ui.bf_combo.currentText()) and (BahnhofElement(BahnhofElement.Typ.BF, tx) in self.bahnhofgraph)
+        en = (
+            len(bft_sel) == 1
+            and bool(tx := self.ui.bf_combo.currentText())
+            and (BahnhofElement(BahnhofElement.Typ.BF, tx) in self.bahnhofgraph)
+        )
         self.ui.bf_group_button.setEnabled(en)
 
         # gleiswahl >= 1 , combo-text vorhanden und noch nicht vergeben
-        en = len(bft_sel) == 1 and bool(tx := self.ui.bft_combo.currentText()) and (BahnhofElement(BahnhofElement.Typ.BFT, tx) in self.bahnhofgraph)
+        en = (
+            len(bft_sel) == 1
+            and bool(tx := self.ui.bft_combo.currentText())
+            and (BahnhofElement(BahnhofElement.Typ.BFT, tx) in self.bahnhofgraph)
+        )
         self.ui.bft_group_button.setEnabled(en)
 
         # gleiswahl >= 1 vom gleichen bft, combo-text vorhanden und noch nicht vergeben
-        en = len(bft_sel) == 1 and bool(tx := self.ui.bs_combo.currentText()) and (BahnhofElement(BahnhofElement.Typ.BS, tx) in self.bahnhofgraph)
+        en = (
+            len(bft_sel) == 1
+            and bool(tx := self.ui.bs_combo.currentText())
+            and (BahnhofElement(BahnhofElement.Typ.BS, tx) in self.bahnhofgraph)
+        )
         self.ui.bs_group_button.setEnabled(en)
 
         # einzelner bf gewählt
@@ -815,15 +979,27 @@ class BahnhofEditor(QObject):
         self.ui.bs_ungroup_button.setEnabled(en)
 
         # einzelner bf gewählt, combo-text vorhanden und noch nicht vergeben
-        en = len(bf_sel) == 1 and bool(tx := self.ui.bf_combo.currentText()) and (BahnhofElement(BahnhofElement.Typ.BF, tx) not in self.bahnhofgraph)
+        en = (
+            len(bf_sel) == 1
+            and bool(tx := self.ui.bf_combo.currentText())
+            and (BahnhofElement(BahnhofElement.Typ.BF, tx) not in self.bahnhofgraph)
+        )
         self.ui.bf_rename_button.setEnabled(en)
 
         # einzelner bft gewählt, combo-text vorhanden und noch nicht vergeben
-        en = len(bft_sel) == 1 and bool(tx := self.ui.bft_combo.currentText()) and (BahnhofElement(BahnhofElement.Typ.BFT, tx) not in self.bahnhofgraph)
+        en = (
+            len(bft_sel) == 1
+            and bool(tx := self.ui.bft_combo.currentText())
+            and (BahnhofElement(BahnhofElement.Typ.BFT, tx) not in self.bahnhofgraph)
+        )
         self.ui.bft_rename_button.setEnabled(en)
 
         # einzelner bs gewählt, combo-text vorhanden und noch nicht vergeben
-        en = len(bs_sel) == 1 and bool(tx := self.ui.bs_combo.currentText()) and (BahnhofElement(BahnhofElement.Typ.BS, tx) not in self.bahnhofgraph)
+        en = (
+            len(bs_sel) == 1
+            and bool(tx := self.ui.bs_combo.currentText())
+            and (BahnhofElement(BahnhofElement.Typ.BS, tx) not in self.bahnhofgraph)
+        )
         self.ui.bs_rename_button.setEnabled(en)
 
     def update_agl_widget_states(self):
@@ -832,10 +1008,17 @@ class BahnhofEditor(QObject):
         """
 
         selection = self.get_agl_selection()
-        anst_sel = {self.agl_table_model.row_data[gl][BahnhofElement.Typ.ANST] for gl in selection}
+        anst_sel = {
+            self.agl_table_model.row_data[gl][BahnhofElement.Typ.ANST]
+            for gl in selection
+        }
 
         # gleiswahl >= 1 , combo-text vorhanden und noch nicht vergeben
-        en = len(selection) >= 1 and bool(tx := self.ui.anst_combo.currentText()) and (BahnhofElement(BahnhofElement.Typ.ANST, tx) in self.bahnhofgraph)
+        en = (
+            len(selection) >= 1
+            and bool(tx := self.ui.anst_combo.currentText())
+            and (BahnhofElement(BahnhofElement.Typ.ANST, tx) in self.bahnhofgraph)
+        )
         self.ui.anst_group_button.setEnabled(en)
 
         # einzelne anst gewählt
@@ -843,10 +1026,14 @@ class BahnhofEditor(QObject):
         self.ui.anst_ungroup_button.setEnabled(en)
 
         # einzelner anst gewählt, combo-text vorhanden und noch nicht vergeben
-        en = len(anst_sel) == 1 and bool(tx := self.ui.anst_combo.currentText()) and (BahnhofElement(BahnhofElement.Typ.ANST, tx) not in self.bahnhofgraph)
+        en = (
+            len(anst_sel) == 1
+            and bool(tx := self.ui.anst_combo.currentText())
+            and (BahnhofElement(BahnhofElement.Typ.ANST, tx) not in self.bahnhofgraph)
+        )
         self.ui.anst_rename_button.setEnabled(en)
 
-    def group_elements(self, level: str, element: Optional[str] = None):
+    def group_elements(self, level: BahnhofElement.Typ, element: Optional[str] = None):
         """
         Gruppiert die ausgewählten Elemente zu einer übergeordneten Gruppe.
         """
@@ -854,29 +1041,37 @@ class BahnhofEditor(QObject):
         if level is BahnhofElement.Typ.ANST:
             gleise = self.get_agl_selection()
             table_model = self.agl_table_model
-        elif level in {BahnhofElement.Typ.BF, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BS}:
+        elif level in {
+            BahnhofElement.Typ.BF,
+            BahnhofElement.Typ.BFT,
+            BahnhofElement.Typ.BS,
+        }:
             gleise = self.get_gl_selection()
             table_model = self.gl_table_model
         else:
-            raise ValueError(f'Invalid level {level}')
+            raise ValueError(f"Invalid level {level}")
 
         if table_model.group_elements(gleise, level, element):
             pass
             # self.update_widgets()
 
-    def ungroup_element(self, level: str):
+    def ungroup_element(self, level: BahnhofElement.Typ):
         if level is BahnhofElement.Typ.ANST:
             sel = self.get_agl_selection()
             table_model = self.agl_table_model
-        elif level in {BahnhofElement.Typ.BF, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BS}:
+        elif level in {
+            BahnhofElement.Typ.BF,
+            BahnhofElement.Typ.BFT,
+            BahnhofElement.Typ.BS,
+        }:
             sel = self.get_gl_selection()
             table_model = self.gl_table_model
         else:
-            raise ValueError(f'Invalid level {level}')
+            raise ValueError(f"Invalid level {level}")
 
         table_model.ungroup_elements(sel, level)
 
-    def rename_element(self, level: str, combo: QtWidgets.QComboBox):
+    def rename_element(self, level: BahnhofElement.Typ, combo: QtWidgets.QComboBox):
         """
         Renames an element in the graph and updates the model accordingly.
         """
@@ -884,11 +1079,15 @@ class BahnhofEditor(QObject):
         if level is BahnhofElement.Typ.ANST:
             sel = self.get_agl_selection()
             table_model = self.agl_table_model
-        elif level in {BahnhofElement.Typ.BF, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BS}:
+        elif level in {
+            BahnhofElement.Typ.BF,
+            BahnhofElement.Typ.BFT,
+            BahnhofElement.Typ.BS,
+        }:
             sel = self.get_gl_selection()
             table_model = self.gl_table_model
         else:
-            raise ValueError(f'Invalid level {level}')
+            raise ValueError(f"Invalid level {level}")
 
         sel = {table_model.row_data[gl][level] for gl in sel}
         if len(sel) != 1:
@@ -903,14 +1102,23 @@ class BahnhofEditor(QObject):
     def gl_table_model_changed(self):
         if self.in_update:
             return
-        self.update_lists_and_states(levels={BahnhofElement.Typ.BF, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BS, BahnhofElement.Typ.GL})
+        self.update_lists_and_states(
+            levels={
+                BahnhofElement.Typ.BF,
+                BahnhofElement.Typ.BFT,
+                BahnhofElement.Typ.BS,
+                BahnhofElement.Typ.GL,
+            }
+        )
         self.changed_Event.notify()
 
     @Slot()
     def agl_table_model_changed(self):
         if self.in_update:
             return
-        self.update_lists_and_states(levels={BahnhofElement.Typ.ANST, BahnhofElement.Typ.AGL})
+        self.update_lists_and_states(
+            levels={BahnhofElement.Typ.ANST, BahnhofElement.Typ.AGL}
+        )
         self.changed_Event.notify()
 
     @Slot()
@@ -1014,7 +1222,9 @@ class BahnhofEditor(QObject):
     def agl_combo_text_changed(self):
         self.agl_table_filter.beginResetModel()
         try:
-            self.agl_table_filter.filter_text = self.ui.agl_combo.currentText().casefold()
+            self.agl_table_filter.filter_text = (
+                self.ui.agl_combo.currentText().casefold()
+            )
         finally:
             self.agl_table_filter.endResetModel()
         self.adjust_geometry()
