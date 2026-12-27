@@ -2,11 +2,10 @@
 Bildfahrplanfenster
 """
 
-from collections import namedtuple
+from collections.abc import Generator, Iterable
 from dataclasses import dataclass, field
-from functools import partial, wraps
 import logging
-from typing import Callable, Generator, Optional, Tuple, Iterable
+from typing import cast
 
 from PySide6.QtCore import Slot, QStringListModel
 from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
@@ -14,8 +13,13 @@ from matplotlib.figure import Figure
 from PySide6 import QtWidgets
 
 from stskit.dispo.anlage import Anlage
+from stskit.dispo.betrieb import JournalIDType
 from stskit.model.bahnhofgraph import BahnhofElement
-from stskit.model.ereignisgraph import EreignisGraphNode, EreignisGraphEdge, EreignisLabelType
+from stskit.model.ereignisgraph import (
+    EreignisGraphNode,
+    EreignisGraphEdge,
+    EreignisLabelType,
+)
 from stskit.plugin.stsobj import time_to_minutes
 from stskit.plugin.stsplugin import PluginClient
 from stskit.plots.bildfahrplan import BildfahrplanPlot
@@ -26,6 +30,7 @@ from stskit.qt.ui_bildfahrplan import Ui_BildfahrplanWindow
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
+
 
 @dataclass(order=True, frozen=True)
 class AuswahlMuster:
@@ -57,6 +62,7 @@ class AuswahlMuster:
         ziel: Label des Endpunkts der Kante.
             Der entsprechende Knoten muss im Bildgraph vorkommen.
     """
+
     index: int
     typ: str
     knoten: EreignisGraphNode = field(compare=False)
@@ -65,14 +71,18 @@ class AuswahlMuster:
     ziel: EreignisLabelType
 
 
-def auswahl_muster_filtern(alle_muster: Iterable[AuswahlMuster],
-                           index: int | None = None,
-                           typen: set[str] | None = None) -> Generator[AuswahlMuster, None, None]:
+def auswahl_muster_filtern(
+    alle_muster: Iterable[AuswahlMuster],
+    index: int | None = None,
+    typen: set[str] | None = None,
+) -> Generator[AuswahlMuster, None, None]:
     """
     Liste von Auswahlmustern nach Index und/oder Typ filtern
     """
     for muster in alle_muster:
-        if (index is None or muster.index == index) and (typen is None or muster.typ in typen):
+        if (index is None or muster.index == index) and (
+            typen is None or muster.typ in typen
+        ):
             yield muster
 
 
@@ -87,7 +97,10 @@ class GleiswahlDialog(QtWidgets.QDialog):
         self.list_box.addItems(list(gleise))
         self.list_box.currentTextChanged.connect(self.text_changed)
 
-        buttons = QtWidgets.QDialogButtonBox.Ok | QtWidgets.QDialogButtonBox.Cancel
+        buttons = (
+            QtWidgets.QDialogButtonBox.StandardButton.Ok
+            | QtWidgets.QDialogButtonBox.StandardButton.Cancel
+        )
         self.button_box = QtWidgets.QDialogButtonBox(buttons)
         self.button_box.accepted.connect(self.accept)
         self.button_box.rejected.connect(self.reject)
@@ -102,7 +115,6 @@ class GleiswahlDialog(QtWidgets.QDialog):
 
 
 class BildFahrplanWindow(QtWidgets.QMainWindow):
-
     def __init__(self, zentrale: DatenZentrale):
         super().__init__()
 
@@ -119,9 +131,9 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         self.setWindowTitle("Streckenfahrplan")
 
         self.display_canvas = FigureCanvas(Figure(figsize=(5, 3)))
-        self.ui.displayLayout = QtWidgets.QHBoxLayout(self.ui.grafikWidget)
-        self.ui.displayLayout.setObjectName("displayLayout")
-        self.ui.displayLayout.addWidget(self.display_canvas)
+        display_layout = QtWidgets.QHBoxLayout(self.ui.grafikWidget)
+        display_layout.setObjectName("display_layout")
+        display_layout.addWidget(self.display_canvas)
 
         self.ui.actionSetup.triggered.connect(self.settings_button_clicked)
         self.ui.actionPlusEins.triggered.connect(self.action_plus_eins)
@@ -131,14 +143,20 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         self.ui.actionAbfahrtAbwarten.triggered.connect(self.action_abfahrt_abwarten)
         self.ui.actionKreuzung.triggered.connect(self.action_kreuzung_abwarten)
         self.ui.actionZugfolge.setEnabled(False)
-        self.ui.actionBetriebshaltEinfuegen.triggered.connect(self.action_betriebshalt_einfuegen)
-        self.ui.actionVorzeitigeAbfahrt.triggered.connect(self.action_vorzeitige_abfahrt)
+        self.ui.actionBetriebshaltEinfuegen.triggered.connect(
+            self.action_betriebshalt_einfuegen
+        )
+        self.ui.actionVorzeitigeAbfahrt.triggered.connect(
+            self.action_vorzeitige_abfahrt
+        )
 
         self.ui.stackedWidget.currentChanged.connect(self.page_changed)
 
         self.vordefiniert_model = QStringListModel()
         self.ui.vordefiniert_combo.setModel(self.vordefiniert_model)
-        self.ui.vordefiniert_combo.currentIndexChanged.connect(self.strecke_selection_changed)
+        self.ui.vordefiniert_combo.currentIndexChanged.connect(
+            self.strecke_selection_changed
+        )
         self.von_model = QStringListModel()
         self.ui.von_combo.setModel(self.von_model)
         self.ui.von_combo.currentIndexChanged.connect(self.strecke_selection_changed)
@@ -208,9 +226,15 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         self.updating = True
 
         bg = self.anlage.bahnhofgraph
-        bst_liste = sorted(bg.list_children(bg.root(), {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}))
+        bst_liste = sorted(
+            bg.list_children(
+                bg.root(), {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST}
+            )
+        )
         bst_liste = ["", *map(str, bst_liste)]
-        strecken_liste = sorted(self.anlage.strecken.strecken.keys(), key=self.anlage.strecken.ordnung.get)  # ty:ignore[no-matching-overload]
+        strecken_liste = sorted(
+            self.anlage.strecken.strecken.keys(), key=self.anlage.strecken.ordnung.get
+        )  # ty:ignore[no-matching-overload]
 
         self.von_model.setStringList(bst_liste)
         self.via_model.setStringList(bst_liste)
@@ -223,19 +247,27 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         nach = self.plot.strecke_nach
 
         try:
-            self.ui.vordefiniert_combo.setCurrentIndex(self.vordefiniert_model.stringList().index(name))
+            self.ui.vordefiniert_combo.setCurrentIndex(
+                self.vordefiniert_model.stringList().index(name)
+            )
         except ValueError:
             pass
         try:
-            self.ui.von_combo.setCurrentIndex(self.von_model.stringList().index(str(von)))
+            self.ui.von_combo.setCurrentIndex(
+                self.von_model.stringList().index(str(von))
+            )
         except ValueError:
             pass
         try:
-            self.ui.via_combo.setCurrentIndex(self.via_model.stringList().index(str(via)))
+            self.ui.via_combo.setCurrentIndex(
+                self.via_model.stringList().index(str(via))
+            )
         except ValueError:
             pass
         try:
-            self.ui.nach_combo.setCurrentIndex(self.nach_model.stringList().index(str(nach)))
+            self.ui.nach_combo.setCurrentIndex(
+                self.nach_model.stringList().index(str(nach))
+            )
         except ValueError:
             pass
 
@@ -268,18 +300,23 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         self.ui.actionSetup.setChecked(not display_mode)
         self.ui.actionFix.setEnabled(display_mode and False)  # not implemented
 
-        auswahl_muster = self.auswahl_unterscheiden() if display_mode and trasse_auswahl else []
+        auswahl_muster = (
+            self.auswahl_unterscheiden() if display_mode and trasse_auswahl else []
+        )
         auswahl_indices = {m.index for m in auswahl_muster}
         auswahl_typen = {m.typ for m in auswahl_muster}
         auswahl_zid = {m.knoten.zid for m in auswahl_muster}
         auswahl_bst = {m.knoten.bst for m in auswahl_muster}
         auswahl_index_typen = {(m.index, m.typ) for m in auswahl_muster}
 
-        w = len(auswahl_indices) == 1 and bool(auswahl_typen.intersection({'A-Ab', 'A-An', 'H-Ab', 'P-An'}))
+        w = len(auswahl_indices) == 1 and bool(
+            auswahl_typen.intersection({"A-Ab", "A-An", "H-Ab", "P-An"})
+        )
         self.ui.actionPlusEins.setEnabled(w)
         self.ui.actionMinusEins.setEnabled(w)
 
         for jid in self.zentrale.betrieb.journal.entries.keys():
+            jid = cast(JournalIDType, jid)
             if jid.zid in auswahl_zid and jid.bst in auswahl_bst:
                 w = True
                 break
@@ -294,28 +331,40 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         )
         self.ui.actionVorzeitigeAbfahrt.setEnabled(w)
 
-        w1 = (len(auswahl_indices) == 2 and
-              len(auswahl_zid) == 2 and
-              bool(auswahl_index_typen.intersection({(0, 'H-Ab')})) and
-              bool(auswahl_index_typen.intersection({(1, 'H-Ab')})))
+        w1 = (
+            len(auswahl_indices) == 2
+            and len(auswahl_zid) == 2
+            and bool(auswahl_index_typen.intersection({(0, "H-Ab")}))
+            and bool(auswahl_index_typen.intersection({(1, "H-Ab")}))
+        )
         self.ui.actionAbfahrtAbwarten.setEnabled(w1)
-        w2 = (len(auswahl_indices) == 2 and
-              len(auswahl_zid) == 2 and
-              bool(auswahl_index_typen.intersection({(0, 'H-Ab')})) and
-              bool(auswahl_index_typen.intersection({(1, 'An-H')})))
+        w2 = (
+            len(auswahl_indices) == 2
+            and len(auswahl_zid) == 2
+            and bool(auswahl_index_typen.intersection({(0, "H-Ab")}))
+            and bool(auswahl_index_typen.intersection({(1, "An-H")}))
+        )
         self.ui.actionAnkunftAbwarten.setEnabled(w2)
-        w3 = (len(auswahl_indices) == 2 and
-              len(auswahl_zid) == 2 and
-              len(auswahl_bst) == 1 and
-              bool(auswahl_index_typen.intersection({(0, 'H-Ab')})) and
-              bool(auswahl_index_typen.intersection({(1, 'H-Ab')})))
+        w3 = (
+            len(auswahl_indices) == 2
+            and len(auswahl_zid) == 2
+            and len(auswahl_bst) == 1
+            and bool(auswahl_index_typen.intersection({(0, "H-Ab")}))
+            and bool(auswahl_index_typen.intersection({(1, "H-Ab")}))
+        )
         self.ui.actionKreuzung.setEnabled(w3)
 
-        w = len(auswahl_indices) == 1 and bool(auswahl_typen.intersection({'H-Ab', 'S'}))
+        w = len(auswahl_indices) == 1 and bool(
+            auswahl_typen.intersection({"H-Ab", "S"})
+        )
         if w:
-            m1 = next(auswahl_muster_filtern(auswahl_muster, index=0, typen={'H-Ab'}), None)
-            m2 = next(auswahl_muster_filtern(auswahl_muster, index=0, typen={'S'}), None)
-            bh_ein = m2 is not None or m1 is not None and m1.kante.typ == 'D'
+            m1 = next(
+                auswahl_muster_filtern(auswahl_muster, index=0, typen={"H-Ab"}), None
+            )
+            m2 = next(
+                auswahl_muster_filtern(auswahl_muster, index=0, typen={"S"}), None
+            )
+            bh_ein = m2 is not None or m1 is not None and m1.kante.typ == "D"
         else:
             bh_ein = False
         self.ui.actionBetriebshaltEinfuegen.setEnabled(bh_ein)
@@ -332,24 +381,26 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
 
         name = self.ui.vordefiniert_combo.currentText()
         try:
-            von = BahnhofElement(*self.ui.von_combo.currentText().split(" ", 1))
+            von = BahnhofElement.from_string(self.ui.von_combo.currentText())
         except TypeError:
             von = None
         try:
-            via = BahnhofElement(*self.ui.via_combo.currentText().split(" ", 1))
+            via = BahnhofElement.from_string(self.ui.via_combo.currentText())
         except TypeError:
             via = None
         try:
-            nach = BahnhofElement(*self.ui.nach_combo.currentText().split(" ", 1))
+            nach = BahnhofElement.from_string(self.ui.nach_combo.currentText())
         except TypeError:
             nach = None
 
         changed = name != self.plot.strecken_name
         if not name:
-            changed = changed or \
-                      von != self.plot.strecke_von or \
-                      nach != self.plot.strecke_nach or \
-                      via != self.plot.strecke_via
+            changed = (
+                changed
+                or von != self.plot.strecke_von
+                or nach != self.plot.strecke_nach
+                or via != self.plot.strecke_via
+            )
 
         if changed:
             self.plot.strecken_name = name
@@ -420,23 +471,50 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
             except KeyError:
                 continue
 
-            if node_data.typ == 'S':
-                edge_data = self.plot.bildgraph.get_edge_data(*self.plot.auswahl_kanten[index], default=None)
-                if edge_data.typ == 'P':
-                    muster.append(AuswahlMuster(index, 'S', node_data, edge_data, *self.plot.auswahl_kanten[index]))
+            if node_data.typ == "S":
+                edge_data = self.plot.bildgraph.get_edge_data(
+                    *self.plot.auswahl_kanten[index], default=None
+                )
+                if edge_data.typ == "P":
+                    muster.append(
+                        AuswahlMuster(
+                            index,
+                            "S",
+                            node_data,
+                            edge_data,
+                            *self.plot.auswahl_kanten[index],
+                        )
+                    )
                 continue
 
             try:
                 for u, v, data in self.plot.bildgraph.in_edges(node_label, data=True):
-                    if data.typ == 'A':
-                        muster.append(AuswahlMuster(index, 'A-' + node_data.typ, node_data, data, u, v))
-                    elif node_data['typ'] == 'Ab' and data['typ'] in {'B', 'D', 'H'}:
-                        muster.append(AuswahlMuster(index, 'H-Ab', node_data, data, u, v))
-                    elif node_data['typ'] == 'An' and data['typ'] == 'P':
-                        muster.append(AuswahlMuster(index, 'P-An', node_data, data, u, v))
+                    if data.typ == "A":
+                        muster.append(
+                            AuswahlMuster(
+                                index, "A-" + node_data.typ, node_data, data, u, v
+                            )
+                        )
+                    elif node_data["typ"] == "Ab" and data["typ"] in {"B", "D", "H"}:
+                        muster.append(
+                            AuswahlMuster(index, "H-Ab", node_data, data, u, v)
+                        )
+                    elif node_data["typ"] == "An" and data["typ"] == "P":
+                        muster.append(
+                            AuswahlMuster(index, "P-An", node_data, data, u, v)
+                        )
                 for u, v, data in self.plot.bildgraph.out_edges(node_label, data=True):
-                    if node_data['typ'] == 'An' and data['typ'] in {'B', 'D', 'H', 'E', 'F', 'K'}:
-                        muster.append(AuswahlMuster(index, 'An-H', node_data, data, u, v))
+                    if node_data["typ"] == "An" and data["typ"] in {
+                        "B",
+                        "D",
+                        "H",
+                        "E",
+                        "F",
+                        "K",
+                    }:
+                        muster.append(
+                            AuswahlMuster(index, "An-H", node_data, data, u, v)
+                        )
             except KeyError:
                 pass
 
@@ -465,7 +543,11 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
 
         typen = ["A-Ab", "A-An", "H-Ab", "P-An"]
         auswahl_muster = self.auswahl_unterscheiden()
-        gefiltert = [muster for muster in auswahl_muster if muster.index == 0 and muster.typ in typen]
+        gefiltert = [
+            muster
+            for muster in auswahl_muster
+            if muster.index == 0 and muster.typ in typen
+        ]
         sortiert = sorted(gefiltert, key=lambda muster: typen.index(muster.typ))
         try:
             muster = sortiert[0]
@@ -473,10 +555,10 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
             self.ui.zuginfoLabel.setText("Ungültige Auswahl")
             return
 
-        if muster.typ in {'A-An', 'A-Ab', 'P-An'}:
+        if muster.typ in {"A-An", "A-Ab", "P-An"}:
             target = muster.ziel
             kante = (muster.start, muster.ziel)
-        elif muster.typ in {'H-Ab'}:
+        elif muster.typ in {"H-Ab"}:
             target = muster.start
             kante = None
         else:
@@ -501,12 +583,14 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
 
         auswahl_muster = self.auswahl_unterscheiden()
         try:
-            muster = next(auswahl_muster_filtern(auswahl_muster, index=0, typen={'H-Ab', 'A-Ab'}))
+            muster = next(
+                auswahl_muster_filtern(auswahl_muster, index=0, typen={"H-Ab", "A-Ab"})
+            )
         except StopIteration:
             self.ui.zuginfoLabel.setText("Ungültige Auswahl")
             return
 
-        if muster.typ in {'H-Ab', 'A-Ab'}:
+        if muster.typ in {"H-Ab", "A-Ab"}:
             target = muster.ziel
         else:
             return
@@ -546,14 +630,18 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
 
         auswahl_muster = self.auswahl_unterscheiden()
         try:
-            ziel = next(auswahl_muster_filtern(auswahl_muster, index=0, typen={'H-Ab'}))
-            referenz = next(auswahl_muster_filtern(auswahl_muster, index=1, typen={'H-Ab'}))
+            ziel = next(auswahl_muster_filtern(auswahl_muster, index=0, typen={"H-Ab"}))
+            referenz = next(
+                auswahl_muster_filtern(auswahl_muster, index=1, typen={"H-Ab"})
+            )
         except StopIteration:
             self.ui.zuginfoLabel.setText("Ungültige Auswahl")
             return
 
         try:
-            self.zentrale.betrieb.abfahrt_abwarten(ziel.knoten, referenz.knoten, wartezeit=2)
+            self.zentrale.betrieb.abfahrt_abwarten(
+                ziel.knoten, referenz.knoten, wartezeit=2
+            )
         except (KeyError, ValueError) as e:
             self.ui.zuginfoLabel.setText(str(e))
 
@@ -574,14 +662,18 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
 
         auswahl_muster = self.auswahl_unterscheiden()
         try:
-            ziel = next(auswahl_muster_filtern(auswahl_muster, index=0, typen={'H-Ab'}))
-            referenz = next(auswahl_muster_filtern(auswahl_muster, index=1, typen={'An-H'}))
+            ziel = next(auswahl_muster_filtern(auswahl_muster, index=0, typen={"H-Ab"}))
+            referenz = next(
+                auswahl_muster_filtern(auswahl_muster, index=1, typen={"An-H"})
+            )
         except StopIteration:
             self.ui.zuginfoLabel.setText("Ungültige Auswahl")
             return
 
         try:
-            self.zentrale.betrieb.ankunft_abwarten(ziel.knoten, referenz.knoten, wartezeit=1)
+            self.zentrale.betrieb.ankunft_abwarten(
+                ziel.knoten, referenz.knoten, wartezeit=1
+            )
         except (KeyError, ValueError) as e:
             self.ui.zuginfoLabel.setText(str(e))
 
@@ -600,8 +692,10 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         """
 
         auswahl_muster = self.auswahl_unterscheiden()
-        auswahl_muster = sorted(auswahl_muster_filtern(auswahl_muster, typen={'H-Ab'}),
-                                key=lambda k: k.index)
+        auswahl_muster = sorted(
+            auswahl_muster_filtern(auswahl_muster, typen={"H-Ab"}),
+            key=lambda k: k.index,
+        )
         auswahl_knoten = [m.knoten for m in auswahl_muster]
         try:
             self.zentrale.betrieb.kreuzung_abwarten(*auswahl_knoten, wartezeit=0)
@@ -635,11 +729,13 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
             return
 
         match auswahl_muster[0].typ:
-            case 'H-Ab':
+            case "H-Ab":
                 gleis = halt_data.gleis_bst
                 zeit = halt_data.t_plan
-            case 'S':
-                gleise = sorted(self.anlage.bahnhofgraph.bahnhofgleise(halt_data.bst.name))
+            case "S":
+                gleise = sorted(
+                    self.anlage.bahnhofgraph.bahnhofgleise(halt_data.bst.name)
+                )
                 dlg = GleiswahlDialog(gleise, parent=self)
                 if dlg.exec():
                     gleis = BahnhofElement(BahnhofElement.Typ.GL, dlg.auswahl)
@@ -651,7 +747,9 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
                 return
 
         try:
-            self.zentrale.betrieb.betriebshalt_einfuegen(halt_data, kante, gleis, zeit, wartezeit=1)
+            self.zentrale.betrieb.betriebshalt_einfuegen(
+                halt_data, kante, gleis, zeit, wartezeit=1
+            )
         except (KeyError, ValueError) as e:
             self.ui.zuginfoLabel.setText(str(e))
 
@@ -669,7 +767,7 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         """
 
         auswahl_muster = self.auswahl_unterscheiden()
-        if len(auswahl_muster) != 1 or auswahl_muster[0].kante.typ not in {'B'}:
+        if len(auswahl_muster) != 1 or auswahl_muster[0].kante.typ not in {"B"}:
             self.ui.zuginfoLabel.setText("Ungültige Auswahl")
             return
         else:
