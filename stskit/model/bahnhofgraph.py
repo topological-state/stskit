@@ -631,7 +631,7 @@ class BahnhofGraph(nx.DiGraph):
         anst = self.find_superior(BahnhofElement(BahnhofElement.Typ.AGL, gleis), {BahnhofElement.Typ.ANST})
         return anst.name
 
-    def bahnhofgleise(self, bahnhof: str) -> Iterable[str]:
+    def bahnhofgleise(self, bahnhof: str) -> Generator[str]:
         """
         Listet die zu einem Bahnhof gehörenden Gleise auf.
 
@@ -656,7 +656,7 @@ class BahnhofGraph(nx.DiGraph):
             logger.exception(e)
             raise KeyError(f"Bf {bahnhof} ist im Bahnhofgraph nicht verzeichnet.")
 
-    def bahnhofteilgleise(self, bahnhofteil: str) -> Iterable[str]:
+    def bahnhofteilgleise(self, bahnhofteil: str) -> Generator[str]:
         """
         Listet die zu einem Bahnhofteil gehörenden Gleise auf.
 
@@ -681,7 +681,7 @@ class BahnhofGraph(nx.DiGraph):
             logger.exception(e)
             raise KeyError(f"Bft {bahnhofteil} ist im Bahnhofgraph nicht verzeichnet.")
 
-    def anschlussgleise(self, anst: str) -> Iterable[str]:
+    def anschlussgleise(self, anst: str) -> Generator[str]:
         """
         Listet die zu einer Anschlussstelle gehörenden Gleise auf.
 
@@ -706,7 +706,7 @@ class BahnhofGraph(nx.DiGraph):
             logger.exception(e)
             raise KeyError(f"Anst {anst} ist im Bahnhofgraph nicht verzeichnet.")
 
-    def bahnhoefe(self) -> Iterable[str]:
+    def bahnhoefe(self) -> Generator[str]:
         """
         Listet alle Bahnhöfe auf.
 
@@ -718,7 +718,7 @@ class BahnhofGraph(nx.DiGraph):
             assert isinstance(node, BahnhofElement)
             yield node.name
 
-    def anschlussstellen(self) -> Iterable[str]:
+    def anschlussstellen(self) -> Generator[str]:
         """
         Listet alle Anschlussstellen auf.
 
