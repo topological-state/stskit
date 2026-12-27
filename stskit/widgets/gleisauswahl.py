@@ -13,13 +13,14 @@ Alle Ebenen haben nur eine Spalte.
 """
 
 from __future__ import annotations
+from collections.abc import Iterable
 import logging
-from typing import AbstractSet, Any, Dict, Iterable, List, Optional, Sequence, Set, Tuple, Type, Union
+from typing import Any, cast
 
 import networkx as nx
 
-from PySide6 import QtCore, QtWidgets
-from PySide6.QtCore import QModelIndex
+from PySide6 import QtCore
+from PySide6.QtCore import QModelIndex, QPersistentModelIndex
 
 from stskit.dispo.anlage import Anlage
 from stskit.model.bahnhofgraph import BahnhofElement
@@ -35,12 +36,20 @@ class GleisauswahlItem:
     Wird intern von GleisauswahlModell verwendet.
     """
 
-    TYPEN: set[BahnhofElement.Typ | str] = {"root", "Kat", BahnhofElement.Typ.ANST, BahnhofElement.Typ.AGL, BahnhofElement.Typ.BF, BahnhofElement.Typ.BFT, BahnhofElement.Typ.BS, BahnhofElement.Typ.GL}
+    TYPEN: set[BahnhofElement.Typ | str] = {
+        "root",
+        "Kat",
+        BahnhofElement.Typ.ANST,
+        BahnhofElement.Typ.AGL,
+        BahnhofElement.Typ.BF,
+        BahnhofElement.Typ.BFT,
+        BahnhofElement.Typ.BS,
+        BahnhofElement.Typ.GL,
+    }
 
-    def __init__(self,
-                 modell: GleisauswahlModell,
-                 typ: BahnhofElement.Typ | str,
-                 name: str):
+    def __init__(
+        self, modell: GleisauswahlModell, typ: BahnhofElement.Typ | str, name: str
+    ):
         super().__init__()
         assert typ in self.TYPEN, f"Unbekannter GleisauswahlItem-Typ {typ}"
         self.modell = modell
@@ -86,61 +95,69 @@ class GleisauswahlItem:
             undefined = 0
             for item in self._children:
                 state = item.checkState()
-                if state == QtCore.Qt.Checked:
+                if state == QtCore.Qt.CheckState.Checked:
                     checked += 1
-                elif state == QtCore.Qt.Unchecked:
+                elif state == QtCore.Qt.CheckState.Unchecked:
                     unchecked += 1
                 else:
                     undefined += 1
 
             if checked == len(self._children):
-                return QtCore.Qt.Checked
+                return QtCore.Qt.CheckState.Checked
             elif unchecked == len(self._children):
-                return QtCore.Qt.Unchecked
+                return QtCore.Qt.CheckState.Unchecked
             else:
-                return QtCore.Qt.PartiallyChecked
+                return QtCore.Qt.CheckState.PartiallyChecked
         else:
-            return QtCore.Qt.Checked if self._check_state else QtCore.Qt.Unchecked
+            return (
+                QtCore.Qt.CheckState.Checked
+                if self._check_state
+                else QtCore.Qt.CheckState.Unchecked
+            )
 
     def setCheckState(self, check_state: QtCore.Qt.CheckState):
         if len(self._children) == 0:
-            self._check_state = check_state == QtCore.Qt.Checked
+            self._check_state = check_state == QtCore.Qt.CheckState.Checked
 
     def flags(self):
-        flags = QtCore.Qt.ItemIsEnabled
+        flags = QtCore.Qt.ItemFlag.ItemIsEnabled
 
         if self.name:
-            flags = flags | QtCore.Qt.ItemIsSelectable | QtCore.Qt.ItemIsUserCheckable
+            flags = (
+                flags
+                | QtCore.Qt.ItemFlag.ItemIsSelectable
+                | QtCore.Qt.ItemFlag.ItemIsUserCheckable
+            )
         if self.typ in {BahnhofElement.Typ.GL, BahnhofElement.Typ.AGL}:
-            flags = flags | QtCore.Qt.ItemNeverHasChildren
+            flags = flags | QtCore.Qt.ItemFlag.ItemNeverHasChildren
         else:
-            flags = flags | QtCore.Qt.ItemIsAutoTristate
+            flags = flags | QtCore.Qt.ItemFlag.ItemIsAutoTristate
 
         return flags
 
     def data(self, column, role):
-        if role == QtCore.Qt.DisplayRole:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
             if column == 0:
                 return self.name
             if column == 1:
                 return ""
 
-        elif role == QtCore.Qt.CheckStateRole:
+        elif role == QtCore.Qt.ItemDataRole.CheckStateRole:
             if column == 0:
                 return self.checkState()
 
-        elif role == QtCore.Qt.UserRole:
+        elif role == QtCore.Qt.ItemDataRole.UserRole:
             if column == 0:
-                return BahnhofElement(self.typ, self.name)
+                return BahnhofElement(cast(BahnhofElement.Typ, self.typ), self.name)
 
         return None
 
     def setData(self, index: QModelIndex, value: Any, role: int) -> bool:
         column = index.column()
-        if role == QtCore.Qt.EditRole:
+        if role == QtCore.Qt.ItemDataRole.EditRole:
             return False
 
-        elif role == QtCore.Qt.CheckStateRole:
+        elif role == QtCore.Qt.ItemDataRole.CheckStateRole:
             value = QtCore.Qt.CheckState(value)
             if column == 0:
                 self.setCheckState(value)
@@ -151,7 +168,7 @@ class GleisauswahlItem:
                 self.modell.dataChanged.emit(index, index)
                 return True
 
-        elif role == QtCore.Qt.UserRole:
+        elif role == QtCore.Qt.ItemDataRole.UserRole:
             if column == 0:
                 self.typ = value.typ
                 self.name = value.name
@@ -172,16 +189,20 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
     gleise_definieren, set_auswahl und get_auswahl ein- und ausgelesen.
     """
 
-    def __init__(self, parent: Optional[QtCore.QObject]):
+    def __init__(self, parent: QtCore.QObject | None):
         super(GleisauswahlModell, self).__init__(parent)
         self._root = GleisauswahlItem(self, "root", "")
 
-        self.alle_gleise: Set[BahnhofElement] = set()
+        self.alle_gleise: set[BahnhofElement] = set()
 
-    def columnCount(self, parent: QModelIndex = ...) -> int:
+    def columnCount(
+        self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
+    ) -> int:
         return 1
 
-    def rowCount(self, parent: QModelIndex = ...) -> int:
+    def rowCount(
+        self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
+    ) -> int:
         if parent is ... or not parent.isValid():
             return self._root.childCount()
         else:
@@ -204,7 +225,10 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
             return 0 <= row < len(self.alle_gleise) and column == 0
         else:
             parent_item = self.getItem(parent)
-            return 0 <= row < parent_item.childCount() and 0 <= column < parent_item.columnCount()
+            return (
+                0 <= row < parent_item.childCount()
+                and 0 <= column < parent_item.columnCount()
+            )
 
     def getItem(self, index: QModelIndex) -> GleisauswahlItem:
         if index.isValid():
@@ -213,8 +237,10 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
                 return item
         return self._root
 
-    def parent(self, child: QModelIndex) -> QModelIndex:
-        if child.isValid():
+    def parent(
+        self, child: QModelIndex | QPersistentModelIndex | None = None, /
+    ) -> QModelIndex:  # ty:ignore[invalid-method-override]
+        if child is not None and child.isValid():
             p = child.internalPointer().parent()
             if p and p is not self._root:
                 return self.createIndex(p.row(), 0, p)
@@ -227,35 +253,49 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
             parent = _parent.internalPointer()
         parent.addChild(node)
 
-    def headerData(self, section: int, orientation: QtCore.Qt.Orientation, role: int = ...) -> Any:
-        if role == QtCore.Qt.DisplayRole:
-            if orientation == QtCore.Qt.Horizontal:
+    def headerData(
+        self,
+        section: int,
+        orientation: QtCore.Qt.Orientation,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
+        if role == QtCore.Qt.ItemDataRole.DisplayRole:
+            if orientation == QtCore.Qt.Orientation.Horizontal:
                 if section == 0:
                     return "Gleis"
 
         return None
 
-    def flags(self, index: QModelIndex) -> QtCore.Qt.ItemFlags:
+    def flags(self, index: QModelIndex | QPersistentModelIndex) -> QtCore.Qt.ItemFlag:
         if not index.isValid():
-            return QtCore.Qt.ItemIsEnabled
+            return QtCore.Qt.ItemFlag.ItemIsEnabled
 
         node: GleisauswahlItem = index.internalPointer()
         return node.flags()
 
-    def data(self, index: QModelIndex, role: int = ...) -> Any:
+    def data(
+        self,
+        index: QModelIndex | QPersistentModelIndex,
+        role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
+    ) -> Any:
         if not index.isValid():
             return None
 
         node: GleisauswahlItem = index.internalPointer()
         return node.data(index.column(), role)
 
-    def setData(self, index: QModelIndex, value: Any, role: int = ...) -> bool:
+    def setData(
+        self,
+        index: QModelIndex | QPersistentModelIndex,
+        value: Any,
+        role: int = QtCore.Qt.ItemDataRole.EditRole.value,
+    ) -> bool:
         if not index.isValid():
             return False
 
         node: GleisauswahlItem = index.internalPointer()
 
-        if role == QtCore.Qt.CheckStateRole:
+        if role == QtCore.Qt.ItemDataRole.CheckStateRole:
             value = QtCore.Qt.CheckState(value)
             node.setData(index, value, role)
 
@@ -271,7 +311,9 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
 
         return False
 
-    def gleise_definieren(self, anlage: Anlage, bahnsteige=True, anschluesse=False) -> None:
+    def gleise_definieren(
+        self, anlage: Anlage, bahnsteige=True, anschluesse=False
+    ) -> None:
         """
         Gleisliste aus Anlagendefinition übernehmen.
 
@@ -289,10 +331,14 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
 
         self.alle_gleise = set()
 
-        items: Dict[Tuple[str, str], GleisauswahlItem] = {}
+        items: dict[tuple[str, str], GleisauswahlItem] = {}
 
         if anschluesse:
-            alle_agl = (node for node in anlage.bahnhofgraph.nodes if node.typ is BahnhofElement.Typ.AGL)
+            alle_agl = (
+                node
+                for node in anlage.bahnhofgraph.nodes
+                if node.typ is BahnhofElement.Typ.AGL
+            )
             self.alle_gleise.update(alle_agl)
 
             anschluesse_item = GleisauswahlItem(self, "Kat", "Anschlüsse")
@@ -306,21 +352,31 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
                     anst_item.addChild(agl_item)
 
         if bahnsteige:
-            alle_gl = (node for node in anlage.bahnhofgraph.nodes if node.typ is BahnhofElement.Typ.GL)
+            alle_gl = (
+                node
+                for node in anlage.bahnhofgraph.nodes
+                if node.typ is BahnhofElement.Typ.GL
+            )
             self.alle_gleise.update(alle_gl)
 
             bahnsteige_item = GleisauswahlItem(self, "Kat", "Bahnsteige")
             self._root.addChild(bahnsteige_item)
             items[(BahnhofElement.Typ.BST, BahnhofElement.Typ.BF)] = bahnsteige_item
 
-            for node1, node2 in nx.dfs_edges(anlage.bahnhofgraph, source=(BahnhofElement.Typ.BST, BahnhofElement.Typ.BF)):
+            for node1, node2 in nx.dfs_edges(
+                anlage.bahnhofgraph,
+                source=(BahnhofElement.Typ.BST, BahnhofElement.Typ.BF),
+            ):
+                assert isinstance(node2, BahnhofElement)
                 item = GleisauswahlItem(self, node2.typ, node2.name)
                 items[node2] = item
                 items[node1].addChild(item)
 
         self.endResetModel()
 
-    def gleis_items(self, parent: Optional[GleisauswahlItem] = None, level: int = 0) -> Iterable[GleisauswahlItem]:
+    def gleis_items(
+        self, parent: GleisauswahlItem | None = None, level: int = 0
+    ) -> Iterable[GleisauswahlItem]:
         """
         Zu einem Parent gehörende Gleiselemente auflisten.
 
@@ -333,12 +389,16 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
             parent = self._root
         for i in range(parent.childCount()):
             item = parent.child(i)
+            if item is None:
+                continue
             if item.childCount() > 0:
-                yield from self.gleis_items(parent=item, level=level+1)
+                yield from self.gleis_items(parent=item, level=level + 1)
             else:
                 yield item
 
-    def set_auswahl(self, gleise: Union[AbstractSet[BahnhofElement], Iterable[BahnhofElement]]) -> None:
+    def set_auswahl(
+        self, gleise: Iterable[BahnhofElement] | Iterable[BahnhofElement]
+    ) -> None:
         """
         Auswahlstatus aller Gleise auf einmal setzen.
 
@@ -348,13 +408,22 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
 
         gleise = set(gleise)
         for item in self.gleis_items():
-            state = QtCore.Qt.Checked if BahnhofElement(item.typ, item.name) in gleise else QtCore.Qt.Unchecked
+            state = (
+                QtCore.Qt.CheckState.Checked
+                if BahnhofElement(cast(BahnhofElement.Typ, item.typ), item.name)
+                in gleise
+                else QtCore.Qt.CheckState.Unchecked
+            )
             item.setCheckState(state)
 
-        self.dataChanged.emit(self.index(0, 0, QModelIndex()),
-                              self.index(self._root.columnCount() - 1, self._root.childCount() - 1, QModelIndex()))
+        self.dataChanged.emit(
+            self.index(0, 0, QModelIndex()),
+            self.index(
+                self._root.columnCount() - 1, self._root.childCount() - 1, QModelIndex()
+            ),
+        )
 
-    def get_auswahl(self) -> Set[BahnhofElement]:
+    def get_auswahl(self) -> set[BahnhofElement]:
         """
         Auswahlstatus aller Gleise auf einmal auslesen.
 
@@ -363,9 +432,9 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
 
         gleise = set()
         for item in self.gleis_items():
-            element = BahnhofElement(item.typ, item.name)
+            element = BahnhofElement(cast(BahnhofElement.Typ, item.typ), item.name)
             state = item.checkState()
-            if element in self.alle_gleise and state == QtCore.Qt.Checked:
+            if element in self.alle_gleise and state == QtCore.Qt.CheckState.Checked:
                 gleise.add(element)
 
         return gleise
