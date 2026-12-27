@@ -41,7 +41,8 @@ class ZielPlot:
         """
         Zug auswählen
 
-        :param zid: Zug
+        Args:
+            zid: Zug
         """
 
         self.zid = zid

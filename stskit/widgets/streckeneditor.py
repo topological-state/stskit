@@ -388,7 +388,7 @@ class StreckenEditorModel(QAbstractTableModel):
 
     def _update(self):
         """
-        segments-Attribut aktualisieren
+        Segments-Attribut aktualisieren
 
         Führt die Attribute der Streckensegmente (segments) nach.
         Die Segmente müssen bereits existieren und station1 muss korrekt gesetzt sein.

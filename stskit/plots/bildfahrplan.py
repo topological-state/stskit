@@ -71,18 +71,17 @@ class BildfahrplanPlot:
         self._canvas.mpl_connect("pick_event", self.on_pick)
         self._canvas.mpl_connect("resize_event", self.on_resize)
 
-
     def default_strecke_waehlen(self):
         """
         Hauptstrecke auswählen.
 
         Die Hauptstrecke ist in der Anlage eingestellt.
         Wenn keine Hauptstrecke definiert ist, wird die längste Strecke der Anlage übernommen.
-
         Die Attribute strecken_name, strecke_von, strecke_nach und strecke_via werden entsprechend aktualisiert.
         Ruft ausserdem update_strecke() auf.
 
-        :return: None
+        Returns:
+            None
         """
 
         def laengste_strecke() -> str:
@@ -125,7 +124,8 @@ class BildfahrplanPlot:
         Berechnet die Strecke, Distanzen und den Streckengraphen.
         Muss nach jeder Änderung der Streckenattribute (strecke_name, strecke_von, etc.) aufgerufen werden.
 
-        :return: None
+        Returns:
+            None
         """
 
         self.streckengraph.clear()
@@ -204,7 +204,7 @@ class BildfahrplanPlot:
 
     def update_ereignisgraph(self):
         """
-        Zuege aus Ereignisgrpah uebernhemen.
+        Züge aus Ereignisgraph übernehmen.
 
         - bst aufloesen
         - zuege nach zeit filtern
@@ -212,8 +212,7 @@ class BildfahrplanPlot:
         - koordinaten ausrechnen
         - Grafikstil bestimmen
 
-        Verwendete Marker
-        -----------------
+        Verwendete Marker:
 
         '.' (Punkt) Planmässiger Halt
         '*' (Stern) E/F/K
@@ -221,8 +220,7 @@ class BildfahrplanPlot:
         'v' (Dreieck unten) abhängiger Halt
         'o' (Kreis) Auswahl
 
-        Verwendete Linienstile
-        ----------------------
+        Verwendete Linienstile:
 
         '--' (gestrichelt) Halt
         '-' (ausgezogen) Fahrt
@@ -462,19 +460,24 @@ class BildfahrplanPlot:
         self._axes.figure.tight_layout()  # ty:ignore[possibly-missing-attribute]
         self._axes.figure.canvas.draw()
 
-    def _stationen_markieren(self,
-                             x_labels: Iterable[str],
-                             x_labels_pos: Iterable[int | float],
-                             x_labels_stil: Iterable[str]):
+    def _stationen_markieren(
+        self,
+        x_labels: Iterable[str],
+        x_labels_pos: Iterable[int | float],
+        x_labels_stil: Iterable[str],
+    ):
         """
         Stationen mit vertikalen Linien markieren
 
-        :param x_labels: Liste von Bahnhof- oder Anschlussnamen (Bf oder Anst Typ)
-        :param x_labels_pos: Liste von x-Koordinaten der Stationen
-        :param x_labels_stil: Matplotlib-Linienstil (z.B. '-', '--', ':', '').
-            Bei leerem String wird keine Linie gezeichnet.
-            Bei einem String mit 'w', wird die Linie weiß gezeichnet.
-        :return: None
+        Args:
+            x_labels: Liste von Bahnhof- oder Anschlussnamen (Bf oder Anst Typ)
+            x_labels_pos: Liste von x-Koordinaten der Stationen
+            x_labels_stil: Matplotlib-Linienstil (z.B. '-', '--', ':', '').
+                Bei leerem String wird keine Linie gezeichnet.
+                Bei einem String mit 'w', wird die Linie weiß gezeichnet.
+
+        Returns:
+            None
         """
 
         if not x_labels_stil:
@@ -491,12 +494,15 @@ class BildfahrplanPlot:
 
     def _strecken_markieren(self, x_labels, x_labels_pos):
         """
-        strecken mit einer schraffur markieren
+        Strecken mit einer schraffur markieren
 
-        :param x_labels: liste von gleisnamen
-        :param x_labels_pos: liste von x-koordinaten der gleise
-        :param kwargs: kwargs-dict, der für die axes.bar-methode vorgesehen ist.
-        :return: None
+        Args:
+            x_labels: Liste von gleisnamen
+            x_labels_pos: Liste von x-koordinaten der gleise
+            kwargs: Kwargs-dict, der für die axes.bar-methode vorgesehen ist.
+
+        Returns:
+            None
         """
 
         try:
@@ -526,12 +532,11 @@ class BildfahrplanPlot:
 
         Zeichnet die Grafik neu.
 
-        :param event:
-        :return:
+        Args:
+            event:
         """
 
         self.draw_graph()
-
 
     def on_button_press(self, event):
         """
@@ -540,8 +545,8 @@ class BildfahrplanPlot:
         Aktualisiert die Grafik, wenn zuvor ein Pick-Event stattgefunden hat.
         Wenn kein Pick-Event stattgefunden hat, wird die aktuelle Trassenauswahl gelöscht.
 
-        :param event:
-        :return:
+        Args:
+            event:
         """
 
         if self._pick_event:
@@ -559,8 +564,8 @@ class BildfahrplanPlot:
 
         Hat im Moment keine Wirkung.
 
-        :param event:
-        :return:
+        Args:
+            event:
         """
 
         pass
@@ -572,8 +577,8 @@ class BildfahrplanPlot:
         Die Auswahl wird in _selected_edges gespeichert.
         Es können maximal zwei Trassen gewählt sein.
 
-        :param event:
-        :return:
+        Args:
+            event:
         """
 
         if event.mouseevent.inaxes == self._axes:
@@ -591,11 +596,13 @@ class BildfahrplanPlot:
 
             self.auswahl_text = [self.format_zuginfo(*tr) for tr in self.auswahl_kanten]
 
-    def select_trasse(self,
-                      strecken_edge: tuple[BahnhofElement, BahnhofElement, int],
-                      ereignis_edge: tuple[EreignisLabelType, EreignisLabelType],
-                      x: float | None,
-                      t: float | None):
+    def select_trasse(
+        self,
+        strecken_edge: tuple[BahnhofElement, BahnhofElement, int],
+        ereignis_edge: tuple[EreignisLabelType, EreignisLabelType],
+        x: float | None,
+        t: float | None,
+    ):
         """
         Zugtrasse selektieren
 
@@ -729,9 +736,12 @@ class BildfahrplanPlot:
         Beispiel:
         ICE 573 A-D: B 2 ab 15:30 +3, C 3 an 15:40 +3
 
-        :param u: Ausgangspunkt der Trasse im Ereignisgraph
-        :param v: Zielpunkt der Trasse im Ereignisgraph
-        :return: (str)
+        Args:
+            u: Ausgangspunkt der Trasse im Ereignisgraph
+            v: Zielpunkt der Trasse im Ereignisgraph
+
+        Returns:
+            (str)
         """
 
         abfahrt = self.bildgraph.nodes[u]

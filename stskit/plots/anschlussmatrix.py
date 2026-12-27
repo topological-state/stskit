@@ -51,9 +51,6 @@ ANSCHLUESSE_VERSPAETET = {ANSCHLUSS_WARNUNG, ANSCHLUSS_ABWARTEN, ANSCHLUSS_AUFGE
 
 class Anschlussmatrix:
     """
-    Attribute
-    ---------
-
     Die folgenden Attribute dienen zur Konfiguration:
 
     - bahnhof: Typ und Name des Bahnhofs.
@@ -328,7 +325,7 @@ class Anschlussmatrix:
 
     def plot(self, ax):
         """
-        anschlussmatrix auf matplotlib-achsen zeichnen
+        Anschlussmatrix auf matplotlib-achsen zeichnen
 
         Args:
             ax: matplotlib-Axes
@@ -437,12 +434,15 @@ class Anschlussmatrix:
 
     def _make_auswahl_matrix(self, auswahl: Iterable[Tuple[int, int]]):
         """
-        erstellt eine auswahlmatrix aus einer liste von anschlüssen
+        Erstellt eine auswahlmatrix aus einer liste von anschlüssen
 
-        :param auswahl: iterable von (zid_ab, zid_an)-tupeln
-            negative werte wählen eine ganze spalte bzw. zeile aus.
-        :return: matrix mit der gleichen grösse wie self.anschlussstatus.
-            die matrix enthält einsen an den ausgewählten anschlussrelationen und nullen in den übrigen elementen.
+        Args:
+            auswahl: Iterable von (zid_ab, zid_an)-tupeln
+                negative werte wählen eine ganze spalte bzw. zeile aus.
+
+        Returns:
+            Matrix mit der gleichen grösse wie self.anschlussstatus.
+            Die matrix enthält einsen an den ausgewählten anschlussrelationen und nullen in den übrigen elementen.
         """
 
         matrix = np.zeros_like(self.anschlussstatus)
@@ -490,11 +490,14 @@ class Anschlussmatrix:
 
     def abfahrt_suchen(self, ankunft_zid: int) -> List[int]:
         """
-        abfahrts-zid eines zuges suchen
+        Abfahrts-zid eines zuges suchen
 
-        :param ankunft_zid: zid bei ankunft
-        :return: zids bei abfahrt.
-            die liste kann kein (zug endet oder fährt ausserhalb des anschlussfensters weiter),
+        Args:
+            ankunft_zid: Zid bei ankunft
+
+        Returns:
+            Zids bei abfahrt.
+            Die liste kann kein (zug endet oder fährt ausserhalb des anschlussfensters weiter),
             ein (zug fährt weiter) oder
             zwei (zug flügelt) elemente enthalten.
         """

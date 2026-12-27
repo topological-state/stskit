@@ -348,10 +348,15 @@ class Anlage:
         """
         Konfiguration aus Konfigurationsdatei laden.
 
-        :param config_path: Verzeichnis mit den Konfigurationsdaten.
-            Der Dateiname wird aus der Anlagen-ID gebildet.
-        :return: None
-        :raise: OSError, JSONDecodeError(ValueError)
+        Args:
+            config_path: Verzeichnis mit den Konfigurationsdaten.
+                Der Dateiname wird aus der Anlagen-ID gebildet.
+
+        Returns:
+            None
+
+        Raises:
+            OSError, JSONDecodeError(ValueError)
         """
 
         default_path = Path(__file__).parent.parent / "config"

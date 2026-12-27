@@ -298,9 +298,10 @@ class SlotWarnung:
     @property
     def linestyle(self) -> str:
         """
-        linienstil
+        Linienstil
 
-        :return: "-" oder "--"
+        Returns:
+            "-" oder "--"
         """
 
         return "--"
@@ -308,9 +309,10 @@ class SlotWarnung:
     @property
     def linewidth(self) -> int:
         """
-        linienbreite verdoppeln bei konflikt oder kuppelvorgang.
+        Linienbreite verdoppeln bei konflikt oder kuppelvorgang.
 
-        :return: 1 oder 2
+        Returns:
+            1 oder 2
         """
 
         return WARNUNG_BREITE[self.status]
@@ -366,7 +368,7 @@ class Gleisbelegung:
 
         Args:
             slot: Betroffener Slot.
-        
+
         Returns:
             Zugehörige [SlotWarnung]-Objekten aus [warnungen].
         """
@@ -702,7 +704,7 @@ class Gleisbelegung:
             s1: erster Slot
             s2: zweiter Slot (später als s1)
             verbindungsart: 'E', 'F' oder 'K'
-        
+
         Returns:
             Generiert eine oder keine Slotwarnungen.
         """
@@ -756,9 +758,10 @@ class Gleisbelegung:
 class GleisbelegungPlot:
     """
     Grafische Darstellung der Gleisbelegung als Balkendiagramm in Matplotlib
-    
+
     Die Klasse registriert auch Mausklick- und Resize-Events.
     """
+
     def __init__(self, zentrale: DatenZentrale, canvas: FigureCanvasBase) -> None:
         self.zentrale = zentrale
         self.anlage = zentrale.anlage
@@ -789,7 +792,6 @@ class GleisbelegungPlot:
         self._canvas.mpl_connect("button_release_event", self.on_button_release)
         self._canvas.mpl_connect("pick_event", self.on_pick)
         self._canvas.mpl_connect("resize_event", self.on_resize)
-
 
     def grafik_update(self):
         """

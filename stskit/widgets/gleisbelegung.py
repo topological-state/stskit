@@ -22,8 +22,10 @@ logger.addHandler(logging.NullHandler())
 class GleisbelegungWindow(QtWidgets.QMainWindow):
     def __init__(self, zentrale: DatenZentrale, ansicht: str = BahnhofElement.Typ.GL):
         """
-        :param zentrale: DatenZentrale
-        :param ansicht: BahnhofElement.Typ.GL für Gleisbelegung von Bahnhöfen oder BahnhofElement.Typ.AGL für Ein- und Ausfahrten
+
+        Args:
+            zentrale: DatenZentrale
+            ansicht: BahnhofElement.Typ.GL für Gleisbelegung von Bahnhöfen oder BahnhofElement.Typ.AGL für Ein- und Ausfahrten
         """
 
         super().__init__()
@@ -236,12 +238,13 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
 
     def plan_update(self, *args, **kwargs):
         """
-        daten und grafik neu aufbauen.
+        Daten und Grafik neu aufbauen.
 
-        nötig, wenn sich z.b. der fahrplan oder verspätungsinformationen geändert haben.
-        einfache fensterereignisse werden von der grafikbibliothek selber bearbeitet.
+        Nötig, wenn sich z.B. der Fahrplan oder die Verspätungsinformationen geändert haben.
+        Einfache Fensterereignisse werden von der Grafikbibliothek selber bearbeitet.
 
-        :return: None
+        Returns:
+            None
         """
 
         if not self.plot.belegung.gleise:

@@ -1,7 +1,7 @@
 """
-schematischer netzplan (experimentell)
+Schematischer Netzplan (experimentell)
 
-dieses modul ist in entwicklung.
+Dieses Modul ist in Entwicklung.
 """
 
 import logging

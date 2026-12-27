@@ -319,10 +319,13 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
 
         Bahnsteiggleise und Anschlüsse können gefiltert werden.
 
-        :param anlage: Anlagendefinition
-        :param bahnsteige: Bahnsteige inkludieren?
-        :param anschluesse: Einfahrten inkludieren?
-        :return: kein
+        Args:
+            anlage: Anlagendefinition
+            bahnsteige: Bahnsteige inkludieren?
+            anschluesse: Einfahrten inkludieren?
+
+        Returns:
+            Kein
         """
 
         self.beginResetModel()
@@ -380,9 +383,12 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
         """
         Zu einem Parent gehörende Gleiselemente auflisten.
 
-        :param parent:
-        :param level:
-        :return: Generator
+        Args:
+            parent:
+            level:
+
+        Returns:
+            Generator
         """
 
         if parent is None:
@@ -402,8 +408,11 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
         """
         Auswahlstatus aller Gleise auf einmal setzen.
 
-        :param gleise: Set von Gleisnamen. Nicht gelistete Gleise werden abgewählt.
-        :return: kein
+        Args:
+            gleise: Set von Gleisnamen. Nicht gelistete Gleise werden abgewählt.
+
+        Returns:
+            Kein
         """
 
         gleise = set(gleise)
@@ -427,7 +436,8 @@ class GleisauswahlModell(QtCore.QAbstractItemModel):
         """
         Auswahlstatus aller Gleise auf einmal auslesen.
 
-        :return: Set von Gleisnamen
+        Returns:
+            Set von Gleisnamen
         """
 
         gleise = set()

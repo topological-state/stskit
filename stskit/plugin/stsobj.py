@@ -331,7 +331,7 @@ class Knoten:
         Knoten sind gleich, wenn sie den gleichen key haben.
 
         Args:
-            value: 
+            value:
 
         Returns:
             True oder False
@@ -652,11 +652,12 @@ class ZugDetails:
 
         return graph
 
-    def find_fahrplanzeile(self,
-                           gleis: str | None = None,
-                           plan: str | None = None,
-                           zeit: datetime.time | None = None,
-                           ) -> FahrplanZeile | None:
+    def find_fahrplanzeile(
+        self,
+        gleis: str | None = None,
+        plan: str | None = None,
+        zeit: datetime.time | None = None,
+    ) -> FahrplanZeile | None:
         """
         Fahrplanzeile nach Gleis und/oder Zeit suchen.
 
@@ -679,11 +680,12 @@ class ZugDetails:
         _, zeile = self.find_fahrplan(gleis=gleis, plan=plan, zeit=zeit)
         return zeile
 
-    def find_fahrplan_index(self,
-                            gleis: str | None = None,
-                            plan: str | None = None,
-                            zeit: datetime.time | None = None,
-                            ) -> int | None:
+    def find_fahrplan_index(
+        self,
+        gleis: str | None = None,
+        plan: str | None = None,
+        zeit: datetime.time | None = None,
+    ) -> int | None:
         """
         Fahrplanzeilenindex nach Gleis und/oder Zeit suchen
 
@@ -707,11 +709,12 @@ class ZugDetails:
         index, _ = self.find_fahrplan(gleis=gleis, plan=plan, zeit=zeit)
         return index
 
-    def find_fahrplan(self,
-                      gleis: str | None = None,
-                      plan: str | None = None,
-                      zeit: datetime.time | None = None,
-                      ) -> tuple[int | None, FahrplanZeile | None]:
+    def find_fahrplan(
+        self,
+        gleis: str | None = None,
+        plan: str | None = None,
+        zeit: datetime.time | None = None,
+    ) -> tuple[int | None, FahrplanZeile | None]:
         """
         Index und Fahrplanzeile nach Gleis und/oder Zeit suchen
 
@@ -802,7 +805,7 @@ class Ereignis(ZugDetails):
 
     def __hash__(self) -> int:
         """
-        hash-Funktion basierend auf Gleichheitsklasse.
+        Hash-Funktion basierend auf Gleichheitsklasse.
 
         Ereignisse werden als gleich erachtet, wenn art, zid und gleis gleich sind.
         Für solchermassen "gleiche" Ereignisse generiert diese Funktion den gleichen hash-Wert.
@@ -1052,7 +1055,7 @@ class FahrplanZeile:
 
     def ersatz_zid(self) -> int | None:
         """
-        zid aus dem Ersatz-Flag
+        Zid aus dem Ersatz-Flag
         """
         mo = re.search(r"E[0-9]?\(([0-9]+)\)", self.flags)
         if mo:
@@ -1062,7 +1065,7 @@ class FahrplanZeile:
 
     def fluegel_zid(self) -> int | None:
         """
-        zid aus dem Fluegeln-Flag
+        Zid aus dem Fluegeln-Flag
         """
         mo = re.search(r"F[0-9]?\(([0-9]+)\)", self.flags)
         if mo:
@@ -1072,7 +1075,7 @@ class FahrplanZeile:
 
     def kuppel_zid(self) -> int | None:
         """
-        zid aus dem Kuppel-Flag
+        Zid aus dem Kuppel-Flag
         """
         mo = re.search(r"K[0-9]?\(([0-9]+)\)", self.flags)
         if mo:

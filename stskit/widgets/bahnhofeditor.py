@@ -744,7 +744,8 @@ class BahnhofEditor(QObject):
         """
         Gibt die aktuell ausgewählten Gleise zurück.
 
-        :return: Ein Set von Gleisen (Bahnhofelemente vom Typ `Gl`), die aktuell ausgewählt sind.
+        Returns:
+            Ein Set von Gleisen (Bahnhofelemente vom Typ `Gl`), die aktuell ausgewählt sind.
         """
 
         selection = set()
@@ -762,7 +763,8 @@ class BahnhofEditor(QObject):
         """
         Gibt die aktuell ausgewählten Anschlussgleise zurück.
 
-        :return: Ein Set von Anschlussgleisen (Bahnhofelemente vom Typ `Agl`), die aktuell ausgewählt sind.
+        Returns:
+            Ein Set von Anschlussgleisen (Bahnhofelemente vom Typ `Agl`), die aktuell ausgewählt sind.
         """
 
         selection = set()
@@ -783,9 +785,12 @@ class BahnhofEditor(QObject):
         Der Name des Elements wird aus dem Editierfeld ausgelesen.
         Das Modell wird nicht beachtet.
 
-        :param level: Der Level des Elements.
-        :param combo: Die QComboBox, das den Namen des Elements enthält.
-        :return: Ein BahnhofElement vom Typ level, oder None, wenn das Element nicht existiert.
+        Args:
+            level: Der Level des Elements.
+            combo: Die QComboBox, das den Namen des Elements enthält.
+
+        Returns:
+            Ein BahnhofElement vom Typ level, oder None, wenn das Element nicht existiert.
         """
 
         txt = combo.currentText()
@@ -858,19 +863,13 @@ class BahnhofEditor(QObject):
         """
         Handles selection changes in the AGL view and updates corresponding UI elements.
 
-        Parameters
-        ----------
-        selected : QItemSelection
-            The new items selected in the GL view.
-        deselected : QItemSelection
-            The items that have been deselected in the GL view.
+        Args:
+            selected: The new items selected in the AGL view.
+            deselected: The items that have been deselected in the AGL view.
 
-        Returns
-        -------
-        None
+        Returns:
+            None
 
-        Details
-        ------
         This method is triggered when the user selects or deselects items in the AGL view.
 
         1. Updates the lists of combo boxes.

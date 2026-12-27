@@ -1,11 +1,11 @@
 #!/env/python
 
 """
-einfacher terminal-ereignisticker
+Einfacher Ereignisticker im Shell-Terminal
 
-der ereignisticker druckt alle ereignisse vom stellwerksimular im klartext aus.
-der ticker wird in einem terminal gestartet und durch ctrl-c beendet.
-die ausgabe erfolgt auf stdout.
+Der Ereignisticker druckt alle Ereignisse vom Stellwerksimulator im Klartext aus.
+Der Ticker wird in einem Terminal gestartet und durch Ctrl-c beendet.
+Die ausgabe erfolgt auf stdout.
 """
 
 import argparse
@@ -31,15 +31,18 @@ COLORCODES = {
 
 async def query(client: PluginClient, args: argparse.Namespace) -> None:
     """
-    ereignisse anfragen.
+    Ereignisse anfragen.
 
-    diese coroutine fordert periodisch (einmal pro minute) die zugliste an,
-    registriert neue züge für ereignismeldungen und hält die empfangsschleife am laufen.
-    die ereignissmeldungen selber werden aber nicht hier bearbeitet.
+    Diese Coroutine fordert periodisch (einmal pro Minute) die Zugliste an,
+    registriert neue Züge für Ereignismeldungen und hält die Empfangsschleife am Laufen.
+    Die Ereignissmeldungen selber werden aber nicht hier bearbeitet.
 
-    :param client: plugin-client
-    :param args: parsed arguments
-    :return: None
+    Args:
+        client: Pluginklient
+        args: Parsed arguments
+
+    Returns:
+        None
     """
     while True:
         await client.request_zugliste()
@@ -52,13 +55,16 @@ async def query(client: PluginClient, args: argparse.Namespace) -> None:
 
 async def report(client: PluginClient, args: argparse.Namespace) -> None:
     """
-    ereignisse an stdout senden.
+    Ereignisse an stdout senden.
 
-    diese coroutine liest ereignisobjekte aus dem empfangspuffer des klienten aus und verarbeitet sie.
+    Diese Coroutine liest Ereignisobjekte aus dem Empfangspuffer des Klienten aus und verarbeitet sie.
 
-    :param client: plugin-client
-    :param args: parsed arguments
-    :return: None
+    Args:
+        client: Plugin-client
+        args: Parsed arguments
+
+    Returns:
+        None
     """
     async for ereignis in client.ereignis_channel_out:
         try:
@@ -88,13 +94,16 @@ async def report(client: PluginClient, args: argparse.Namespace) -> None:
 
 async def main(args: argparse.Namespace) -> None:
     """
-    ticker-hauptroutine
+    Ticker-hauptroutine
 
     die hauptroutine richtet einen PluginClient ein, verbindet ihn zum simulator
     und startet die query und report coroutinen, die das polling und die verarbeitung der ereignisse übernehmen.
 
-    :param args: parsed command line arguments
-    :return: None
+    Args:
+        args: Parsed command line arguments
+
+    Returns:
+        None
     """
     client = PluginClient(name='ticker', autor='bummler', version='0.1', text='ereignisticker')
     await client.connect(host=args.host, port=args.port)

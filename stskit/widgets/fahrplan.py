@@ -1,5 +1,5 @@
 """
-dieses Qt-fenster stellt den fahrplan (zugliste und detailfahrplan eines zuges) tabellarisch dar.
+Dieses Qt-Fenster stellt den Fahrplan (Zugliste und Detailfahrplan eines Zuges) tabellarisch dar.
 """
 
 import logging
@@ -78,8 +78,11 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         """
         Zugdaten aktualisieren
 
-        :param zuggraph:
-        :return: None
+        Args:
+            zuggraph:
+
+        Returns:
+            None
         """
         self.beginResetModel()
         self.zid_liste = sorted(self.zuggraph.nodes())
@@ -89,8 +92,11 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         """
         Zug einer gewählten Tabellenzeile auslesen.
 
-        :param row: Index der Tabellenzeile
-        :return: Zugdaten aus dem Originalgraph. None, wenn kein entsprechender Zug gefunden wird.
+        Args:
+            row: Index der Tabellenzeile
+
+        Returns:
+            Zugdaten aus dem Originalgraph. None, wenn kein entsprechender Zug gefunden wird.
         """
         try:
             return self.zuggraph.nodes[self.zid_liste[row]]
@@ -112,10 +118,13 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
     ) -> int:
         """
-        anzahl spalten in der tabelle
+        Anzahl spalten in der tabelle
 
-        :param parent: nicht verwendet
-        :return: die spaltenzahl ist fix.
+        Args:
+            parent: Nicht verwendet
+
+        Returns:
+            Die spaltenzahl ist fix.
         """
         return len(self._columns)
 
@@ -123,10 +132,13 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
     ) -> int:
         """
-        anzahl zeilen (züge)
+        Anzahl zeilen (züge)
 
-        :param parent: nicht verwendet
-        :return: anzahl dargestellte züge.
+        Args:
+            parent: Nicht verwendet
+
+        Returns:
+            Anzahl dargestellte züge.
         """
         return len(self.zid_liste)
 
@@ -136,16 +148,19 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
     ) -> Any:
         """
-        daten pro zelle ausgeben.
+        Daten pro zelle ausgeben.
 
-        :param index: enthält spalte und zeile der gewünschten zelle
-        :param role: gewünschtes datenfeld:
+        Args:
+            index: Enthält spalte und zeile der gewünschten zelle
+            role: Gewünschtes datenfeld:
             - UserRole gibt die originaldaten aus (zum sortieren benötigt).
             - DisplayRole gibt die daten formatiert als str oder int aus.
             - CheckStateRole gibt an, ob ein zug am gleis steht.
             - ForegroundRole färbt die eingefahrenen, ausgefahrenen und noch unsichtbaren züge unterschiedlich ein.
             - TextAlignmentRole richtet den text aus.
-        :return: verschiedene
+
+        Returns:
+            Verschiedene
         """
         if not index.isValid():
             return None
@@ -263,11 +278,12 @@ class ZuglisteModell(QtCore.QAbstractTableModel):
         role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
     ) -> Any:
         """
-        gibt den text der kopfzeile und -spalte aus.
-        :param section: element-index
-        :param orientation: wahl zeile oder spalte
-        :param role: DisplayRole gibt den spaltentitel oder die zug-id aus.
-        :return:
+        Gibt den text der kopfzeile und -spalte aus.
+
+        Args:
+            section: Element-index
+            orientation: Wahl zeile oder spalte
+            role: DisplayRole gibt den spaltentitel oder die zug-id aus.
         """
         if role == QtCore.Qt.ItemDataRole.DisplayRole:
             if orientation == QtCore.Qt.Orientation.Horizontal:
@@ -369,7 +385,7 @@ class ZuglisteFilterProxy(QSortFilterProxyModel):
 
 class FahrplanModell(QtCore.QAbstractTableModel):
     """
-    tabellenmodell für den zugfahrplan
+    Tabellenmodell für den zugfahrplan
 
     die spalten sind 'Gleis', 'An', 'VAn', 'Ab', 'VAb', 'Flags', 'Vorgang', 'Vermerke'.
     jede zeile entspricht einem fahrplanziel.
@@ -408,8 +424,11 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         """
         Anzuzeigenden Zug setzen.
 
-        :param zid: Zug-ID. 0 oder None = leerer Fahrplan.
-        :return: None
+        Args:
+            zid: Zug-ID. 0 oder None = leerer Fahrplan.
+
+        Returns:
+            None
         """
         self.zid = zid
         self.update()
@@ -437,10 +456,13 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
     ) -> int:
         """
-        spaltenzahl
+        Spaltenzahl
 
-        :param parent: nicht verwendet.
-        :return: die spaltenzahl ist fix.
+        Args:
+            parent: Nicht verwendet.
+
+        Returns:
+            Die spaltenzahl ist fix.
         """
         return len(self._columns)
 
@@ -448,10 +470,10 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         self, parent: QModelIndex | QPersistentModelIndex = QModelIndex()
     ) -> int:
         """
-        zeilenzahl (anzahl fahrplanziele)
+        Zeilenzahl (anzahl fahrplanziele)
 
-        :param parent: nicht verwendet
-        :return:
+        Args:
+            parent: Nicht verwendet
         """
         return len(self.zugpfad)
 
@@ -461,13 +483,16 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
     ) -> Any:
         """
-        daten pro zelle ausgeben.
+        Daten pro zelle ausgeben.
 
-        :param index: enthält spalte und zeile der gewünschten zelle
-        :param role: gewünschtes datenfeld:
+        Args:
+            index: Enthält spalte und zeile der gewünschten zelle
+            role: Gewünschtes datenfeld:
             - DisplayRole gibt die daten formatiert als str oder int aus.
             - TextAlignmentRole richtet den text aus.
-        :return: verschiedene
+
+        Returns:
+            Verschiedene
         """
         if not index.isValid():
             return None
@@ -579,14 +604,17 @@ class FahrplanModell(QtCore.QAbstractTableModel):
         role: int = QtCore.Qt.ItemDataRole.DisplayRole.value,
     ) -> Any:
         """
-        gibt den text der kopfzeile aus.
+        Gibt den text der kopfzeile aus.
 
-        die fahrplantabelle hat keine kopfspalte.
+        Die fahrplantabelle hat keine kopfspalte.
 
-        :param section: element-index
-        :param orientation: wahl zeile oder spalte
-        :param role: DisplayRole gibt den spaltentitel aus.
-        :return: spaltentitel
+        Args:
+            section: Element-index
+            orientation: Wahl zeile oder spalte
+            role: DisplayRole gibt den spaltentitel aus.
+
+        Returns:
+            Spaltentitel
         """
         if role == QtCore.Qt.ItemDataRole.DisplayRole:
             if orientation == QtCore.Qt.Orientation.Horizontal:
@@ -595,7 +623,7 @@ class FahrplanModell(QtCore.QAbstractTableModel):
 
 class FahrplanWindow(QtWidgets.QWidget):
     """
-    fensterklasse für den tabllenfahrplan
+    Fensterklasse für den tabllenfahrplan
 
     das fenster enthält eine liste aller züge sowie den fahrplan eines gewählten zuges.
     der zug kann in der zugliste durch anklicken ausgewählt werden.
@@ -695,11 +723,12 @@ class FahrplanWindow(QtWidgets.QWidget):
 
     def plan_update(self, *args, **kwargs) -> None:
         """
-        fahrplan mit neuen daten aktualisieren.
+        Fahrplan mit neuen daten aktualisieren.
 
-        wird vom hauptprogramm aufgerufen, wenn der fahrplan aktualisiert wurde.
+        Wird vom hauptprogramm aufgerufen, wenn der fahrplan aktualisiert wurde.
 
-        :return: None
+        Returns:
+            None
         """
 
         # memorize selection
@@ -746,11 +775,14 @@ class FahrplanWindow(QtWidgets.QWidget):
     @Slot(QItemSelection, QItemSelection)
     def zugliste_selection_changed(self, selected, deselected):
         """
-        fahrplan eines angewählten zuges darstellen.
+        Fahrplan eines angewählten zuges darstellen.
 
-        :param selected: nicht verwendet (die auswahl wird aus dem widget ausgelesen).
-        :param deselected: nicht verwendet
-        :return: None
+        Args:
+            selected: Nicht verwendet (die auswahl wird aus dem widget ausgelesen).
+            deselected: Nicht verwendet
+
+        Returns:
+            None
         """
         try:
             index = self.ui.zugliste_view.selectedIndexes()[0]
@@ -785,11 +817,14 @@ class FahrplanWindow(QtWidgets.QWidget):
     @Slot(QItemSelection, QItemSelection)
     def dispo_selection_changed(self, selected, deselected):
         """
-        fahrplan eines angewählten zuges darstellen.
+        Fahrplan eines angewählten zuges darstellen.
 
-        :param selected: nicht verwendet (die auswahl wird aus dem widget ausgelesen).
-        :param deselected: nicht verwendet
-        :return: None
+        Args:
+            selected: Nicht verwendet (die auswahl wird aus dem widget ausgelesen).
+            deselected: Nicht verwendet
+
+        Returns:
+            None
         """
         try:
             index = self.ui.dispo_table.selectedIndexes()[0]
@@ -842,12 +877,12 @@ class FahrplanWindow(QtWidgets.QWidget):
 
     def on_resize(self, event):
         """
-        matplotlib resize-event
+        Matplotlib resize-event
 
         zeichnet die grafik neu.
 
-        :param event:
-        :return:
+        Args:
+            event:
         """
 
         self.grafik_update()

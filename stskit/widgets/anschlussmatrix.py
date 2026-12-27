@@ -214,12 +214,13 @@ class AnschlussmatrixWindow(QtWidgets.QMainWindow):
 
     def plan_update(self, *args, **kwargs):
         """
-        daten und grafik neu aufbauen.
+        Daten und Grafik neu aufbauen.
 
-        nötig, wenn sich z.b. der fahrplan oder verspätungsinformationen geändert haben.
-        einfache fensterereignisse werden von der grafikbibliothek selber bearbeitet.
+        Nötig, wenn sich z.B. der Fahrplan oder die Verspätungsinformationen geändert haben.
+        Einfache Fensterereignisse werden von der Grafikbibliothek selber bearbeitet.
 
-        :return: None
+        Returns:
+            None
         """
 
         self.daten_update()

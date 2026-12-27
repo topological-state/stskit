@@ -4,6 +4,7 @@ import weakref
 
 logger = logging.getLogger(__name__)
 
+
 class Observable:
     """
     Notify observers of events.
@@ -22,9 +23,11 @@ class Observable:
         """
         Register an observer
 
-        :param observer: must be a bound method.
+        Args:
+            observer: Must be a bound method.
 
-        :return: None
+        Returns:
+            None
         """
 
         try:
@@ -59,9 +62,12 @@ class Observable:
         The first two positional arguments sent to the observers are the instance of observable and the owner.
         The remaining arguments are copied from the call arguments.
 
-        :param args: Positional arguments to be passed to the observers.
-        :param kwargs: Keyword arguments to be passed to the observers
-        :return: None
+        Args:
+            args: Positional arguments to be passed to the observers.
+            kwargs: Keyword arguments to be passed to the observers
+
+        Returns:
+            None
         """
 
         self.triggered = False

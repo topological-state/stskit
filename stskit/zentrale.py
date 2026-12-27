@@ -97,7 +97,8 @@ class DatenZentrale:
 
         Die eigenen Objekte werden aktualisiert und die Observer aufgerufen.
 
-        :return: None
+        Returns:
+            None
         """
 
         await self._get_sts_data()
@@ -142,10 +143,13 @@ class DatenZentrale:
         Ruft den Pluginclient auf, um die Daten abzufragen.
         Die Anlageninformation inkl. Bahnsteige und Signalgraph werden standardmässig nur beim ersten Mal angefragt.
 
-        :param alles: Bei False (default) wird die Anlageninformation nur angefragt,
-            wenn die entsprechenden Objekte wie zu Beginn leer sind.
-            Bei True wird die Anlageninformation unbedingt angefragt.
-        :return: None
+        Args:
+            alles: Bei False (default) wird die Anlageninformation nur angefragt,
+                wenn die entsprechenden Objekte wie zu Beginn leer sind.
+                Bei True wird die Anlageninformation unbedingt angefragt.
+
+        Returns:
+            None
         """
 
         await self.client.request_simzeit()
@@ -166,8 +170,8 @@ class DatenZentrale:
         """
         Ereignisdaten übernehmen.
 
-        :param ereignis:
-        :return:
+        Args:
+            ereignis:
         """
 
         if self.anlage:

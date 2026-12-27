@@ -1028,10 +1028,10 @@ def einfahrt_sortierschluessel(attr: str, default: datetime.time) -> Callable:
 
 def ausfahrt_sortierschluessel(attr: str, default: datetime.time) -> Callable:
     """
-    sortierschlüssel-funktion für zugeinfahrten erzeugen.
+    Sortierschlüssel-Funktion für Zugausfahrten erzeugen.
 
-    der sortierschlüssel ist die ankunfts- oder abfahrtszeit des letzten fahrplanziels
-    oder der default-wert, wenn der fahrplan leer ist oder die zeitangabe fehlt.
+    Der Sortierschlüssel ist die Ankunfts- oder Abfahrtszeit des letzten Fahrplanziels
+    oder der Defaultwert, wenn der Fahrplan leer ist oder die Zeitangabe fehlt.
 
     Args:
         attr: Name des Zeitattributs, entweder `an` oder `ab`.

@@ -18,7 +18,7 @@ logger.addHandler(logging.NullHandler())
 
 class FahrzeitAuswertung:
     """
-    auswertungsklasse für fahrzeiten zwischen gleisen.
+    Auswertungsklasse für fahrzeiten zwischen gleisen.
 
     messdaten werden per gleis hinzugefügt, können aber auch per gruppe ausgewertet werden.
     die gruppenzuordnung muss vor den daten definiert werden.
@@ -37,13 +37,16 @@ class FahrzeitAuswertung:
 
     def add_fahrzeit(self, zug: ZugDetails, start: str, ziel: str, fahrzeit: float) -> None:
         """
-        fahrzeit-messpunkt zur statistik hinzufügen.
+        Fahrzeit-Messpunkt zur Statistik hinzufügen.
 
-        :param zug: ZugDetails objekt
-        :param start: name eines bahnsteig- oder einfahrtsgleises
-        :param ziel: name eines bahnsteig- oder ausfahrtsgleises
-        :param fahrzeit in sekunden
-        :return: None
+        Args:
+            zug: ZugDetails Objekt
+            start: Name eines Bahnsteig- oder Einfahrtsgleises
+            ziel: Name eines Bahnsteig- oder Ausfahrtsgleises
+            fahrzeit: In Sekunden
+
+        Returns:
+            None
         """
 
         try:
@@ -56,13 +59,16 @@ class FahrzeitAuswertung:
     @staticmethod
     def _add_edge_stats(g: nx.Graph, u: Any, v: Any, wert: float) -> Dict[str, Any]:
         """
-        neue messung zu statistikattributen einer kante addieren
+        Neue Messung zu Statistikattributen einer Kante addieren
 
-        :param g: graph
-        :param u: startknoten
-        :param v: zielknoten
-        :param wert: messwert
-        :return: aktualisierter attribut-dict
+        Args:
+            g: Graph
+            u: Startknoten
+            v: Zielknoten
+            wert: Messwert
+
+        Returns:
+            Aktualisierter attribut-dict
         """
         try:
             d = g.edges[u, v]
@@ -94,21 +100,22 @@ class FahrzeitAuswertung:
 
     def get_fahrzeit(self, start: str, ziel: str) -> float:
         """
-        durchschnittliche fahrzeit zwischen zwei gleisen oder gruppen auslesen
+        Durchschnittliche Fahrzeit zwischen zwei Gleisen oder Gruppen auslesen
 
-        die fahrzeit wird als mittelwert der über add_fahrzeit erfassten einzelmessungen ermittelt.
+        Die Fahrzeit wird als Mittelwert der über add_fahrzeit erfassten Einzelmessungen ermittelt.
+        Wenn entsprechende Daten vorhanden sind, wird die Fahrzeit zwischen Gleisen ausgegeben.
+        Ansonsten wird die Fahrzeit zwischen den entsprechenden Gruppen ausgegeben.
+        Gleisnamen werden dabei anhand self.gruppen übersetzt.
+        Start und Ziel müssen nicht nebeneinander liegen.
+        Jedoch müssen die Teilstrecken lückenlos erfasst worden sein.
 
-        wenn entsprechende daten vorhanden sind, wird die fahrzeit zwischen gleisen ausgegeben.
-        ansonsten wird die fahrzeit zwischen den entsprechenden gruppen ausgegeben.
-        gleisnamen werden dabei anhand self.gruppen übersetzt.
+        Args:
+            start: Gleis- oder Gruppenname
+            ziel: Gleis- oder Gruppenname
 
-        start und ziel müssen nicht nebeneinander liegen.
-        jedoch müssen die teilstrecken lückenlos erfasst worden sein.
-
-        :param start: gleis- oder gruppenname
-        :param ziel: gleis- oder gruppenname
-        :return: mittlere gemessene fahrzeit zwischen start und ziel in sekunden.
-            numpy.nan, wenn keine passende verbindung gefunden wurde.
+        Returns:
+            Mittlere gemessene Fahrzeit zwischen Start und Ziel in Sekunden.
+            numpy.nan, wenn keine passende Verbindung gefunden wurde.
         """
 
         fahrzeiten = []
@@ -127,19 +134,22 @@ class FahrzeitAuswertung:
     @staticmethod
     def _get_graph_fahrzeit(graph, start, ziel):
         """
-        fahrzeit aus einem graphen auslesen.
+        Fahrzeit aus einem Graphen auslesen.
 
-        die fahrzeit wird aus dem 'avg'-attribut der kante im graphen ausgelesen.
-        die methode gibt eine liste von bis zu drei werten aus:
-        1. direkte kante zwischen start und ziel,
-        2. direkte kante zwischen ziel und start (rückweg),
-        3. summe über den kürzesten pfad.
+        Die Fahrzeit wird aus dem 'avg'-Attribut der Kante im Graphen ausgelesen.
+        Die Methode gibt eine Liste von bis zu drei Werten aus:
+        1. direkte Kante zwischen Start und Ziel,
+        2. direkte Kante zwischen Ziel und Start (Rückweg),
+        3. Summe über den kürzesten Pfad.
 
-        :param graph: dies muss einer der eigenen graphen gleis_zeiten oder bahnhof_zeiten sein
-            (oder ein kompatibler graph).
-        :param start: startgleis bzw. startbahnhof
-        :param ziel: zielgleis bzw. zielbahnhof
-        :return: liste von fahrzeiten in sekunden
+        Args:
+            graph: Dies muss einer der eigenen Graphen gleis_zeiten oder bahnhof_zeiten sein
+                (oder ein kompatibler Graph).
+            start: Startgleis bzw. Startbahnhof
+            ziel: Zielgleis bzw. Zielbahnhof
+
+        Returns:
+            Liste von Fahrzeiten in Sekunden
         """
 
         result = []
@@ -170,7 +180,7 @@ class FahrzeitAuswertung:
 
 class ZugAuswertung:
     """
-    zugdaten für die auswertung.
+    Zugdaten für die auswertung.
 
     das objekt verwaltet den aktuellen status der züge
     anhand einer periodischen abfrage und von ereignismeldungen.
@@ -189,6 +199,7 @@ class ZugAuswertung:
     - züge, die den namen wechseln haben entweder keine einfahrt oder keine ausfahrt.
       der namenswechsel wird durch das "E"-flag angezeigt.
     """
+
     def __init__(self):
         self.zugliste: Dict[int, ZugDetails] = dict()
 
@@ -222,15 +233,15 @@ class ZugAuswertung:
 
     def ereignis_uebernehmen(self, ereignis: Ereignis) -> None:
         """
-        ereignis verarbeiten.
+        Ereignis verarbeiten.
 
-        wenn der zug in der zugliste steht,
+        Wenn der zug in der zugliste steht,
         wird das ereignis zuerst an eine der speziellen ereignismethoden übergeben
         und dann der zug-status (verspaetung, sichtbar, gleis, plangleis, amgleis)
         anhand der ereignisdaten aktualisiert.
 
-        :param ereignis:
-        :return:
+        Args:
+            ereignis:
         """
         try:
             zug = self.zugliste[ereignis.zid]
@@ -249,13 +260,13 @@ class ZugAuswertung:
 
     def einfahrt(self, zug: ZugDetails, ereignis: Ereignis):
         """
-        einfahrt verarbeiten.
+        Einfahrt verarbeiten.
 
-        fügt eine neue zeile mit dem einfahrtsgleis (zug.von) und der ereigniszeit in den fahrplan.
+        Fügt eine neue zeile mit dem einfahrtsgleis (zug.von) und der ereigniszeit in den fahrplan.
 
-        :param zug:
-        :param ereignis:
-        :return:
+        Args:
+            zug:
+            ereignis:
         """
         fpz = FahrplanZeile(zug)
         fpz.gleis = zug.von
@@ -267,13 +278,13 @@ class ZugAuswertung:
 
     def ausfahrt(self, zug: ZugDetails, ereignis: Ereignis):
         """
-        ausfahrt verarbeiten.
+        Ausfahrt verarbeiten.
 
-        fügt eine neue zeile mit dem ausfahrtsgleis (zug.nach) und der ereigniszeit in den fahrplan.
+        Fügt eine neue zeile mit dem ausfahrtsgleis (zug.nach) und der ereigniszeit in den fahrplan.
 
-        :param zug:
-        :param ereignis:
-        :return:
+        Args:
+            zug:
+            ereignis:
         """
         fpz = FahrplanZeile(zug)
         fpz.gleis = zug.nach
@@ -286,20 +297,18 @@ class ZugAuswertung:
 
     def ankunft(self, zug: ZugDetails, ereignis: Ereignis):
         """
-        ankunft verarbeiten.
+        Ankunft verarbeiten.
 
-        fügt eine neue zeile mit dem letzten zugziel und der ereigniszeit in den fahrplan.
-
-        bemerkungen:
-
+        Fügt eine neue zeile mit dem letzten zugziel und der ereigniszeit in den fahrplan.
+        Bemerkungen:
         - durchfahrten erzeugen nur ein ankunftsereignis. das ereignis.gleis zeigt dann schon das nächste ziel.
-          wir müssen das gleis deshalb aus dem zug-objekt auslesen.
+        Wir müssen das gleis deshalb aus dem zug-objekt auslesen.
         - züge, die den namen wechseln werden daran erkannt, dass das zielgleis gleich heisst wie das "nach".
-          das "E"-flag wird gesetzt, und "sichtbar" wird falsch.
+        Das "E"-flag wird gesetzt, und "sichtbar" wird falsch.
 
-        :param zug:
-        :param ereignis:
-        :return:
+        Args:
+            zug:
+            ereignis:
         """
         fpz = FahrplanZeile(zug)
         fpz.gleis = zug.gleis
@@ -315,21 +324,19 @@ class ZugAuswertung:
 
     def abfahrt(self, zug: ZugDetails, ereignis: Ereignis):
         """
-        abfahrt verarbeiten.
+        Abfahrt verarbeiten.
 
-        aktualisiert die abfahrtszeit der letzten fahrplanzeile.
-
-        bemerkungen:
-
+        Aktualisiert die abfahrtszeit der letzten fahrplanzeile.
+        Bemerkungen:
         - abfahrtsereignisse entstehen, sobald der zug abfahrbereit (amgleis) ist.
-          bei abfahrt ist amgleis falsch, und gleis zeigt das nächste ziel an.
+        Bei abfahrt ist amgleis falsch, und gleis zeigt das nächste ziel an.
         - durchfahrten erzeugen nur ein ankunfts- aber kein abfahrtsereignis!
         - züge, die den namen gewechselt haben, haben ein leeres "von".
-          diese koennen im moment nicht verarbeitet werden.
+        Diese koennen im moment nicht verarbeitet werden.
 
-        :param zug:
-        :param ereignis:
-        :return:
+        Args:
+            zug:
+            ereignis:
         """
         try:
             fpz = zug.fahrplan[-1]
@@ -344,18 +351,16 @@ class ZugAuswertung:
 
     def rothalt(self, zug: ZugDetails, ereignis: Ereignis):
         """
-        rothalt verarbeiten.
+        Rothalt verarbeiten.
 
-        fügt eine neue zeile ohne zugziel in den fahrplan.
-
-        bemerkungen:
-
+        Fügt eine neue zeile ohne zugziel in den fahrplan.
+        Bemerkungen:
         - wir können nicht wissen, wo der zug genau steht.
         - das ereignis.gleis zeigt das nächste ziel.
 
-        :param zug:
-        :param ereignis:
-        :return:
+        Args:
+            zug:
+            ereignis:
         """
         fpz = FahrplanZeile(zug)
         fpz.gleis = ""
@@ -367,13 +372,13 @@ class ZugAuswertung:
 
     def wurdegruen(self, zug: ZugDetails, ereignis: Ereignis):
         """
-        wurdegruen verarbeiten.
+        Wurdegruen verarbeiten.
 
-        trägt die abfahrtszeit in die letzte fahrplanzeile ein (wenn diese ein rothalt ist).
+        Trägt die abfahrtszeit in die letzte fahrplanzeile ein (wenn diese ein rothalt ist).
 
-        :param zug:
-        :param ereignis:
-        :return:
+        Args:
+            zug:
+            ereignis:
         """
         try:
             fpz = zug.fahrplan[-1]
@@ -400,25 +405,25 @@ class Auswertung:
 
     def zuege_uebernehmen(self, zuege: Iterable[ZugDetails]):
         """
-        neue zugdaten und fahrpläne übernehmen.
+        Neue zugdaten und fahrpläne übernehmen.
 
-        kann mehrmals aufgerufen werden. nur neue züge werden übernommen.
+        Kann mehrmals aufgerufen werden. nur neue züge werden übernommen.
 
-        :param zuege:
-        :return:
+        Args:
+            zuege:
         """
 
         self.zuege.zuege_uebernehmen(zuege)
 
     def ereignis_uebernehmen(self, ereignis: Ereignis):
         """
-        daten von einem ereignis in die datenbank aufnehmen.
+        Daten von einem ereignis in die datenbank aufnehmen.
 
-        ereignisarten:
+        Ereignisarten:
         {'einfahrt', 'ankunft', 'abfahrt', 'ausfahrt', 'rothalt', 'wurdegruen', 'kuppeln', 'fluegeln'}
 
-        :param ereignis:
-        :return:
+        Args:
+            ereignis:
         """
 
         self.zuege.ereignis_uebernehmen(ereignis)
@@ -434,14 +439,13 @@ class Auswertung:
 
     def fahrzeit_auswerten(self, zug: ZugDetails):
         """
-        fahrzeit zum letzten halt auswerten.
+        Fahrzeit zum letzten halt auswerten.
 
-        diese funktion berechnet die fahrzeit zum letzten ankunftsereignis.
+        Diese funktion berechnet die fahrzeit zum letzten ankunftsereignis.
+        Etwaige haltezeiten (auch ausserplanmässige) werden nicht eingerechnet.
 
-        etwaige haltezeiten (auch ausserplanmässige) werden nicht eingerechnet.
-
-        :param zug:
-        :return:
+        Args:
+            zug:
         """
 
         try:
@@ -461,27 +465,32 @@ class Auswertung:
 
     def fahrzeit_schaetzen(self, zug: str, start: str, ziel: str) -> float:
         """
-        fahrzeit eines zuges von start zu ziel abschätzen.
+        Fahrzeit eines zuges von start zu ziel abschätzen.
 
-        :param zug: zugname
-        :param start: name des startpunkts (einfahrt oder bahnsteig)
-        :param ziel: name des zielpunkts (ausfahrt oder bahnsteig)
-        :return: geschätzte fahrzeit in sekunden, oder None, falls eine schätzung unmöglich ist.
+        Args:
+            zug: Zugname
+            start: Name des startpunkts (einfahrt oder bahnsteig)
+            ziel: Name des zielpunkts (ausfahrt oder bahnsteig)
+
+        Returns:
+            Geschätzte fahrzeit in sekunden, oder None, falls eine schätzung unmöglich ist.
         """
 
         return self.fahrzeiten.get_fahrzeit(start, ziel)
 
     def rotzeit_auswerten(self, zug: ZugDetails):
         """
-        rotzeit berechnen.
+        Rotzeit berechnen.
 
-        berechnet die gesamte zeit, die der zug vor einem roten signal gestanden ist.
+        Berechnet die gesamte zeit, die der zug vor einem roten signal gestanden ist.
+        Das resultat wird als timedelta in das extra hinzugefügte attribut 'rotzeit' des ZugDetails geschrieben.
+        Ausserdem wird die zeit in sekunden als funktionsergebnis zurückgegeben.
 
-        das resultat wird als timedelta in das extra hinzugefügte attribut 'rotzeit' des ZugDetails geschrieben.
-        ausserdem wird die zeit in sekunden als funktionsergebnis zurückgegeben.
+        Args:
+            zug:
 
-        :param zug:
-        :return: rotzeit in sekunden
+        Returns:
+            Rotzeit in sekunden
         """
         gesamt = 0
         for fpz in zug.fahrplan:

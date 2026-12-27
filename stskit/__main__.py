@@ -49,24 +49,26 @@ def setup_logging(
     log_comm: bool = False,
 ) -> None:
     """
-    configure the logger. direct the logs either to a file or the null handler.
+    Configure the logger. direct the logs either to a file or the null handler.
 
-    this function must be called before the first logging command.
-    to disable logging, call this function with empty filename (default).
+    This function must be called before the first logging command.
+    To disable logging, call this function with empty filename (default).
+    Modules create their own loggers, by calling `logger = logging.getLogger(__name__)` at the top of the module code.
+    Messages are passed first to that logger by calls like `logger.debug(message)`.
 
-    modules create their own loggers, by calling `logger = logging.getLogger(__name__)` at the top of the module code.
-    messages are passed first to that logger by calls like `logger.debug(message)`.
+    Args:
+        filename: (Path-like) path and name of the log file.
+            If the filename is empty, logging is disabled.
+        level: (string) principal log level.
+            Must be one of "DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL".
+            If empty, logging is disabled.
+            If not a valid level, defaults to "WARNING".
+        log_comm: (bool) log all communications.
+            Normally, communications are not logged even at DEBUG level because it produces a lot of messages.
+            Level must be "DEBUG" for this parameter to have an effect.
 
-    :param filename: (Path-like) path and name of the log file.
-        if the filename is empty, logging is disabled.
-    :param level: (string) principal log level.
-        must be one of "DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL".
-        if empty, logging is disabled.
-        if not a valid level, defaults to "WARNING".
-    :param log_comm: (bool) log all communications.
-        normally, communications are not logged even at DEBUG level because it produces a lot of messages.
-        level must be "DEBUG" for this parameter to have an effect.
-    :return None
+    Returns:
+        None
     """
 
     if level:
@@ -386,7 +388,9 @@ class MainWindow(QMainWindow):
 
 class AsyncHelper(QObject):
     """
-    from https://doc.qt.io/qtforpython-6/examples/example_async_eratosthenes.html
+    Trio-Qt async helper
+
+    From https://doc.qt.io/qtforpython-6/examples/example_async_eratosthenes.html
 
     This is application-agnostic boilerplate.
     """
@@ -414,13 +418,11 @@ class AsyncHelper(QObject):
         """
         Helper class to run the Trio event loop inside the Qt event loop.
 
-        Parameters
-        ----------
-
-        `worker`: A QObject class that implements the trio event loop.
-            If the worker has a `start_signal` attribute of type `Signal`,
-            it will trigger a `launch_guest_run` when signalled.
-        `entry`: A method of `worker` that calls the trio event loop.
+        Args:
+            worker: A QObject class that implements the trio event loop.
+                If the worker has a `start_signal` attribute of type `Signal`,
+                it will trigger a `launch_guest_run` when signalled.
+            entry: A method of `worker` that calls the trio event loop.
         """
 
         super().__init__()

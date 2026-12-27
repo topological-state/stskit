@@ -10,7 +10,7 @@ logger.addHandler(logging.NullHandler())
 
 class JSONEncoder(json.JSONEncoder):
     """
-    translate non-standard objects to JSON objects.
+    Translate non-standard objects to JSON objects.
 
     currently implemented: Set.
 

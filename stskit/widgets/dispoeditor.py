@@ -1,5 +1,5 @@
 """
-dispoeditor-Modul
+Dispoeditor-Modul
 
 Das dispoeditor-Modul deklariert ein Qt-Tabellenmodell für das Dispositionsjournal.
 Dadurch kann das Journal eingesehen (und in einer späteren Version) bearbeitet werden.
