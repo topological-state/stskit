@@ -29,6 +29,7 @@ from stskit.zentrale import DatenZentrale
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
 
+# todo : zuege mit extremer verspaetung ausschliessen, oder anzahl angezeigter zuege begrenzen
 
 class AnschlussmatrixWindow(QtWidgets.QMainWindow):
 
@@ -50,9 +51,9 @@ class AnschlussmatrixWindow(QtWidgets.QMainWindow):
         self.setWindowTitle("Anschlussmatrix")
 
         self.display_canvas = FigureCanvas(Figure(figsize=(5, 3)))
-        self.ui.displayLayout = QtWidgets.QHBoxLayout(self.ui.grafikWidget)
-        self.ui.displayLayout.setObjectName("displayLayout")
-        self.ui.displayLayout.addWidget(self.display_canvas)
+        display_layout = QtWidgets.QHBoxLayout(self.ui.grafikWidget)
+        display_layout.setObjectName("display_layout")
+        display_layout.addWidget(self.display_canvas)
 
         self.ankunft_filter_modell = ZugschemaAuswahlModell(None, zugschema=self.zentrale.anlage.zugschema)
         self.ui.ankunft_filter_view.setModel(self.ankunft_filter_modell)
@@ -164,15 +165,18 @@ class AnschlussmatrixWindow(QtWidgets.QMainWindow):
 
     @Slot()
     def bahnhof_changed(self):
+        title = "Anschlussmatrix (ungültiger Bahnhof)"
         try:
             bahnhof = self.zentrale.anlage.bahnhofgraph.find_name(
                 self.ui.bahnhofBox.currentText()
             )
             if bahnhof:
                 self.anschlussmatrix.set_bahnhof(bahnhof)
-            self.setWindowTitle("Anschlussmatrix " + self.anschlussmatrix.bahnhof.name)
+                title = "Anschlussmatrix " + bahnhof.name
         except (AttributeError, KeyError):
-            self.setWindowTitle("Anschlussmatrix (ungültiger Bahnhof)")
+            pass
+
+        self.setWindowTitle(title)
 
     @Slot()
     def umsteigezeit_changed(self):

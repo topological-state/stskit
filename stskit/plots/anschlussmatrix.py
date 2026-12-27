@@ -138,8 +138,8 @@ class Anschlussmatrix:
         """
         Bahnhof auswählen
 
-        :param bahnhof: Muss im Bahnhofgraph definiert sein.
-        :return: None
+        Args:
+            bahnhof: Muss im Bahnhofgraph definiert sein.
         """
         if bahnhof != self.bahnhof:
             self.bahnhof = bahnhof
@@ -162,8 +162,6 @@ class Anschlussmatrix:
         2. Ankunfts- und Abfahrtstabellen werden nach Zeit sortiert.
 
         3. Umsteigezeiten und Anschlussstatus werden für jede mögliche Verbindung berechnet.
-
-        :return:
         """
 
         startzeit = self.zentrale.simzeit_minuten
@@ -332,8 +330,8 @@ class Anschlussmatrix:
         """
         anschlussmatrix auf matplotlib-achsen zeichnen
 
-        :param ax: matplotlib-Axes
-        :return: None
+        Args:
+            ax: matplotlib-Axes
         """
 
         kwargs = dict()
@@ -392,8 +390,8 @@ class Anschlussmatrix:
         """
         Zugleisten entlang den Ankunfts- und Abfahrtsachsen zeichnen.
 
-        :param ax: matplotlib-Axes
-        :return: None
+        Args:
+            ax: matplotlib-Axes
         """
 
         zugschema = self.zentrale.anlage.zugschema
