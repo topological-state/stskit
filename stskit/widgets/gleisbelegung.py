@@ -20,7 +20,6 @@ logger.addHandler(logging.NullHandler())
 
 
 class GleisbelegungWindow(QtWidgets.QMainWindow):
-
     def __init__(self, zentrale: DatenZentrale, ansicht: str = BahnhofElement.Typ.GL):
         """
         :param zentrale: DatenZentrale
@@ -48,17 +47,23 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
 
         self.display_canvas = FigureCanvas(Figure(figsize=(5, 3)))
 
-        self.ui.displayLayout = QtWidgets.QHBoxLayout(self.ui.grafikWidget)
-        self.ui.displayLayout.setObjectName("displayLayout")
-        self.ui.displayLayout.addWidget(self.display_canvas)
+        display_layout = QtWidgets.QHBoxLayout(self.ui.grafikWidget)
+        display_layout.setObjectName("display_layout")
+        display_layout.addWidget(self.display_canvas)
 
         self.ui.actionSetup.triggered.connect(self.settings_button_clicked)
         self.ui.actionUnbelegteGleise.triggered.connect(self.action_unbelegte_gleise)
         self.ui.actionWarnungSetzen.triggered.connect(self.action_warnung_setzen)
-        self.ui.actionWarnungIgnorieren.triggered.connect(self.action_warnung_ignorieren)
+        self.ui.actionWarnungIgnorieren.triggered.connect(
+            self.action_warnung_ignorieren
+        )
         self.ui.actionWarnungReset.triggered.connect(self.action_warnung_reset)
-        self.ui.actionBetriebshaltEinfuegen.triggered.connect(self.action_betriebshalt_einfuegen)
-        self.ui.actionVorzeitigeAbfahrt.triggered.connect(self.action_vorzeitige_abfahrt)
+        self.ui.actionBetriebshaltEinfuegen.triggered.connect(
+            self.action_betriebshalt_einfuegen
+        )
+        self.ui.actionVorzeitigeAbfahrt.triggered.connect(
+            self.action_vorzeitige_abfahrt
+        )
         self.ui.actionPlusEins.triggered.connect(self.action_plus_eins)
         self.ui.actionMinusEins.triggered.connect(self.action_minus_eins)
         self.ui.actionFix.setEnabled(False)
@@ -96,7 +101,9 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
             n_slots = len(self.plot._slot_auswahl)
             n_warnungen = len(self.plot._warnung_auswahl)
             slot: Slot | None = self.plot._slot_auswahl[0] if n_slots == 1 else None
-            ziel: ZielGraphNode | None = self.zentrale.betrieb.zielgraph.nodes[slot.fid] if slot else None
+            ziel: ZielGraphNode | None = (
+                self.zentrale.betrieb.zielgraph.nodes[slot.fid] if slot else None
+            )
         else:
             n_slots = n_warnungen = 0
             ziel = None
@@ -105,8 +112,12 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
         self.ui.actionUnbelegteGleise.setEnabled(display_mode)
         self.ui.actionUnbelegteGleise.setChecked(self.plot.unbelegte_gleise_zeigen)
 
-        self.ui.actionBetriebshaltEinfuegen.setEnabled(ziel is not None and ziel.typ == 'D')
-        self.ui.actionVorzeitigeAbfahrt.setEnabled(ziel is not None and 'A' in ziel.flags)
+        self.ui.actionBetriebshaltEinfuegen.setEnabled(
+            ziel is not None and ziel.typ == "D"
+        )
+        self.ui.actionVorzeitigeAbfahrt.setEnabled(
+            ziel is not None and "A" in ziel.flags
+        )
         self.ui.actionWarnungSetzen.setEnabled(n_slots >= 1)
         self.ui.actionWarnungReset.setEnabled(n_warnungen >= 1)
         self.ui.actionWarnungIgnorieren.setEnabled(n_warnungen >= 1)
@@ -121,10 +132,11 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
         self.ui.vorlaufzeit_spin.setValue(self.plot.vorlaufzeit)
         self.ui.nachlaufzeit_spin.setValue(self.plot.nachlaufzeit)
 
-    def save_expanded_state(self,
-                            level: int = 0,
-                            index: QModelIndex | None = None,
-                            ) -> None:
+    def save_expanded_state(
+        self,
+        level: int = 0,
+        index: QModelIndex | None = None,
+    ) -> None:
         """
         Save expansion state of all tree view items.
 
@@ -141,19 +153,22 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
             self.collapsed_items = set()
         elif level >= len(BahnhofElement.Typ):
             return
+        if index is None:
+            return
 
         if index.isValid():
-            element = index.data(QtCore.Qt.UserRole)
+            element = index.data(QtCore.Qt.ItemDataRole.UserRole)
             if not view.isExpanded(index):
                 self.collapsed_items.add(element)
 
         for row in range(model.rowCount(index)):
             self.save_expanded_state(level + 1, model.index(row, 0, index))
 
-    def restore_expanded_state(self,
-                               level: int = 0,
-                               index: QModelIndex | None = None,
-                               ) -> None:
+    def restore_expanded_state(
+        self,
+        level: int = 0,
+        index: QModelIndex | None = None,
+    ) -> None:
         """
         Restore expansion state of all tree view items.
 
@@ -172,9 +187,11 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
             updates = True
         elif level >= len(BahnhofElement.Typ):
             return
+        if index is None:
+            return
 
         if index.isValid():
-            element = index.data(QtCore.Qt.UserRole)
+            element = index.data(QtCore.Qt.ItemDataRole.UserRole)
             expanded = element not in self.collapsed_items
             view.setExpanded(index, expanded)
 
@@ -205,8 +222,11 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
 
         auswahl = self.gleisauswahl.get_auswahl()
         self.save_expanded_state()
-        self.gleisauswahl.gleise_definieren(self.anlage,
-                                            anschluesse=self.ansicht is BahnhofElement.Typ.AGL, bahnsteige=self.ansicht != BahnhofElement.Typ.AGL)
+        self.gleisauswahl.gleise_definieren(
+            self.anlage,
+            anschluesse=self.ansicht is BahnhofElement.Typ.AGL,
+            bahnsteige=self.ansicht != BahnhofElement.Typ.AGL,
+        )
         self.restore_expanded_state()
         auswahl = auswahl & self.gleisauswahl.alle_gleise
         if not auswahl:
@@ -330,7 +350,7 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
     @QSlot()
     def action_warnung_ignorieren(self):
         for w in self.plot._warnung_auswahl:
-            w.status = 'fdl-ignoriert'
+            w.status = "fdl-ignoriert"
         self.plot.grafik_update()
 
     @QSlot()
@@ -342,7 +362,9 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
         zeit = min((slot.zeit for slot in slots))
         dauer = max((slot.zeit + slot.dauer for slot in slots)) - zeit
         dauer = max(dauer, 1)
-        warnung = SlotWarnung(gleise=gleise, zeit=zeit, dauer=dauer, status="fdl-markiert")
+        warnung = SlotWarnung(
+            gleise=gleise, zeit=zeit, dauer=dauer, status="fdl-markiert"
+        )
         warnung.slots = slots
         self.plot.belegung.warnung_setzen(warnung)
         self.plot.grafik_update()
@@ -367,13 +389,15 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
             ziel_data: ZielGraphNode = self.zentrale.betrieb.zielgraph.nodes[ziel]
         except (IndexError, KeyError):
             return
-        
+
         if ziel_data.typ != "D":
             self.ui.zuginfoLabel.setText("Neuer Betriebshalt nicht möglich.")
             return
 
         try:
-            self.zentrale.betrieb.betriebshalt_einfuegen(ziel, None, None, None, wartezeit=1)
+            self.zentrale.betrieb.betriebshalt_einfuegen(
+                ziel, None, None, None, wartezeit=1
+            )
         except (KeyError, ValueError) as e:
             self.ui.zuginfoLabel.setText(str(e))
 
