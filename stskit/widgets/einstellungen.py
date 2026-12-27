@@ -62,8 +62,8 @@ class EinstellungenWindow(QtWidgets.QMainWindow):
         self.ui.zugschema_name_combo.currentIndexChanged.connect(self.zugschema_changed)
 
         self.ui.tab_widget.tabBar().currentChanged.connect(self.tab_changed)
-        self.ui.dialog_button_box.button(QtWidgets.QDialogButtonBox.Apply).clicked.connect(self.apply_button_clicked)
-        self.ui.dialog_button_box.button(QtWidgets.QDialogButtonBox.Reset).clicked.connect(self.reset_button_clicked)
+        self.ui.dialog_button_box.button(QtWidgets.QDialogButtonBox.StandardButton.Apply).clicked.connect(self.apply_button_clicked)
+        self.ui.dialog_button_box.button(QtWidgets.QDialogButtonBox.StandardButton.Reset).clicked.connect(self.reset_button_clicked)
 
         self.update_widgets()
         self.in_update = False
@@ -145,7 +145,7 @@ class EinstellungenWindow(QtWidgets.QMainWindow):
                 self,
                 "Ungespeicherte Änderungen",
                 "Bahnhofänderungen bitte vor dem Bearbeiten der Strecken speichern.",
-                QMessageBox.Ok
+                QMessageBox.StandardButton.Ok
             )
 
             return True
