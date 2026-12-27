@@ -15,7 +15,7 @@ from stskit.dispo.anlage import Anlage
 from stskit.dispo.betrieb import Betrieb, JournalIDType
 from stskit.model.bahnhofgraph import BahnhofElement
 from stskit.model.ereignisgraph import EreignisGraphNode, EreignisLabelType
-from stskit.model.journal import Journal, JournalEntryGroup, JournalEntry
+from stskit.model.journal import Journal, JournalEntryGroup, JournalEntry, JournalEntryLike
 
 logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
@@ -61,7 +61,7 @@ class DispoModell(QAbstractTableModel):
     def _get_journal_data(
         self,
         zid: int,
-        entry: JournalEntry | JournalEntryGroup,
+        entry: JournalEntryLike,
     ) -> DispoData:
         result: DispoData = {}
 
