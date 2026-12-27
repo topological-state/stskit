@@ -21,9 +21,14 @@ from PySide6.QtCore import Slot
 from stskit.dispo.anlage import Anlage
 from stskit.model.bahnhofgraph import BahnhofGraph, BahnhofElement
 from stskit.model.liniengraph import LinienGraph
-from stskit.model.signalgraph import (graph_weichen_ersetzen, graph_anschluesse_pruefen,
-                                      graph_bahnsteigsignale_ersetzen, graph_signalpaare_ersetzen,
-                                      graph_schleifen_aufloesen, graph_zwischensignale_entfernen)
+from stskit.model.signalgraph import (
+    graph_weichen_ersetzen,
+    graph_anschluesse_pruefen,
+    graph_bahnsteigsignale_ersetzen,
+    graph_signalpaare_ersetzen,
+    graph_schleifen_aufloesen,
+    graph_zwischensignale_entfernen,
+)
 
 from stskit.zentrale import DatenZentrale
 from stskit.qt.ui_gleisnetz import Ui_GleisnetzWindow
@@ -47,34 +52,43 @@ def graph_nachbarbahnsteige_vereinen(g: nx.DiGraph) -> nx.DiGraph:
     return g
 
 
-BAHNHOF_COLORMAP = {BahnhofElement.Typ.BF: "tab:red",
-                    BahnhofElement.Typ.BFT: "tab:orange",
-                    BahnhofElement.Typ.BS: "tab:blue",
-                    BahnhofElement.Typ.GL: "tab:cyan",
-                    BahnhofElement.Typ.ANST: "tab:purple",
-                    BahnhofElement.Typ.AGL: "tab:pink"
-                    }
+BAHNHOF_COLORMAP = {
+    BahnhofElement.Typ.BF: "tab:red",
+    BahnhofElement.Typ.BFT: "tab:orange",
+    BahnhofElement.Typ.BS: "tab:blue",
+    BahnhofElement.Typ.GL: "tab:cyan",
+    BahnhofElement.Typ.ANST: "tab:purple",
+    BahnhofElement.Typ.AGL: "tab:pink",
+}
 
-SIGNAL_COLORMAP = {2: "tab:blue",  # Signal
-                   3: "tab:gray",  # Weiche unten
-                   4: "tab:gray",  # Weiche oben
-                   5: "tab:red",  # Bahnsteig
-                   6: "tab:pink",  # Einfahrt
-                   7: "tab:purple",  # Ausfahrt
-                   12: "tab:orange"}  # Haltepunkt
+SIGNAL_COLORMAP = {
+    2: "tab:blue",  # Signal
+    3: "tab:gray",  # Weiche unten
+    4: "tab:gray",  # Weiche oben
+    5: "tab:red",  # Bahnsteig
+    6: "tab:pink",  # Einfahrt
+    7: "tab:purple",  # Ausfahrt
+    12: "tab:orange",
+}  # Haltepunkt
 
 
 class SignalDiagramm:
     """
     Stellt einen SignalGraph grafisch dar.
     """
+
     def __init__(self):
         self.canvas = FigureCanvas(Figure(figsize=(5, 3)))
         self.axes = self.canvas.figure.subplots()
         self.colormap = SIGNAL_COLORMAP
         self.netgraph = None
 
-    def draw_graph(self, graph: nx.Graph, bahnsteig_graph: nx.Graph, filters: Optional[Iterable[Callable]] = None):
+    def draw_graph(
+        self,
+        graph: nx.Graph,
+        bahnsteig_graph: nx.Graph,
+        filters: Optional[Iterable[Callable]] = None,
+    ):
         self.axes.clear()
 
         graph = graph.to_undirected()
@@ -88,63 +102,84 @@ class SignalDiagramm:
             typ = graph.nodes[node]["typ"]
             return typ in {6, 7}
 
-        sub_nodes = sorted([x for x, y in graph.nodes(data=True) if y.get('typ', -1) in {6, 7}])
+        sub_nodes = sorted(
+            [x for x, y in graph.nodes(data=True) if y.get("typ", -1) in {6, 7}]
+        )
         sub_graph = nx.subgraph(graph, sub_nodes).copy()
         # for x, y in zip(sub_nodes, sub_nodes[1:] + [sub_nodes[0]]):
         #     sub_graph.add_edge(x, y, typ='hilfslinie', distanz=1)
         sub_edges = list(zip(sub_nodes, sub_nodes[1:] + [sub_nodes[0]]))
         layout = netgraph.get_circular_layout(sub_edges)
 
-        node_colors = {key: self.colormap.get(typ, "r")
-                       for key, typ in graph.nodes(data='typ', default='kein')}
+        node_colors = {
+            key: self.colormap.get(typ, "r")
+            for key, typ in graph.nodes(data="typ", default="kein")
+        }
 
-        node_labels = {key: data["name"] for key, data in graph.nodes(data=True) if data.get('typ', -1) in {5, 6, 7, 12}}
+        node_labels = {
+            key: data["name"]
+            for key, data in graph.nodes(data=True)
+            if data.get("typ", -1) in {5, 6, 7, 12}
+        }
 
-        edge_labels = {(e1, e2): distanz
-                       for e1, e2, distanz in graph.edges(data='distanz', default=0)
-                       if distanz > 0}
-        edge_length = {(e1, e2): max(1/100, zeit / 100)
-                       for e1, e2, zeit in graph.edges(data='distanz', default=0)}
+        edge_labels = {
+            (e1, e2): distanz
+            for e1, e2, distanz in graph.edges(data="distanz", default=0)
+            if distanz > 0
+        }
+        edge_length = {
+            (e1, e2): max(1 / 100, zeit / 100)
+            for e1, e2, zeit in graph.edges(data="distanz", default=0)
+        }
 
         # node_size=3
         # node_edge_width
         node_label_fontdict = {"size": 10}
-        edge_label_fontdict = {"size": 10, "bbox": {"boxstyle": "circle",
-                                                    "fc": mpl.rcParams["axes.facecolor"],
-                                                    "ec": mpl.rcParams["axes.facecolor"]}}
-        self.netgraph = netgraph.InteractiveGraph(graph, ax=self.axes,
-                                      node_layout="spring",
-                                      # node_layout_kwargs=dict(node_positions=layout),
-                                      node_color=node_colors,
-                                      node_edge_width=0.0,
-                                      node_labels=node_labels,
-                                      node_label_fontdict=node_label_fontdict,
-                                      node_size=0.5,
-                                      edge_color=mpl.rcParams['text.color'],
-                                      # edge_labels=edge_labels,
-                                      # edge_label_fontdict=edge_label_fontdict,
-                                      edge_width=0.2,
-                                      prettify=False)
+        edge_label_fontdict = {
+            "size": 10,
+            "bbox": {
+                "boxstyle": "circle",
+                "fc": mpl.rcParams["axes.facecolor"],
+                "ec": mpl.rcParams["axes.facecolor"],
+            },
+        }
+        self.netgraph = netgraph.InteractiveGraph(
+            graph,
+            ax=self.axes,
+            node_layout="spring",
+            # node_layout_kwargs=dict(node_positions=layout),
+            node_color=node_colors,
+            node_edge_width=0.0,
+            node_labels=node_labels,
+            node_label_fontdict=node_label_fontdict,
+            node_size=0.5,
+            edge_color=mpl.rcParams["text.color"],
+            # edge_labels=edge_labels,
+            # edge_label_fontdict=edge_label_fontdict,
+            edge_width=0.2,
+            prettify=False,
+        )
 
         self.axes.set_xticks([])
         self.axes.set_yticks([])
-        self.axes.set_aspect('equal')
-        self.axes.figure.tight_layout()
-        self.axes.figure.canvas.draw()
+        self.axes.set_aspect("equal")
+        self.canvas.figure.tight_layout()
+        self.canvas.draw()
 
 
 class SignalBahnhofDiagramm:
     """
     Reduziert einen SignalGraph auf die Bahnsteige und stellt ihre Beziehungen grafisch dar.
     """
+
     def __init__(self):
         self.canvas = FigureCanvas(Figure(figsize=(5, 3)))
         self.axes = self.canvas.figure.subplots()
         self.colormap = SIGNAL_COLORMAP
         self.netgraph = None
-        self.vereinfachter_graph = None
+        self.vereinfachter_graph: nx.Graph | None = None
 
-    def graph_vereinfachen(self, graph):
+    def graph_vereinfachen(self, graph: nx.Graph) -> nx.Graph:
         g = graph.to_undirected()
         g = graph_weichen_ersetzen(g)
         g = graph_anschluesse_pruefen(g)
@@ -154,56 +189,80 @@ class SignalBahnhofDiagramm:
         g = graph_zwischensignale_entfernen(g)
         g = graph_schleifen_aufloesen(g)
         self.vereinfachter_graph = g
+        return g
 
-    def draw_graph(self, graph: nx.Graph, bahnsteig_graph: nx.Graph, filters: Optional[Iterable[Callable]] = None):
+    def draw_graph(
+        self,
+        graph: nx.Graph,
+        bahnsteig_graph: nx.Graph,
+        filters: Optional[Iterable[Callable]] = None,
+    ):
         self.axes.clear()
 
-        if self.vereinfachter_graph is None:
-            self.graph_vereinfachen(graph)
+        vereinfachter_graph = self.vereinfachter_graph
+        if vereinfachter_graph is None:
+            vereinfachter_graph = self.graph_vereinfachen(graph)
 
-        node_colors = {key: self.colormap.get(typ, "r")
-                       for key, typ in self.vereinfachter_graph.nodes(data='typ', default='kein')}
+        node_colors = {
+            key: self.colormap.get(typ, "r")
+            for key, typ in vereinfachter_graph.nodes(data="typ", default="kein")
+        }
 
-        node_labels = {key: name
-                       for key, name in self.vereinfachter_graph.nodes(data='name', default='?')}
+        node_labels = {
+            key: name
+            for key, name in vereinfachter_graph.nodes(data="name", default="?")
+        }
 
-        edge_labels = {(e1, e2): distanz
-                       for e1, e2, distanz in self.vereinfachter_graph.edges(data='distanz', default=0)
-                       if distanz > 0}
-        edge_length = {(e1, e2): 0.01
-                       for e1, e2, zeit in self.vereinfachter_graph.edges(data='distanz', default=0)}
+        edge_labels = {
+            (e1, e2): distanz
+            for e1, e2, distanz in vereinfachter_graph.edges(data="distanz", default=0)
+            if distanz > 0
+        }
+        edge_length = {
+            (e1, e2): 0.01
+            for e1, e2, zeit in vereinfachter_graph.edges(data="distanz", default=0)
+        }
 
         # node_size=3
         # node_edge_width
         node_label_fontdict = {"size": 10}
-        edge_label_fontdict = {"size": 10, "bbox": {"boxstyle": "circle",
-                                                    "fc": mpl.rcParams["axes.facecolor"],
-                                                    "ec": mpl.rcParams["axes.facecolor"]}}
-        self.netgraph = netgraph.InteractiveGraph(self.vereinfachter_graph, ax=self.axes,
-                                      node_layout="geometric",
-                                      node_layout_kwargs=dict(edge_length=edge_length),
-                                      node_color=node_colors,
-                                      node_edge_width=0.0,
-                                      node_labels=node_labels,
-                                      node_label_fontdict=node_label_fontdict,
-                                      node_size=1,
-                                      edge_color=mpl.rcParams['text.color'],
-                                      # edge_labels=edge_labels,
-                                      # edge_label_fontdict=edge_label_fontdict,
-                                      edge_width=0.2,
-                                      prettify=False)
+        edge_label_fontdict = {
+            "size": 10,
+            "bbox": {
+                "boxstyle": "circle",
+                "fc": mpl.rcParams["axes.facecolor"],
+                "ec": mpl.rcParams["axes.facecolor"],
+            },
+        }
+        self.netgraph = netgraph.InteractiveGraph(
+            vereinfachter_graph,
+            ax=self.axes,
+            node_layout="geometric",
+            node_layout_kwargs=dict(edge_length=edge_length),
+            node_color=node_colors,
+            node_edge_width=0.0,
+            node_labels=node_labels,
+            node_label_fontdict=node_label_fontdict,
+            node_size=1,
+            edge_color=mpl.rcParams["text.color"],
+            # edge_labels=edge_labels,
+            # edge_label_fontdict=edge_label_fontdict,
+            edge_width=0.2,
+            prettify=False,
+        )
 
         self.axes.set_xticks([])
         self.axes.set_yticks([])
-        self.axes.set_aspect('equal')
-        self.axes.figure.tight_layout()
-        self.axes.figure.canvas.draw()
+        self.axes.set_aspect("equal")
+        self.canvas.figure.tight_layout()
+        self.canvas.draw()
 
 
 class BahnhofDiagramm:
     """
     Stellt einen BahnhofGraph grafisch dar.
     """
+
     def __init__(self):
         self.canvas = FigureCanvas(Figure(figsize=(5, 3)))
         self.axes = self.canvas.figure.subplots()
@@ -215,12 +274,14 @@ class BahnhofDiagramm:
 
         edges_gen = nx.bfs_edges(graph, graph.root(), sort_neighbors=sorted)
 
-        y_pos = {BahnhofElement.Typ.BF: 0.8,
-                 BahnhofElement.Typ.BFT: 0.7,
-                 BahnhofElement.Typ.BS: 0.6,
-                 BahnhofElement.Typ.GL: 0.5,
-                 BahnhofElement.Typ.ANST: 0.3,
-                 BahnhofElement.Typ.AGL: 0.2}
+        y_pos = {
+            BahnhofElement.Typ.BF: 0.8,
+            BahnhofElement.Typ.BFT: 0.7,
+            BahnhofElement.Typ.BS: 0.6,
+            BahnhofElement.Typ.GL: 0.5,
+            BahnhofElement.Typ.ANST: 0.3,
+            BahnhofElement.Typ.AGL: 0.2,
+        }
 
         graph = nx.subgraph_view(graph, filter_node=lambda node: node[0] in y_pos)
 
@@ -247,12 +308,12 @@ class BahnhofDiagramm:
             BahnhofElement.Typ.BS: sorted(partitions_dict[BahnhofElement.Typ.BS]),
             BahnhofElement.Typ.GL: sorted(partitions_dict[BahnhofElement.Typ.GL]),
             BahnhofElement.Typ.ANST: sorted(partitions_dict[BahnhofElement.Typ.ANST]),
-            BahnhofElement.Typ.AGL: sorted(partitions_dict[BahnhofElement.Typ.AGL])
+            BahnhofElement.Typ.AGL: sorted(partitions_dict[BahnhofElement.Typ.AGL]),
         }
 
         x_delta = {k: 1 / (len(partition) + 1) for k, partition in partitions.items()}
-        x_pos = {k: 0. for k in partitions.keys()}
-        y_dither = {k: 0. for k in partitions.keys()}
+        x_pos = {k: 0.0 for k in partitions.keys()}
+        y_dither = {k: 0.0 for k in partitions.keys()}
 
         for e in edges_gen:
             node = e[1]
@@ -264,43 +325,50 @@ class BahnhofDiagramm:
                 node_positions[node] = (x, y_pos[typ] + dither)
 
         node_label_fontdict = {"size": 10}
-        edge_label_fontdict = {"size": 10, "bbox": {"boxstyle": "circle",
-                                                    "fc": mpl.rcParams["axes.facecolor"],
-                                                    "ec": mpl.rcParams["axes.facecolor"]}}
+        edge_label_fontdict = {
+            "size": 10,
+            "bbox": {
+                "boxstyle": "circle",
+                "fc": mpl.rcParams["axes.facecolor"],
+                "ec": mpl.rcParams["axes.facecolor"],
+            },
+        }
 
-        self.netgraph = netgraph.InteractiveGraph(graph,
-                                                  ax=self.axes,
-                                                  node_layout=node_positions,
-                                                  node_color=node_colors,
-                                                  node_edge_width=0.0,
-                                                  node_labels=node_labels,
-                                                  node_label_fontdict=node_label_fontdict,
-                                                  node_size=1,
-                                                  edge_color=mpl.rcParams['text.color'],
-                                                  edge_width=0.2,
-                                                  prettify=False
-                                                  )
+        self.netgraph = netgraph.InteractiveGraph(
+            graph,
+            ax=self.axes,
+            node_layout=node_positions,
+            node_color=node_colors,
+            node_edge_width=0.0,
+            node_labels=node_labels,
+            node_label_fontdict=node_label_fontdict,
+            node_size=1,
+            edge_color=mpl.rcParams["text.color"],
+            edge_width=0.2,
+            prettify=False,
+        )
 
         node_proxy_artists = []
         for typ in y_pos:
             proxy = plt.Line2D(
-                [], [],
-                linestyle='None',
+                [],
+                [],
+                linestyle="None",
                 color=self.colormap.get(typ, "tab:gray"),
-                marker='o',
+                marker="o",
                 markersize=2,
-                label=typ
+                label=typ,
             )
             node_proxy_artists.append(proxy)
 
-        node_legend = self.axes.legend(handles=node_proxy_artists, loc='upper left')
+        node_legend = self.axes.legend(handles=node_proxy_artists, loc="upper left")
         self.axes.add_artist(node_legend)
 
         self.axes.set_xticks([])
         self.axes.set_yticks([])
-        self.axes.set_aspect('equal')
-        self.axes.figure.tight_layout()
-        self.axes.figure.canvas.draw()
+        self.axes.set_aspect("equal")
+        self.canvas.figure.tight_layout()
+        self.canvas.draw()
 
 
 def liniengraph_schleifen_aufloesen(g: nx.Graph):
@@ -337,13 +405,16 @@ class LinienDiagramm:
     """
     Stellt einen LinienGraph grafisch dar.
     """
+
     def __init__(self):
         self.canvas = FigureCanvas(Figure(figsize=(5, 3)))
         self.axes = self.canvas.figure.subplots()
         self.colormap = BAHNHOF_COLORMAP
         self.netgraph = None
 
-    def draw_graph(self, graph: LinienGraph, filters: Optional[Iterable[Callable]] = None):
+    def draw_graph(
+        self, graph: LinienGraph, filters: Optional[Iterable[Callable]] = None
+    ):
         self.axes.clear()
 
         if filters is None:
@@ -351,51 +422,64 @@ class LinienDiagramm:
         for filt in filters:
             graph = filt(graph)
 
-        node_colors = {key: self.colormap.get(typ, "tab:gray")
-                       for key, typ in graph.nodes(data='typ', default='?')}
-        node_labels = {key: name
-                       for key, name in graph.nodes(data='name', default='?')}
+        node_colors = {
+            key: self.colormap.get(typ, "tab:gray")
+            for key, typ in graph.nodes(data="typ", default="?")
+        }
+        node_labels = {key: name for key, name in graph.nodes(data="name", default="?")}
 
-        edge_labels = {(e1, e2): str(round(zeit))
-                       for e1, e2, zeit in graph.edges(data='fahrzeit_schnitt', default=0)
-                       if zeit > 0}
-        edge_length = {(e1, e2): max(1/1000, zeit * 60 / 1000)
-                       for e1, e2, zeit in graph.edges(data='fahrzeit_schnitt', default=0)}
-        edge_width = {(e1, e2): min(1., max(1 / 100, fahrten / 10))
-                      for e1, e2, fahrten in graph.edges(data='fahrten', default=0)}
+        edge_labels = {
+            (e1, e2): str(round(zeit))
+            for e1, e2, zeit in graph.edges(data="fahrzeit_schnitt", default=0)
+            if zeit > 0
+        }
+        edge_length = {
+            (e1, e2): max(1 / 1000, zeit * 60 / 1000)
+            for e1, e2, zeit in graph.edges(data="fahrzeit_schnitt", default=0)
+        }
+        edge_width = {
+            (e1, e2): min(1.0, max(1 / 100, fahrten / 10))
+            for e1, e2, fahrten in graph.edges(data="fahrten", default=0)
+        }
 
         # node_size=3
         # node_edge_width
         node_label_fontdict = {"size": 10}
-        edge_label_fontdict = {"size": 10, "bbox": {"boxstyle": "circle",
-                                                    "fc": mpl.rcParams["axes.facecolor"],
-                                                    "ec": mpl.rcParams["axes.facecolor"]}}
+        edge_label_fontdict = {
+            "size": 10,
+            "bbox": {
+                "boxstyle": "circle",
+                "fc": mpl.rcParams["axes.facecolor"],
+                "ec": mpl.rcParams["axes.facecolor"],
+            },
+        }
 
-        self.netgraph = netgraph.InteractiveGraph(graph,
-                                                  ax=self.axes,
-                                                  node_layout="geometric",
-                                                  node_layout_kwargs=dict(edge_length=edge_length),
-                                                  node_color=node_colors,
-                                                  node_edge_width=0.0,
-                                                  node_labels=node_labels,
-                                                  node_label_fontdict=node_label_fontdict,
-                                                  node_size=1,
-                                                  edge_color=mpl.rcParams['text.color'],
-                                                  edge_labels=edge_labels,
-                                                  edge_label_fontdict=edge_label_fontdict,
-                                                  edge_width=edge_width,
-                                                  # scale=(10., 10.),
-                                                  prettify=False)
+        self.netgraph = netgraph.InteractiveGraph(
+            graph,
+            ax=self.axes,
+            node_layout="geometric",
+            node_layout_kwargs=dict(edge_length=edge_length),
+            node_color=node_colors,
+            node_edge_width=0.0,
+            node_labels=node_labels,
+            node_label_fontdict=node_label_fontdict,
+            node_size=1,
+            edge_color=mpl.rcParams["text.color"],
+            edge_labels=edge_labels,
+            edge_label_fontdict=edge_label_fontdict,
+            edge_width=edge_width,
+            # scale=(10., 10.),
+            prettify=False,
+        )
 
         self.axes.set_xticks([])
         self.axes.set_yticks([])
-        self.axes.set_aspect('equal')
-        self.axes.figure.tight_layout()
-        self.axes.figure.canvas.draw()
+        self.axes.set_aspect("equal")
+        self.canvas.figure.tight_layout()
+        self.canvas.draw()
 
 
 class GleisnetzWindow(QtWidgets.QMainWindow):
-
     def __init__(self, zentrale: DatenZentrale):
         super().__init__()
 
@@ -409,27 +493,31 @@ class GleisnetzWindow(QtWidgets.QMainWindow):
 
         self.signal_diagramm = SignalDiagramm()
         self.signal_diagramm.canvas.setParent(self.ui.signal_graph_area)
-        self.ui.signal_layout = QtWidgets.QHBoxLayout(self.ui.signal_graph_area)
-        self.ui.signal_layout.setObjectName("signal_layout")
-        self.ui.signal_layout.addWidget(self.signal_diagramm.canvas)
-        self.signal_diagramm.canvas.setFocusPolicy(QtCore.Qt.ClickFocus)
+        signal_layout = QtWidgets.QHBoxLayout(self.ui.signal_graph_area)
+        signal_layout.setObjectName("signal_layout")
+        signal_layout.addWidget(self.signal_diagramm.canvas)
+        self.signal_diagramm.canvas.setFocusPolicy(QtCore.Qt.FocusPolicy.ClickFocus)
 
         self.bahnhof_diagramm = BahnhofDiagramm()
         self.bahnhof_diagramm.canvas.setParent(self.ui.bahnhof_graph_area)
-        self.ui.bahnhof_layout = QtWidgets.QHBoxLayout(self.ui.bahnhof_graph_area)
-        self.ui.bahnhof_layout.setObjectName("bahnhof_layout")
-        self.ui.bahnhof_layout.addWidget(self.bahnhof_diagramm.canvas)
-        self.bahnhof_diagramm.canvas.setFocusPolicy(QtCore.Qt.ClickFocus)
+        bahnhof_layout = QtWidgets.QHBoxLayout(self.ui.bahnhof_graph_area)
+        bahnhof_layout.setObjectName("bahnhof_layout")
+        bahnhof_layout.addWidget(self.bahnhof_diagramm.canvas)
+        self.bahnhof_diagramm.canvas.setFocusPolicy(QtCore.Qt.FocusPolicy.ClickFocus)
 
         self.linien_diagramm = LinienDiagramm()
         self.linien_diagramm.canvas.setParent(self.ui.linien_graph_area)
-        self.ui.linien_layout = QtWidgets.QHBoxLayout(self.ui.linien_graph_area)
-        self.ui.linien_layout.setObjectName("linien_layout")
-        self.ui.linien_layout.addWidget(self.linien_diagramm.canvas)
-        self.linien_diagramm.canvas.setFocusPolicy(QtCore.Qt.ClickFocus)
+        linien_layout = QtWidgets.QHBoxLayout(self.ui.linien_graph_area)
+        linien_layout.setObjectName("linien_layout")
+        linien_layout.addWidget(self.linien_diagramm.canvas)
+        self.linien_diagramm.canvas.setFocusPolicy(QtCore.Qt.FocusPolicy.ClickFocus)
 
-        self.ui.signal_aktualisieren_button.clicked.connect(self.on_signal_aktualisieren_button_clicked)
-        self.ui.linien_aktualisieren_button.clicked.connect(self.on_linie_aktualisieren_button_clicked)
+        self.ui.signal_aktualisieren_button.clicked.connect(
+            self.on_signal_aktualisieren_button_clicked
+        )
+        self.ui.linien_aktualisieren_button.clicked.connect(
+            self.on_linie_aktualisieren_button_clicked
+        )
 
         self.signal_diagramm.canvas.setFocus()
 
@@ -475,7 +563,9 @@ class GleisnetzWindow(QtWidgets.QMainWindow):
         if self.ui.signal_zwischen_check.isChecked():
             filters.append(graph_zwischensignale_entfernen)
 
-        self.signal_diagramm.draw_graph(self.anlage.signalgraph, self.anlage.bahnsteiggraph, filters=filters)
+        self.signal_diagramm.draw_graph(
+            self.anlage.signalgraph, self.anlage.bahnsteiggraph, filters=filters
+        )
 
     @Slot()
     def on_linie_aktualisieren_button_clicked(self):
