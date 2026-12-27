@@ -265,7 +265,7 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
         except (IndexError, KeyError):
             return
         try:
-            self.zentrale.betrieb.wartezeit_aendern(ziel, 1, True)
+            self.zentrale.betrieb.wartezeit_aendern(ziel, None, 1, True)
         except (KeyError, ValueError) as e:
             self.ui.zuginfoLabel.setText(str(e))
 
@@ -276,7 +276,7 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
         except (IndexError, KeyError):
             return
         try:
-            self.zentrale.betrieb.wartezeit_aendern(ziel, -1, True)
+            self.zentrale.betrieb.wartezeit_aendern(ziel, None, -1, True)
         except (KeyError, ValueError) as e:
             self.ui.zuginfoLabel.setText(str(e))
 
@@ -364,7 +364,7 @@ class GleisbelegungWindow(QtWidgets.QMainWindow):
 
         try:
             ziel = self.plot._slot_auswahl[0].fid
-            ziel_data: ZielGraphNode = self.zentrale.betrieb.zielgraph.node[ziel]
+            ziel_data: ZielGraphNode = self.zentrale.betrieb.zielgraph.nodes[ziel]
         except (IndexError, KeyError):
             return
         
