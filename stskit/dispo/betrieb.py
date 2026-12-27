@@ -809,9 +809,9 @@ class Betrieb:
 
     def betriebshalt_einfuegen(self,
                                neuer_halt: EreignisLabelType | EreignisGraphNode | ZielLabelType | ZielGraphNode,
-                               kante: tuple[EreignisLabelType, EreignisLabelType],
-                               gleis: BahnhofElement,
-                               ankunftszeit: float | int,
+                               kante: tuple[EreignisLabelType, EreignisLabelType] | None,
+                               gleis: BahnhofElement | None,
+                               ankunftszeit: float | int | None,
                                wartezeit: int = 1,
                                journal: JournalEntryGroup | None = None,
                                dry_run: bool = False) -> JournalEntryGroup:
@@ -841,14 +841,17 @@ class Betrieb:
             ankunftszeit: Ankunftszeit in Minuten.
                 Nicht nötig, wenn `neuer_halt` eine bestehende Durchfahrt bezeichnet.
             wartezeit: Wartezeit in Minuten
-            journal: Bestehende JournalEntryGroup zu der die Aenderungen hinzugefügt werden.
-                Per default erstellt die Funktion eine neue Gruppe.
-            dry_run: Falls True, werden die notwendigen Aenderungen berechnet und als JournalEntryGroup zurückgeliefert.
-                Falls False (default), werden die Aenderungen ausserdem gleich angewendet.
+            journal: Bestehende JournalEntryGroup zu der die Änderungen hinzugefügt werden.
+                Per Default erstellt die Funktion eine neue Gruppe.
+            dry_run: Falls True, werden die notwendigen Änderungen berechnet und als JournalEntryGroup zurückgeliefert.
+                Falls False (default), werden die Änderungen ausserdem gleich angewendet.
 
         Returns:
             JournalEntryGroup mit den gemachten bzw. erforderlichen Aenderungen.
             Bei dry_run = False wurden diese bereits auf die dispo-Graphen angewendet.
+
+        Raises:
+            ValueError: Wenn die Angaben ungenügend sind.
         """
 
         if journal is None:
@@ -861,19 +864,25 @@ class Betrieb:
         if len(halt_pfad) == 2:
             ankunft_label = halt_pfad[0]
             abfahrt_label = halt_pfad[-1]
-        elif len(halt_pfad) == 0:
+            ankunft_node = cast(EreignisGraphNode, self.ereignisgraph.nodes[ankunft_label])
+            gleis = ankunft_node.plan_bst
+        elif len(halt_pfad) == 0 and kante is not None:
             abfahrt_label = kante[0]
             ankunft_label = kante[1]
         else:
             raise ValueError("Betriebshalt nicht möglich.")
+        if gleis is None:
+            raise ValueError("Gleisangabe fehlt.")
 
-        abfahrt_node = self.ereignisgraph.nodes[abfahrt_label]
+        abfahrt_node = cast(EreignisGraphNode, self.ereignisgraph.nodes[abfahrt_label])
         abfahrt_bst = self.anlage.bahnhofgraph.find_superior(abfahrt_node.plan_bst, {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST})
         halt_bst = self.anlage.bahnhofgraph.find_superior(gleis, {BahnhofElement.Typ.BF, BahnhofElement.Typ.ANST})
 
         if abfahrt_bst == halt_bst:
             abfahrt_label = self._betriebshalt_statt_durchfahrt(journal, ankunft_label, wartezeit)
         else:
+            if ankunftszeit is None:
+                raise ValueError("Ankunftszeit fehlt.")
             abfahrt_label = self._betriebshalt_auf_strecke(journal, abfahrt_label, gleis, ankunftszeit, wartezeit)
 
         if not dry_run and journal.valid:
