@@ -382,15 +382,15 @@ class BildFahrplanWindow(QtWidgets.QMainWindow):
         name = self.ui.vordefiniert_combo.currentText()
         try:
             von = BahnhofElement.from_string(self.ui.von_combo.currentText())
-        except TypeError:
+        except ValueError:
             von = None
         try:
             via = BahnhofElement.from_string(self.ui.via_combo.currentText())
-        except TypeError:
+        except ValueError:
             via = None
         try:
             nach = BahnhofElement.from_string(self.ui.nach_combo.currentText())
-        except TypeError:
+        except ValueError:
             nach = None
 
         changed = name != self.plot.strecken_name
