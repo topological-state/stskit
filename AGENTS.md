@@ -23,6 +23,8 @@ In addition, STSdispo features its own delay prediction algorithm which the user
 - Testing: nosetests
 - Documentation: `zensical` and `zensical.toml`
 - Source code documentation: [Google style](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) docstrings parsed by `mkdocstrings`.
+  Code format syntax uses single backticks.
+  Internal references like [`ZugDetails`][stskit.plugin.stsobj.ZugDetails].
 - Linting: Ruff with rules set in pyproject.toml
 - Compiling: `uv run python -m nuitka stsdispo.py` builds a standalone executable for distribution.
 
