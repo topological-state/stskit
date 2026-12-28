@@ -2,7 +2,7 @@ from __future__ import annotations
 from collections.abc import Iterable, Sequence
 import itertools
 import logging
-from typing import Any, TYPE_CHECKING
+from typing import Any, TYPE_CHECKING, cast
 
 import networkx as nx
 
@@ -57,6 +57,7 @@ class LinienGraph(nx.Graph):
     node_attr_dict_factory = LinienGraphNode
     edge_attr_dict_factory = LinienGraphEdge
     MAX_FAHRZEIT = 24 * 60
+    MIN_FAHRZEIT = 0
 
     def __init__(self, incoming_graph_data=None, **attr):
         super().__init__(incoming_graph_data, **attr)
@@ -94,30 +95,27 @@ class LinienGraph(nx.Graph):
         bft2 = self.label(bahnhof2.typ, bahnhof2.name)
 
         try:
-            knoten1_daten = self.nodes[bft1]
-            assert isinstance(knoten1_daten, LinienGraphNode)
+            knoten1_daten = cast(LinienGraphNode, self.nodes[bft1])
         except KeyError:
             knoten1_daten = LinienGraphNode(typ=bahnhof1.typ, name=bahnhof1.name, fahrten=0)
         try:
-            knoten2_daten = self.nodes[bft2]
-            assert isinstance(knoten2_daten, LinienGraphNode)
+            knoten2_daten = cast(LinienGraphNode, self.nodes[bft2])
         except KeyError:
             knoten2_daten = LinienGraphNode(typ=bahnhof2.typ, name=bahnhof2.name, fahrten=0)
 
-        knoten1_daten.fahrten += 1
-        knoten2_daten.fahrten += 1
+        knoten1_daten.fahrten = knoten1_daten.get("fahrten", 0) + 1
+        knoten2_daten.fahrten = knoten2_daten.get("fahrten", 0) + 1
 
         try:
-            liniendaten = self[bft1][bft2]
-            assert isinstance(liniendaten, LinienGraphEdge)
+            liniendaten = cast(LinienGraphEdge, self[bft1][bft2])
         except KeyError:
             liniendaten = LinienGraphEdge(fahrzeit_min=self.MAX_FAHRZEIT, fahrzeit_max=0,
                                           fahrten=0, fahrzeit_summe=0., fahrzeit_schnitt=0.)
 
-        liniendaten.fahrzeit_min = min(liniendaten.fahrzeit_min, fahrzeit)
-        liniendaten.fahrzeit_max = max(liniendaten.fahrzeit_max, fahrzeit)
-        liniendaten.fahrten += 1
-        liniendaten.fahrzeit_summe += fahrzeit
+        liniendaten.fahrzeit_min = min(liniendaten.get("fahrzeit_min", self.MAX_FAHRZEIT), fahrzeit)
+        liniendaten.fahrzeit_max = max(liniendaten.get("fahrzeit_max", self.MIN_FAHRZEIT), fahrzeit)
+        liniendaten.fahrten = liniendaten.get("fahrten", 0) + 1
+        liniendaten.fahrzeit_summe = liniendaten.get("fahrzeit_summe", 0.) + fahrzeit
         liniendaten.fahrzeit_schnitt = liniendaten.fahrzeit_summe / liniendaten.fahrten
 
         self.add_edge(bft1, bft2, **liniendaten)
